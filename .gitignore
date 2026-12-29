@@ -1,0 +1,12 @@
+*.blend*
+*.zip
+*.7z
+*.exr
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+!docs/bridge.jpg
+__pycache__/
+.env

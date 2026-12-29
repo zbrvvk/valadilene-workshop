@@ -1,0 +1,30 @@
+name: "View or edit · Наблюдение или правка"
+description: "One place and one specific suggestion. Можно писать по-русски."
+title: "[View] "
+body:
+  - type: input
+    id: camera
+    attributes:
+      label: "Camera ID or place · Номер камеры или место"
+      placeholder: "067"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "Observation or proposed change · Что видно и что изменить"
+      description: "Name the object if known. No game screenshots or extracted assets."
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: "Edition, source and time · Версия, источник и время"
+      placeholder: "2002 · Ravenlord · 00:58:07"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Other views, own geometry, provenance or AI use · Другие виды, авторство, ИИ"
+      description: "Only links you can share. No scripts. AI may be used for review."

@@ -1,0 +1,43 @@
+"""Validate proposal data without opening a model, evaluating code or fetching URLs."""
+import json
+import math
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+VIEWS = json.loads((ROOT / 'docs/views.json').read_text(encoding='utf8'))
+BASE_SHA = 'cb5f4f1be7e0a92f3909eb23f6bc9bd0828d2733e7d0949e733443d7e34635d3'
+
+def require(ok, msg):
+    if not ok:
+        raise ValueError(msg)
+
+def unique(pairs):
+    require(len(dict(pairs)) == len(pairs), 'Duplicate field')
+    return dict(pairs)
+
+def load_proposal(path):
+    require(not path.is_symlink() and path.is_file() and path.stat().st_size <= 8192, 'Invalid file')
+    p = json.loads(path.read_text(encoding='utf8'), object_pairs_hook=unique)
+    require(type(p) is dict and set(p) == {'view','object','release','delta_mm','reason','source'}, 'Wrong fields')
+    require(p['release']=='v84' and type(p['view']) is str and p['view'] in VIEWS, 'Wrong release or view')
+    for k,mini,limit in [('object',1,128), ('source',5,500), ('reason',12,1000)]:
+        s=p[k]
+        require(type(s) is str and mini<=len(s.strip())<=limit and s.isprintable(), 'Invalid '+k)
+    v=p['delta_mm']
+    require(type(v) is list and len(v)==3 and all(type(x) in (int,float) and abs(x)<=500 and math.isfinite(x) for x in v) and any(v), 'Use a nonzero XYZ displacement up to 500 mm per axis')
+    return p
+
+if __name__=='__main__':
+    require(len(VIEWS)==60, 'View count changed')
+    for v in VIEWS.values():
+        require(re.fullmatch(r'\d\d:[0-5]\d:[0-5]\d',v['time']), 'Invalid time')
+    load_proposal(ROOT/'docs/example.json')
+    paths=list((ROOT/'proposals').iterdir())
+    for path in paths:
+        if path.name=='.gitkeep':
+            require(not path.is_symlink() and path.stat().st_size==0,'Expected an empty placeholder')
+            continue
+        require(re.fullmatch('[a-z0-9_-]+[.]json',path.name), 'Use a simple JSON filename')
+        load_proposal(path)
+    print('Checks passed. Visual review is separate.')

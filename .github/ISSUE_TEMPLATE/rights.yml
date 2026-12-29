@@ -1,0 +1,11 @@
+name: "Rights · Авторские права"
+description: "Report a rights concern without posting private information."
+title: "[Rights] "
+body:
+  - type: textarea
+    id: item
+    attributes:
+      label: "Release, affected item and concern"
+      description: "Please do not include confidential files, contact information or copies of protected content."
+    validations:
+      required: true
