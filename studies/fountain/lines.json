@@ -1,0 +1,386 @@
+{
+  "basis": "LXXXV Passage study, unchanged public release v84",
+  "units": "model metres",
+  "widths_m": [
+    0.58,
+    0.8,
+    1.2
+  ],
+  "clearance_band_above_estimated_floor_m": [
+    0.2,
+    2.1
+  ],
+  "support_grid_m": 0.05,
+  "gate_straight_x_gap_m": {
+    "061": 0,
+    "185": 0.25986,
+    "186": 0.60692
+  },
+  "camera_positions_only": {
+    "061": [
+      1.0993,
+      -4.949,
+      0.6908
+    ],
+    "062": [
+      -0.095,
+      16.0961,
+      5.6116
+    ],
+    "063": [
+      2.344,
+      47.173,
+      2.775
+    ],
+    "064": [
+      2.6521,
+      23.826,
+      1.4496
+    ],
+    "065": [
+      1.6496,
+      21.567,
+      1.3863
+    ],
+    "066": [
+      -37.0165,
+      31.5023,
+      1.7139
+    ],
+    "067": [
+      -14.4246,
+      23.0728,
+      1.7979
+    ],
+    "068": [
+      60.923,
+      32.593,
+      2.356
+    ],
+    "069": [
+      59.717,
+      39.487,
+      1.264
+    ],
+    "072": [
+      44.51,
+      25.44,
+      2.794
+    ],
+    "074": [
+      32.9716,
+      50.6188,
+      4.7349
+    ],
+    "185": [
+      1.0993,
+      -4.949,
+      0.6908
+    ],
+    "186": [
+      -0.33,
+      -1.66,
+      2.435
+    ]
+  },
+  "lines": {
+    "street": {
+      "centreline_xy_m": [
+        [
+          -0.07,
+          21.45
+        ],
+        [
+          -0.07,
+          19.9
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -0.3,
+          1.45
+        ],
+        [
+          -0.3,
+          -1.35
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          -6.8
+        ]
+      ],
+      "length_m": 28.393,
+      "distinct_objects_touched_by_width": [
+        0,
+        8,
+        13
+      ],
+      "support_samples_080": 9809,
+      "object_names_080": [
+        "186 · Rail et tringlerie | brushed",
+        "186 · Rail et tringlerie • engrenage | brushed",
+        "186 · Rail et tringlerie • engrenage | cast",
+        "Battant 1 | border",
+        "Battant 1 | brushed",
+        "Battant 1 | cast",
+        "Battant 1 | panel",
+        "Тяги левой створки · 1.556"
+      ]
+    },
+    "factory": {
+      "centreline_xy_m": [
+        [
+          -2.45,
+          23.86
+        ],
+        [
+          -3.42,
+          23.53
+        ],
+        [
+          -3.94,
+          23.43
+        ],
+        [
+          -4.42,
+          23.69
+        ],
+        [
+          -5,
+          23.98
+        ],
+        [
+          -7.8,
+          23.85
+        ],
+        [
+          -11.7,
+          23.28
+        ],
+        [
+          -15,
+          22.63
+        ],
+        [
+          -16.3,
+          22.22
+        ],
+        [
+          -18,
+          21.78
+        ],
+        [
+          -19.55,
+          21.57
+        ],
+        [
+          -21,
+          21.51
+        ],
+        [
+          -22.3,
+          21.6
+        ],
+        [
+          -23.87,
+          22.01
+        ],
+        [
+          -37.55,
+          27.71
+        ],
+        [
+          -40,
+          28.5
+        ],
+        [
+          -42.62,
+          30.72
+        ]
+      ],
+      "length_m": 42.745,
+      "distinct_objects_touched_by_width": [
+        3,
+        11,
+        21
+      ],
+      "support_samples_080": 14960,
+      "object_names_080": [
+        "Candélabres • ardoise",
+        "Candélabres • pierre de taille",
+        "Cour • Parterres | font",
+        "Cour • Parterres | herbeC",
+        "Cour • Parterres | herbeS",
+        "Cour • Parterres | if0",
+        "Cour • Parterres | if3",
+        "Cour • Parterres | marbre",
+        "Cour • Réverbères | grisC",
+        "Cour • Réverbères | marbre",
+        "LXXXIII · Volutes des candélabres"
+      ]
+    },
+    "load": {
+      "centreline_xy_m": [
+        [
+          -1.26,
+          26.38
+        ],
+        [
+          -2.39,
+          28.11
+        ],
+        [
+          -9.81,
+          38.98
+        ],
+        [
+          -10.74,
+          40.4
+        ],
+        [
+          -10.16,
+          41.78
+        ],
+        [
+          -9.15,
+          42.38
+        ]
+      ],
+      "length_m": 19.597,
+      "distinct_objects_touched_by_width": [
+        0,
+        0,
+        24
+      ],
+      "support_samples_080": 6783,
+      "object_names_080": []
+    },
+    "station": {
+      "centreline_xy_m": [
+        [
+          1.16,
+          26.33
+        ],
+        [
+          2.31,
+          28.08
+        ],
+        [
+          5.56,
+          32.49
+        ],
+        [
+          15.1,
+          47.05
+        ],
+        [
+          25.91,
+          55.69
+        ],
+        [
+          25.24,
+          57.48
+        ],
+        [
+          25.24,
+          60.12
+        ],
+        [
+          24.91,
+          62.75
+        ],
+        [
+          22,
+          65.17
+        ]
+      ],
+      "length_m": 49.805,
+      "distinct_objects_touched_by_width": [
+        3,
+        7,
+        18
+      ],
+      "support_samples_080": 17136,
+      "object_names_080": [
+        "17 · Parvis • sous-bois et feuilles d’automne",
+        "Cour • Parterres | herbeC",
+        "Cour • Parterres | herbeS",
+        "Cour • Parterres | if0",
+        "Cour • Parterres | if3",
+        "Parvis • herbe | grassS",
+        "Parvis • herbe | leavesS"
+      ]
+    },
+    "manor": {
+      "centreline_xy_m": [
+        [
+          2.6,
+          24
+        ],
+        [
+          10.94,
+          24
+        ],
+        [
+          23.14,
+          30.77
+        ],
+        [
+          36.62,
+          33.87
+        ],
+        [
+          53,
+          36.75
+        ],
+        [
+          59.34,
+          36.75
+        ],
+        [
+          62,
+          36.75
+        ],
+        [
+          62,
+          43.15
+        ],
+        [
+          62,
+          46.44
+        ]
+      ],
+      "length_m": 71.446,
+      "distinct_objects_touched_by_width": [
+        12,
+        16,
+        22
+      ],
+      "support_samples_080": 24480,
+      "object_names_080": [
+        "Labyrinthe • croisements | feuille0",
+        "Labyrinthe • croisements | feuille1",
+        "Labyrinthe • croisements | feuille2",
+        "Labyrinthe • croisements | feuille3",
+        "Labyrinthe • croisements | feuille4",
+        "Labyrinthe • croisements | feuille5",
+        "Labyrinthe • croisements | feuille6",
+        "Labyrinthe • croisements | feuille7",
+        "Labyrinthe • croisements | ifM",
+        "Manoir • VIII | Grès enfumé",
+        "Manoir • allée | marchesM",
+        "Manoir • allée | pierreM",
+        "Manoir • allée | socle",
+        "Manoir • jardin | feuilleM",
+        "Manoir • jardin | oliveM",
+        "Manoir • jardin | ombreM"
+      ]
+    }
+  }
+}

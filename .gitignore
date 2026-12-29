@@ -17,3 +17,4 @@ __pycache__/
 
 !docs/film/*.jpg
 !docs/film/Valadilene.mp4
+!studies/fountain/fountain-*.jpg

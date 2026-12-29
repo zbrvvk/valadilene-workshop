@@ -18,6 +18,8 @@ The town plan comes from the public v84 Blender meshes. It shows how this model 
 
 ### Five ways out of the courtyard
 
+[See all five measured paths](../studies/fountain/README.md) · [План с размерами](../studies/fountain/fountain-ru.jpg)
+
 Start with the fountain at 00:30:31 in [Ravenlord’s PC longplay](https://archive.org/details/PC_Longplay_382_Syberia). Walkthroughs by [MaGtRo](https://www.justadventure.com/walkthrough/syberia-1/) and [Jennifer Miller](https://www.justadventure.com/walkthrough/syberia-walkthrough-2/) help identify the destinations. Treat directions relative to the screen carefully when the camera changes.
 
 | Destination | Nearby views | Follow the route |

@@ -12,7 +12,7 @@ Nous reconstituons la ville du premier *Syberia* de Benoît Sokal (2002) dans un
 
 [![L’allée qui mène vers la roue de l’usine](film/065-sm.jpg)](film/065.jpg)
 
-*065 · L’allée de l’usine. [Découvrir les dix vues](GALLERY.md).*
+*065 · L’allée de l’usine. [Les cinq chemins](../studies/fountain/README.md) · [Découvrir les dix vues](GALLERY.md).*
 
 ## De quel côté du pont se trouve la grille ?
 

@@ -22,7 +22,7 @@ Watch [30 seconds of the PC playthrough](https://archive.org/details/PC_Longplay
 
 [![The station entrance, with its green metal canopy and brass arches](docs/film/074-sm.jpg)](docs/film/074.jpg)
 
-*074 · The station entrance. [Find the five paths from the fountain](docs/TOWN.md#five-ways-out-of-the-courtyard).*
+*074 · The station entrance. [Find the five paths from the fountain](studies/fountain/README.md).*
 
 ## Open the town
 
