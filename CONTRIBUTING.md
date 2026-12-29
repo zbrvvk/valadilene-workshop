@@ -1,5 +1,7 @@
 # Work on one detail at a time · Одна правка за раз
 
+[Workshop](README.md) · [Карта](docs/town-ru.jpg) · [Galerie](docs/GALLERY.md) · [Signaler un détail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose)
+
 Use an issue to share an observation, a geometry proposal, or a second angle. Write in English, Russian or French. Give the camera number and recording time. Separate what is visible from what you infer. A recording of a different edition may be useful but cannot prove how the 2002 scene looked.
 
 For a change in Blender, start from release v84. Name the exact object and describe the modification in local coordinates. For larger edits, share a link to your own isolated geometry without packaged game assets, scripts or drivers. Include its origin, units, attribution and terms, and a list of affected views. Do not submit a whole modified city or assets you cannot share. Original works only. Describe any AI assistance. Keep rights issues separate.

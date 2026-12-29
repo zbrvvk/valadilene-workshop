@@ -1,5 +1,7 @@
 # View index · Указатель ракурсов
 
+[Workshop](../README.md) · [Film](film/README.md) · [Gallery](GALLERY.md) · [Town map](TOWN.md)
+
 [PC Longplay 382 · Syberia (Ravenlord)](https://archive.org/details/PC_Longplay_382_Syberia) · HH:MM:SS
 
 These are camera IDs, not frame numbers. Times refer to this recording only.

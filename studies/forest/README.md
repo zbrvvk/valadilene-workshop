@@ -12,7 +12,7 @@ The straight footpath behind the manor ran through a hedge. In the first trial w
 | Meshes intersecting the clearance boxes | 7 | 0 |
 | Objects modified from v84 | — | 4 |
 
-**The experiment tests a possible connection.** It does not establish the original position of the forest gate. The official project download remains v84. See [how the test works](../../docs/TOWN.md#reproduce-the-forest-clearance-check). Ground was sampled separately on a 10 cm grid. We found a surface throughout the sampled strip. The test stops before the stairs and does not simulate walking or check every turn. Low-sample test renders from 087, 183 and 184 were inspected for changes in composition.
+**The experiment tests a possible connection.** It does not establish the original position of the forest gate. The public model remains v84. See [how the test works](../../docs/TOWN.md#reproduce-the-forest-clearance-check). Ground was sampled separately on a 10 cm grid. We found a surface throughout the sampled strip. The test stops before the stairs and does not simulate walking or check every turn. Low-sample test renders from 087, 183 and 184 were inspected for changes in composition.
 
 ## Reproduce the trial
 

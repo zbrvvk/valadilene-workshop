@@ -1,37 +1,37 @@
-# Valadilène · Syberia in Blender
+[![Valadilène · Syberia in Blender. Watch the 21-second film from the hotel to the station.](docs/film/cover.jpg)](docs/film/README.md)
 
-**Can you trace the walk from the hotel to the forest?** We’re rebuilding the town from Benoît Sokal’s *Syberia* (2002) in one editable Blender model. We need help connecting the places between the original camera views.
+**[Film · 21 s](docs/film/README.md) · [Gallery](docs/GALLERY.md) · [Map](docs/TOWN.md) · [Download](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
 
-[Explore the town](docs/TOWN.md) · [Смотреть карту](docs/town-ru.jpg) · [Participer en français](docs/TOWN.md#en-français) · [Download Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
+[По-русски](docs/RU.md) · [En français](docs/FR.md)
 
-[![Valadilène reconstructed from the public Blender geometry. Three routes to investigate.](docs/town.jpg)](docs/TOWN.md)
+# Valadilène in Blender
 
-[See the first route repair · before and after](studies/forest/README.md) · [Как изменилась тропа](studies/forest/Passage-RU.jpg)
+Remember the waterwheel behind the trees? Walk a little closer and the ironwork spells out *Voralberg*.
 
-## Start with a walk
+We’re rebuilding the town from Benoît Sokal’s *Syberia* (2002) as one editable 3D model. The original game cuts from one fixed view to the next. In Blender we can turn the camera and see what has to fit between them.
 
-**No Blender needed.** Watch [PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) from **01:14:31 to 01:15:01**. Where is the gate in relation to the bridge? [Tell us what you see](https://github.com/zbrvvk/valadilene-workshop/issues/5). A timestamp and one landmark are enough. English, Russian and French are welcome.
+[![The path past the bench to the waterwheel and the covered bridge](docs/film/065-sm.jpg)](docs/film/065.jpg)
 
-**Working in 3D?** Help connect [the two street studies](https://github.com/zbrvvk/valadilene-workshop/issues/1), check the five paths from the fountain or test the climb to the station. Read the [town survey](docs/TOWN.md) before moving buildings. A change should work when seen from both ends of a route.
+*065 · The factory path. Explore [ten views of the town](docs/GALLERY.md).*
 
-## Inside the model
+## Can you place the forest gate?
 
-[![Factory bridge from the v84 Blender scene](docs/bridge.jpg)](docs/VIEWS.md)
+In our first layout, the path behind the manor ran straight through a hedge. [An extra 88 cm took it around the trees](studies/forest/README.md). The gate’s position is still a guess.
 
-*View 067 · Factory bridge · Blender Cycles test render, 12 samples*
+Watch [30 seconds of the PC playthrough](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) from **01:14:31 to 01:15:01**. Which side of the bridge is the gate on? [Leave a timestamp and one landmark](https://github.com/zbrvvk/valadilene-workshop/issues/5). English, Russian and French are welcome. No Blender experience needed.
 
-The town contains 58 cameras. Two more are in separate street studies. Their positions remain open. The [camera index](docs/VIEWS.md) pairs each view with a time in the PC playthrough. Parts of the town are provisional. There is no playable character or guaranteed path through every area.
+[![The station entrance, with its green metal canopy and brass arches](docs/film/074-sm.jpg)](docs/film/074.jpg)
 
-Download the **.blend** under [release v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). Open in Blender 4.3.2 with automatic script execution disabled. Start at the bridge. To switch views, select the numbered camera in the Outliner, move the pointer over the 3D area and press Ctrl + Numpad 0. F12 renders. Keep collection 99 hidden and use one gate state at a time.
+*074 · The station entrance. [Find the five paths from the fountain](docs/TOWN.md#five-ways-out-of-the-courtyard).*
 
-## Валадилена по первой «Сибири»
+## Open the town
 
-Восстанавливаем город как единое пространство. Сначала проверяем путь от гостиницы в лес и пять дорог от фонтана. На [карте](docs/town-ru.jpg) показана реальная геометрия модели. Два фрагмента улицы пока стоят отдельно.
+1. [Download the .blend file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) (377 MiB) from [release v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The source archives contain tools and notes.
+2. Open in Blender 4.3.2 with automatic script execution disabled. Start at camera **067**, the factory bridge.
+3. Choose a [numbered camera](docs/VIEWS.md) in the Outliner. With the pointer over the 3D view, press **Ctrl + Numpad 0**, then **F12** to render.
 
-[Скачать модель](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84) · [Помочь без Blender](https://github.com/zbrvvk/valadilene-workshop/issues/5) · [Как предложить правку](CONTRIBUTING.md)
+The main scene has 58 cameras. [Two street views](https://github.com/zbrvvk/valadilene-workshop/issues/1) still need a place in town. Keep collection 99 hidden and use one gate state at a time. This is a work in progress with no playable character.
 
-## Community and rights
+[Propose an edit](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
 
-Independent, non-commercial fan project. AI assists with modelling, tools and review. There is no official sponsorship or permission from Microids. No open licence to the underlying designs or the reconstruction is granted. Send links and timestamps instead of game screenshots, extracted files, music or logos. Please keep personal information out of public reports. Automatic checks help catch data errors. Visual review is separate and no contribution is merged automatically.
-
-[Contribution guide](CONTRIBUTING.md) · [New observation](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
+Independent, non-commercial fan project with AI-assisted modelling and review. No permission or endorsement from Microids. No open licence is granted for the designs or reconstruction. Please share links and timestamps only, without game assets or personal data.

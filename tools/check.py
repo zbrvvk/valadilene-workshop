@@ -57,4 +57,28 @@ if __name__=='__main__':
     require(candidate[:6]==line[:6] and candidate[-3:]==line[-3:] and len(candidate)==11, 'Trial changes an unrelated segment')
     require(all(len(pt)==2 and all(type(v) in (int,float) and abs(v)<=300 for v in pt) for pt in candidate), 'Invalid detour')
     require(round(sum(math.dist(a,b) for a,b in zip(candidate,candidate[1:])),2)==91.08, 'Review detour length and notes')
-    print('Checks passed. Visual review is separate.')
+    print('Route checks passed. Visual review is separate.')
+
+    # Local links only. Never request a remote resource from a contribution.
+    for page in ('README.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
+                 'docs/film/README.md', 'docs/TOWN.md', 'docs/VIEWS.md'):
+        doc = ROOT / page
+        require(doc.is_file() and doc.resolve().is_relative_to(ROOT)
+                and doc.stat().st_size < 256000, f'Check page {page}')
+        for ref in re.findall(r'\]\(([^\s)]+)\)', doc.read_text(encoding='utf8')):
+            path = ref.split('#', 1)[0]
+            if not path or path.startswith(('https://', 'http://')):
+                continue
+            asset = (doc.parent / path).resolve()
+            require(asset.is_relative_to(ROOT) and asset.is_file() and asset.stat().st_size,
+                    f'Missing local link in {page}: {ref}')
+    gallery = (ROOT / 'docs/GALLERY.md').read_text(encoding='utf8')
+    for view in re.findall(r'\(film/(\d{3})\.jpg\)', gallery):
+        require(view in VIEWS, f'Unknown gallery view {view}')
+    for name, offset, signature in [('Valadilene.mp4', 4, b'ftyp'), ('tour.webp', 8, b'WEBP')]:
+        asset = ROOT / 'docs/film' / name
+        require(asset.resolve().is_relative_to(ROOT) and asset.is_file(), f'Missing {name}')
+        with asset.open('rb') as stream:
+            stream.seek(offset)
+            require(stream.read(4) == signature, f'Check media format for {name}')
+    print('Workshop links and media headers passed.')

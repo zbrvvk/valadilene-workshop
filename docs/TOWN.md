@@ -2,6 +2,10 @@
 
 [English map](town.jpg) · [Карта по-русски](town-ru.jpg) · [Camera index](VIEWS.md) · [Back to the workshop](../README.md)
 
+[Film](film/README.md) · [Gallery](GALLERY.md) · [Русский](RU.md) · [Français](FR.md)
+
+[![Plan of v84 showing the forest path, gate and station](town.jpg)](town.jpg)
+
 The town plan comes from the public v84 Blender meshes. It shows how this model fits together today. Paths around a corner or beyond a camera cut can still be wrong. The 2002 PC game is our reference. No official plan is implied.
 
 ## One town, three questions

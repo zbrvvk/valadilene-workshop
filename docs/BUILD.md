@@ -1,5 +1,7 @@
 # Community build 84 · Checks
 
+[Workshop](../README.md) · [Camera index](VIEWS.md) · [Cycles test · 067](bridge.jpg)
+
 Open the release asset in Blender 4.3.2. SHA-256 for the asset is in [SHA256SUMS](../SHA256SUMS). For a local copy, run `sha256sum -c SHA256SUMS` in the same directory as the downloaded model.
 
 | Check | Result |

@@ -14,3 +14,6 @@ __pycache__/
 !docs/town.jpg
 !docs/town-ru.jpg
 !studies/forest/Passage-*.jpg
+
+!docs/film/*.jpg
+!docs/film/Valadilene.mp4
