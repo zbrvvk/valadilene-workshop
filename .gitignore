@@ -10,3 +10,6 @@
 !docs/bridge.jpg
 __pycache__/
 .env
+
+!docs/town.jpg
+!docs/town-ru.jpg

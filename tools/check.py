@@ -40,4 +40,14 @@ if __name__=='__main__':
             continue
         require(re.fullmatch('[a-z0-9_-]+[.]json',path.name), 'Use a simple JSON filename')
         load_proposal(path)
+
+    test=json.loads((ROOT/'routes/forest.json').read_text(encoding='utf8'), object_pairs_hook=unique)
+    require(test['basis']=='v84' and test['status']=='hypothesis','Review route baseline')
+    require(set(test['views']) <= set(VIEWS), 'Unknown view in forest route')
+    line=test['centreline_xy_m']
+    require(2 <= len(line) <= 200, 'Route needs two to 200 points')
+    require(all(len(pt)==2 and all(type(v) in (int,float) and abs(v)<=300 for v in pt) for pt in line), 'Invalid route coordinates')
+    require(all(math.dist(a,b)>.01 for a,b in zip(line,line[1:])), 'Repeated route point')
+    require(0 < test['width_m'] <= 4 and len(test['z_m'])==2 and -2 <= test['z_m'][0] < test['z_m'][1] <= 10, 'Invalid cross section')
+    print('Forest test line:',round(sum(math.dist(a,b) for a,b in zip(line,line[1:])),2),'m')
     print('Checks passed. Visual review is separate.')
