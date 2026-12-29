@@ -3,11 +3,14 @@ This is a segment test in world coordinates, not a navigation mesh or game logic
 """
 from pathlib import Path
 import json
+import sys
 import numpy as np
 import bpy
 
 ROOT = Path(__file__).resolve().parents[1]
-route = json.loads((ROOT / "routes/forest.json").read_text(encoding="utf-8"))
+trial = sys.argv[-2:] == ["--", "detour"]
+route_file = "studies/forest/detour.json" if trial else "routes/forest.json"
+route = json.loads((ROOT / route_file).read_text(encoding="utf-8"))
 points = np.asarray(route["centreline_xy_m"], dtype=np.float64)
 radius = route["width_m"] / 2
 bottom, top = route["z_m"]

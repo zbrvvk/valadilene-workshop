@@ -48,6 +48,8 @@ blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blen
 
 For each straight segment the script checks a 1.2 m wide box from Z = 0.20 to 2.10 m against camera-visible base mesh triangles in render-enabled collections, excluding atmospheric volumes. On v84, segment 6 runs through two conifers and five mesh objects forming a hedge. A hit calls for inspection. The test does not check ground support, slopes, joints swept during turns, modifiers or gameplay. A clear line is only one part of a walking route.
 
+[See how the trial detour clears the hedge](../studies/forest/README.md). The released scene remains unchanged.
+
 ## По-русски
 
 [Откройте план города](town-ru.jpg). Буква **A** отмечает тропу за усадьбой. В модели кусты и две ели мешают пройти к лесной лестнице. Остаётся выяснить, где именно в игре находится калитка. **B** отмечает путь от ворот к фонтану, а **C** — подъём к вокзалу.

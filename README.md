@@ -6,6 +6,8 @@
 
 [![Valadilène reconstructed from the public Blender geometry. Three routes to investigate.](docs/town.jpg)](docs/TOWN.md)
 
+[See the first route repair · before and after](studies/forest/README.md) · [Как изменилась тропа](studies/forest/Passage-RU.jpg)
+
 ## Start with a walk
 
 **No Blender needed.** Watch [PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) from **01:14:31 to 01:15:01**. Where is the gate in relation to the bridge? [Tell us what you see](https://github.com/zbrvvk/valadilene-workshop/issues/5). A timestamp and one landmark are enough. English, Russian and French are welcome.

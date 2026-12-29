@@ -50,4 +50,11 @@ if __name__=='__main__':
     require(all(math.dist(a,b)>.01 for a,b in zip(line,line[1:])), 'Repeated route point')
     require(0 < test['width_m'] <= 4 and len(test['z_m'])==2 and -2 <= test['z_m'][0] < test['z_m'][1] <= 10, 'Invalid cross section')
     print('Forest test line:',round(sum(math.dist(a,b) for a,b in zip(line,line[1:])),2),'m')
+    detour=json.loads((ROOT/'studies/forest/detour.json').read_text(encoding='utf8'), object_pairs_hook=unique)
+    candidate=detour['centreline_xy_m']
+    require(detour['basis']=='v85-study' and detour['status']=='hypothesis', 'Review trial baseline')
+    require(all(detour[k]==test[k] for k in ('views','width_m','z_m')), 'Route test conditions differ')
+    require(candidate[:6]==line[:6] and candidate[-3:]==line[-3:] and len(candidate)==11, 'Trial changes an unrelated segment')
+    require(all(len(pt)==2 and all(type(v) in (int,float) and abs(v)<=300 for v in pt) for pt in candidate), 'Invalid detour')
+    require(round(sum(math.dist(a,b) for a,b in zip(candidate,candidate[1:])),2)==91.08, 'Review detour length and notes')
     print('Checks passed. Visual review is separate.')
