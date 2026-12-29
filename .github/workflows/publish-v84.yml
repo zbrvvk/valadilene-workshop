@@ -1,0 +1,43 @@
+name: Publish verified model v84
+"on":
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-v84.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-valadilene-v84
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'zbrvvk/valadilene-workshop' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Get project instructions and verification code
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Get exact model data
+        uses: actions/checkout@v4
+        with:
+          ref: '7c1b1308635c7cda9de40b3cf2929731c1718c6f'
+          path: model-data
+          persist-credentials: false
+      - name: Verify parts, whole file and proposals
+        run: |
+          set -euo pipefail
+          python3 -I tools/check.py
+          python3 -I tools/assemble.py model-data/model
+          sha256sum --check SHA256SUMS
+      - name: Release the Blender file with its checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v84 Valadilene-LXXXIV-Community.blend SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Valadilène · Community v84" --notes-file docs/RELEASE.md
