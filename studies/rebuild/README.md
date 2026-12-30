@@ -8,6 +8,10 @@
 
 One lamp base stood in the middle of the factory path. In the PC views at [30:31](https://archive.org/details/PC_Longplay_382_Syberia?t=1831) and [30:45](https://archive.org/details/PC_Longplay_382_Syberia?t=1845), the lamps frame the exits. We moved all the parts of four lamps onto the ends of the low garden walls. The two side paths now have 1.24 m between the bases in this model.
 
+[![Courtyard 062 from the gate](062.webp)](062.webp)
+
+[![View 064 along the factory path to the covered bridge](064.webp)](064.webp)
+
 [Check the route](check_walk.py) in a reopened build with the command below. It follows the bend from just inside the gate, around the fountain and over the covered bridge to the factory sill. In XCVI the nine tracks span 64 cm. The first surface under each of 12,258 vertical probes stood between −8.5 and +10.5 cm relative to street datum. A further 1,530 probes check the west fork. Vertical probes can miss thin upright obstacles.
 
 The [riverbank](kerb.py) now has paving ends, a bollard on its slab and stonework over the exposed bank. The [hillside](slope.py) has continuous shading across the rock faces and grounded tree trunks. We also restored the [lake bed](lake.py). The earlier district split had moved part of it to the estate. The new check compares 11,873 vertices to the original shore.
@@ -24,7 +28,7 @@ The camera looking back from across the bridge shows the two arched windows agai
 
 ![View 102 looking back across the rebuilt bridge](102.webp)
 
-[Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The image above is the XCIV study. In XCV we set the hotel back 2.75 m, fitted the end pier to the right bank and checked [the approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) again. Both lamps now fit in 173. We kept its lens and shift, and changed the camera position and aim.
+[Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The render above is from XCVI. In XCV we set the hotel back 2.75 m, fitted the end pier to the right bank and checked [the approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) again. Both lamps now fit in 173. We kept its lens and shift, and changed the camera position and aim.
 
 The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [five additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
 
@@ -36,7 +40,7 @@ The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies be
 
 - [The bench](seat.py) sits on the pavement. We tested 60 points on its four feet. [The garden](garden.py) uses 184 refitted stones at the fork. The [church lamps](lamps.py), [lamp feet](feet.py) and [trees](roots.py) now follow the local ground.
 
-After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [covered bridge render](067.webp) and plan use XCIII-Walls as the starting point. The public build follows the same layout with the earlier model’s details.
+After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [covered bridge render](067.webp) and first street plan are from XCIV, built from XCIII-Walls. The public build follows the same layout with the earlier model’s details.
 
 ## Build from v84.2
 

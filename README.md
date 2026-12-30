@@ -10,7 +10,9 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 Walk towards the church, from left to right on the plan. The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Walk through it and the path reaches the fountain.
 
-The plan comes from the rebuilt Blender model, **XCIV**. We moved the estate in one piece and reopened the pavement at the new threshold. The street bridge and covered bridge now span one channel. We’re still checking that connection against the original views.
+[![The courtyard and the path from its fountain to the factory, two Blender views of XCVI](studies/rebuild/court.webp)](studies/rebuild/README.md#xcvi--from-the-gate-to-the-works)
+
+Take the path between the two lamps on the left of the fountain. The covered bridge leads to the works. In this study the street bridge and the covered bridge span one channel. The connection is still under review.
 
 [Build the new layout from v84.2](studies/rebuild/README.md#build-from-v842) · [Compare the street plans](studies/gate/README.md) · [Workshop log](docs/PROGRESS.md)
 
