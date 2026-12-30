@@ -4,6 +4,8 @@
 
 [Earlier renders](#from-the-bakery-to-the-viaduct) · [Familiar angles](#back-to-the-bridge) · [Station and hotel](#the-station-clock) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 
+[Latest work beyond v84.2](PROGRESS.md) · [Station railing close-ups](../studies/station/README.md)
+
 ## From the bakery to the viaduct
 
 Eleven views from our earlier XXVI Blender scene, at 1440 × 810. The public town has changed since then. These images show lighting and framing we want to keep. They include separate studies such as the train on the viaduct.

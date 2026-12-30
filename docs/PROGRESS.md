@@ -1,0 +1,37 @@
+# Valadilène · Workshop log
+
+[Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
+
+## 30 December 2026 · Station, bridges and manor
+
+**The downloadable scene is v84.2.** XC through XCIII are working revisions. The four views below are Cycles renders of XCII. We left out some off-camera geometry during rendering to save memory, which can affect reflections and indirect light.
+
+### 072 · In the garden
+
+[![Tree and clock at the railway station](progress/072.webp)](progress/072.webp)
+
+Follow the path to the landing. From here it is hard to see the gap under the railing. [Two close-ups and a Blender check](../studies/station/README.md) show how we found it and fitted the posts in XCIII.
+
+### 101 and 102 · Two views of the town bridge
+
+[![Curved ironwork, water and the stone abutment under the bridge](progress/101.webp)](progress/101.webp)
+
+[![The bridge deck seen from the road beside the lamp](progress/102.webp)](progress/102.webp)
+
+We adjusted the rocks that broke through the canal masonry and moved 159 leaves on the bridge deck. The bridge stayed in place. The staircase on the far bank is a useful landmark, but these two renders cannot tell us where the original path leads. [Help identify the turn in the 2002 PC game](https://github.com/zbrvvk/valadilene-workshop/issues/5).
+
+### 069 · The manor porch
+
+[![The entrance, curved stair walls and a lamp in mist](progress/069.webp)](progress/069.webp)
+
+At the manor we removed duplicate pieces, checked the stair edges and corrected ground contact on the cart. The cart is outside this view.
+
+### Other changes in the model
+
+- **XC and XCI.** Repaired paving on the approach to the station, checked the crypt railings and restored the separate church skyline view. The town plan and rooftop overview share their buildings with the main scene.
+- **XCII.** Reworked the boat and nearby bank. Moved stones clear of the sluice. The thickness of the seats and hull remains an estimate.
+- **XCIII.** Fitted window frames and roof braces at the factory, removed overlapping surfaces around the workshop and lift, and replaced broad triangular foliage near the church and crypt with finer branches. The factory camera positions are unchanged. The [canopy alignment question](https://github.com/zbrvvk/valadilene-workshop/issues/2) remains open.
+
+**Verification.** We reopened XCIII in Blender 4.3.2 and checked all 5,357 object fingerprints against the saved build. The station checks passed for all 18 terrace sockets and eight stair posts. This tests the model geometry only.
+
+All pictures on this page come from the Blender model. No game frames are included. [Rights and AI assistance](../RIGHTS.md).

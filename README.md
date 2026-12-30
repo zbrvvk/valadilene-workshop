@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 61 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)**　·　[Latest work](docs/PROGRESS.md)　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[Gallery · 61 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/previews/street.webp)](docs/plates/street.jpg)
 
@@ -28,6 +28,15 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 [![The train crossing the viaduct](docs/previews/viaduct.webp)](docs/plates/viaduct.jpg)
 
 *The first ten pictures come from our earlier XXVI Blender scene. Some places, including the viaduct, are separate studies. [See the full set](docs/GALLERY.md).*
+
+## From the workshop
+
+<p align="center">
+<a href="docs/progress/072.webp"><img src="docs/progress/072.webp" width="49%" alt="The station clock above the misty garden"></a>
+<a href="docs/progress/101.webp"><img src="docs/progress/101.webp" width="49%" alt="Looking across the water at the iron arches of the town bridge"></a>
+</p>
+
+**30 December · Station and canal.** At the station, an entire section of railing floated above the stone. [See the repair up close](studies/station/README.md) or [see all four new views](docs/PROGRESS.md). The pictures show work in progress beyond the **v84.2** download.
 
 ## The town we’re building
 
