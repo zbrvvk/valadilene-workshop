@@ -1,4 +1,4 @@
-## What changed? / Что исправлено?
+## What changed?
 
 - Release and views
 - Evidence and timestamp

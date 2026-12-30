@@ -1,6 +1,6 @@
 [![Valadilène dans Blender. Voir le court métrage](film/cover.jpg)](film/README.md)
 
-**[Film · 21 s](film/README.md) · [Galerie](GALLERY.md) · [Plan](TOWN.md#en-français) · [Télécharger](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
+**[Film · 1:26](film/README.md) · [Galerie](GALLERY.md) · [Plan](TOWN.md#en-français) · [Télécharger](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
 
 [English](../README.md) · [Русский](RU.md)
 

@@ -1,6 +1,6 @@
 [![Валадилена. Посмотреть короткий фильм о городе](film/cover.jpg)](film/README.md)
 
-**[Фильм · 21 с](film/README.md) · [Галерея](GALLERY.md) · [Карта](town-ru.jpg) · [Скачать](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
+**[Фильм · 1:26](film/README.md) · [Галерея](GALLERY.md) · [Карта](town-ru.jpg) · [Скачать](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
 
 [English](../README.md) · [Français](FR.md)
 

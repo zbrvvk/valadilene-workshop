@@ -1,8 +1,8 @@
 # How does Valadilène fit together?
 
-[English map](town.jpg) · [Карта по-русски](town-ru.jpg) · [Camera index](VIEWS.md) · [Back to the workshop](../README.md)
+[Full-size plan](town.jpg) · [Camera index](VIEWS.md) · [Back to the workshop](../README.md)
 
-[Film](film/README.md) · [Gallery](GALLERY.md) · [Русский](RU.md) · [Français](FR.md)
+[Film](film/README.md) · [Gallery](GALLERY.md)
 
 [![Plan of v84 showing the forest path, gate and station](town.jpg)](town.jpg)
 
@@ -56,6 +56,11 @@ For each straight segment the script checks a 1.2 m wide box from Z = 0.20 to 2.
 
 [See how the trial detour clears the hedge](../studies/forest/README.md). The released scene remains unchanged.
 
+<details>
+<summary>Other languages</summary>
+
+[Français](FR.md) · [Русский](RU.md)
+
 ## По-русски
 
 [Откройте план города](town-ru.jpg). Буква **A** отмечает тропу за усадьбой. В модели кусты и две ели мешают пройти к лесной лестнице. Остаётся выяснить, где именно в игре находится калитка. **B** отмечает путь от ворот к фонтану, а **C** — подъём к вокзалу.
@@ -65,3 +70,5 @@ For each straight segment the script checks a 1.2 m wide box from Z = 0.20 to 2.
 ## En français
 
 Depuis la fontaine, on peut rejoindre la rue, l’usine, le poste de chargement, la gare ou le manoir. Nous cherchons à situer ces cinq chemins dans une seule maquette. **A** indique le sentier derrière le manoir, **B** le passage du portail à la fontaine et **C** la montée vers la gare. La position de la grille du bois reste à vérifier. [Indiquez un repère et le moment où il apparaît](https://github.com/zbrvvk/valadilene-workshop/issues/5). Une observation en français suffit.
+
+</details>

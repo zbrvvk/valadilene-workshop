@@ -1,15 +1,20 @@
-# Valadilène · Du Grand Hôtel à la gare
+# Valadilène
 
-[Download MP4 · 21 s](https://github.com/zbrvvk/valadilene-workshop/raw/refs/heads/main/docs/film/Valadilene.mp4) · [Still gallery](../GALLERY.md) · [Town map](../TOWN.md) · [Workshop](../../README.md)
+[**Download the silent film · MP4 · 1:26**](https://github.com/zbrvvk/valadilene-workshop/raw/refs/heads/main/docs/film/Valadilene.mp4)　 · 　[Ten stills](../GALLERY.md)　 · 　[Town plan](../TOWN.md)　 · 　[Workshop](../../README.md)
 
-![Silent tour of the model. The hotel, fountain and tree-lined path lead to the factory bridge, then the manor, station entrance and platform.](tour.webp)
+[![An empty seat and a cup of coffee in the carriage. Download the film.](compartment.jpg)](https://github.com/zbrvvk/valadilene-workshop/raw/refs/heads/main/docs/film/Valadilene.mp4)
 
-Seven camera moves through the **v84** model, with cuts between locations. Each number identifies the nearby Blender camera. The route between shots is still being studied.
+*One place has been set by the window.*
 
-**От гостиницы до перрона.** Семь ракурсов модели v84. Цифры в кадре помогут найти место в [указателе камер](../VIEWS.md). Ролик без звука. [О проекте по-русски](../RU.md).
+At **00:32**, look between the trees for the factory wheel. At **00:51**, the green arch of the station comes into view. By **01:18**, the whole town has narrowed to a cup on a table.
 
-**Du Grand Hôtel au quai.** Les numéros indiquent les caméras de la maquette. [Découvrir le projet en français](../FR.md).
+<details>
+<summary>How the film was made</summary>
 
-The film and gallery use a custom renderer with simplified materials, new lighting and atmospheric haze. [Compare with a Blender Cycles test](../bridge.jpg). No game footage or soundtrack is included.
+This cut brings together the original Blender film and two shots from the workshop study. The slow moves along the [factory path](065.jpg) and towards the [station entrance](074.jpg) use full-size stills rendered from v84 with simplified materials and lighting. [Compare the bridge in Cycles](../bridge.jpg).
 
-[Credits and rights](../../RIGHTS.md)
+The film cuts between places. The [town plan](../TOWN.md) shows which paths we have checked. The public cut contains no audio or game footage.
+
+</details>
+
+[Camera index](../VIEWS.md) · [Credits and rights](../../RIGHTS.md)

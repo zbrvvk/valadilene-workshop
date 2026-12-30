@@ -1,37 +1,41 @@
-[![Valadilène · Syberia in Blender. Watch the 21-second film from the hotel to the station.](docs/film/cover.jpg)](docs/film/README.md)
+[![Valadilène. A clockwork train crosses the viaduct at dusk. Open the film.](docs/film/cover.jpg)](docs/film/README.md)
 
-**[Film · 21 s](docs/film/README.md) · [Gallery](docs/GALLERY.md) · [Map](docs/TOWN.md) · [Download](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
+<p align="center"><b><a href="https://github.com/zbrvvk/valadilene-workshop/raw/refs/heads/main/docs/film/Valadilene.mp4">Download film · 1:26</a></b>　 · 　<a href="docs/GALLERY.md">Gallery</a>　 · 　<a href="docs/TOWN.md">Town plan</a>　 · 　<a href="https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend">Blender file</a></p>
 
-[По-русски](docs/RU.md) · [En français](docs/FR.md)
+*Someone has left a cup of coffee on the train.*
 
-# Valadilène in Blender
+The street is still wet. A coat hangs by the empty hotel desk. Beyond the trees, you can just make out the name on the iron bridge.
 
-Remember the waterwheel behind the trees? Walk a little closer and the ironwork spells out *Voralberg*.
+[![Moving view through the iron arches of the Voralberg factory bridge. Open the film and its notes.](docs/film/tour.webp)](docs/film/README.md)
 
-We’re rebuilding the town from Benoît Sokal’s *Syberia* (2002) as one editable 3D model. The original game cuts from one fixed view to the next. In Blender we can turn the camera and see what has to fit between them.
+We’re rebuilding Valadilène from Benoît Sokal’s *Syberia* (2002) in Blender. In the game the camera cuts away just as you turn a corner. Here you can look back.
 
-[![The path past the bench to the waterwheel and the covered bridge](docs/film/065-sm.jpg)](docs/film/065.jpg)
+### A question at the water’s edge
 
-*065 · The factory path. Explore [ten views of the town](docs/GALLERY.md).*
+Where was the gate to the woods? In the [PC playthrough](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), watch the railings between **1:14:31 and 1:15:01**. Can you spot the same landmark on both sides of the cut?
 
-## Can you place the forest gate?
+[Leave a timestamp and a landmark in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5). Any language is welcome. [Our first path](studies/forest/README.md) went through a hedge. A detour just 88 cm longer clears the trees in our model. The gate is still a mystery.
 
-In our first layout, the path behind the manor ran straight through a hedge. [An extra 88 cm took it around the trees](studies/forest/README.md). The gate’s position is still a guess.
+[![Workshop ticket. Download the editable Blender scene, v84, 377 MiB.](docs/film/ticket.png)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
 
-Watch [30 seconds of the PC playthrough](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) from **01:14:31 to 01:15:01**. Which side of the bridge is the gate on? [Leave a timestamp and one landmark](https://github.com/zbrvvk/valadilene-workshop/issues/5). English, Russian and French are welcome. No Blender experience needed.
+Open [release v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84) in **Blender 4.3.2** with automatic script execution disabled. Start at the covered bridge, camera **067**, or [follow the five paths from the fountain](studies/fountain/README.md).
 
-[![The station entrance, with its green metal canopy and brass arches](docs/film/074-sm.jpg)](docs/film/074.jpg)
+<details>
+<summary>How to change the view</summary>
 
-*074 · The station entrance. [Find the five paths from the fountain](studies/fountain/README.md).*
+Choose a [numbered camera](docs/VIEWS.md) in the Outliner. With the pointer over the 3D view, press **Ctrl + Numpad 0**, then **F12** to render. Keep collection 99 hidden and use one gate state at a time.
 
-## Open the town
+The main scene has 58 cameras. [Two street views](https://github.com/zbrvvk/valadilene-workshop/issues/1) still need a place in town. The scene has no playable character. The source archives contain tools and notes. Download the **.blend** asset for the model.
 
-1. [Download the .blend file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) (377 MiB) from [release v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The source archives contain tools and notes.
-2. Open in Blender 4.3.2 with automatic script execution disabled. Start at camera **067**, the factory bridge.
-3. Choose a [numbered camera](docs/VIEWS.md) in the Outliner. With the pointer over the 3D view, press **Ctrl + Numpad 0**, then **F12** to render.
+</details>
 
-The main scene has 58 cameras. [Two street views](https://github.com/zbrvvk/valadilene-workshop/issues/1) still need a place in town. Keep collection 99 hidden and use one gate state at a time. This is a work in progress with no playable character.
+[Contribute](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
 
-[Propose an edit](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
+<details>
+<summary>Other languages</summary>
+
+[Français](docs/FR.md) · [Русский](docs/RU.md)
+
+</details>
 
 Independent, non-commercial fan project with AI-assisted modelling and review. No permission or endorsement from Microids. No open licence is granted for the designs or reconstruction. Please share links and timestamps only, without game assets or personal data.
