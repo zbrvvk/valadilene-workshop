@@ -106,7 +106,7 @@ def district(i, n, x, y):
             return 'H'
         if starts(('Allée', 'Bordure')):
             link = serial(n) // (2 if starts('Bordure') else 1)
-            return {0:'H', 3:'N', 4:'P', 5:'X'}.get(link, 'E')
+            return {0:'H', 3:'N', 4:'P', 5:'X', 6:'X', 7:'X', 8:'X', 9:'X', 18:'X'}.get(link, 'E')
         if starts('Retour • Ateliers'):
             return 'E'
         if starts('Retour • Pignon'):
@@ -134,6 +134,8 @@ def district(i, n, x, y):
             return {3:'H', 4:'H', 5:'P', 7:'F', 8:'X'}.get(j, 'E')
         return 'P' if j == 27 else 'E' if j >= 10 else 'H' if j >= 5 else 'F'
     if i == 27:
+        if n in ('Sapins • vallée.219', 'Sapins • vallée.189'):
+            return 'X'
         if starts(('Sapins • rive', 'Lisière', 'Crête')) or (y > 58 and x > 42 and y < 140):
             return 'F'
         if x > 45 and -35 <= y <= 40:

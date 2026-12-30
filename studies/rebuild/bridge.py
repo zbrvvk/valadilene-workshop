@@ -132,6 +132,83 @@ def _margin(obj, pts, family, material):
             pts[ids] += offset
 
 
+def _apron(objects):
+    """Join the existing six paving columns to the curved pavement.
+
+    The old cross-street bedding rails are no longer under the hotel and
+    canal facades. Remove the eleven remaining blocks, keeping the unchanged
+    background stonework. Refit the apron and its matching edge together.
+    """
+    rails = objects['Pont • canal | roc']
+    pts = _read(rails)
+    pieces = [ids for ids in _islands(rails.data)
+              if np.all((pts[ids, 0] > .95) & (pts[ids, 0] < 1.19))
+              and np.isclose(pts[ids, 2].max(), .283, atol=1e-5)]
+    if len(pieces) != 11 or any(len(ids) != 8 for ids in pieces):
+        raise ValueError('Unexpected former cross-street bedding')
+    _write(rails, pts, pts, [i for ids in pieces for i in ids])
+    yield rails.name
+    edge = _read(objects['Pont • trottoir courbe | pavéPont'])[:, 0].min()
+    if abs(edge - 1.17832) > .001:
+        raise ValueError('Unexpected curved pavement edge')
+    hotel_front = _read(objects['Retour • Aile de l’hôtel | 0'])[:, 1].min()
+    for material in ('pavéPont', 'bordPont'):
+        item = objects['Pont • terre humide | ' + material]
+        source = _read(item)
+        fitted = source.copy()
+        lo, hi = source[:, 0].min(), source[:, 0].max()
+        if abs(lo + 1.8915) > .001 or abs(hi - .7555) > .001:
+            raise ValueError('Unexpected hotel apron')
+        fitted[:, 0] = lo + (source[:, 0] - lo) * (edge - lo) / (hi - lo)
+        if material == 'pavéPont':
+            # The north edge stops at the plinth, not inside the hotel.
+            south, north = source[:, 1].min(), source[:, 1].max()
+            limit = min(hotel_front - .045, north)
+            fitted[:, 1] = south + (source[:, 1] - south) * (limit - south) / (north - south)
+        _write(item, source, fitted, [])
+        yield item.name
+
+
+def _footprints(objects):
+    """Cull low pavement and grass islands left inside either wall.
+
+    Keep the underlying ground solids. A plant or slab touching an edge is
+    retained whenever a part of it falls outside that footprint.
+    """
+    hotel_front = _read(objects['Retour • Aile de l’hôtel | 0'])[:, 1].min()
+    if not -2.82 < hotel_front < -.05:
+        raise ValueError('Expected a setback of 2.50–5.25 m at the hotel')
+    wall = _read(objects['Pont • deux baies | chauxPont'])
+    base = wall[0, :2]
+    end = wall[1, :2]
+    tangent = end - base
+    tangent /= np.linalg.norm(tangent)
+    normal = np.array([-tangent[1], tangent[0]])
+    depth = (wall[2, :2] - end) @ normal
+    if not 4.0 < depth < 4.1:
+        raise ValueError('Unexpected two-bay wall depth')
+    for obj in objects:
+        if not obj.name.startswith('Pont • '):
+            continue
+        family, _, material = obj.name[len('Pont • '):].partition(' | ')
+        if family not in ('canal', 'chaussée', 'mobilier des rives', 'rive nord',
+                          'terre humide', 'trottoir courbe', 'lierre et tentures de mousse'):
+            continue
+        source = _read(obj)
+        x, y, z = source.T
+        hotel = (x > -1.68) & (x < 1.635) & (y > hotel_front) & (y < hotel_front + 10.1)
+        d = (source[:, :2] - base) @ normal
+        wing = ((x > base[0]) & (d > 0) & (d < depth)
+                & ((source[:, :2] - end) @ tangent < 0))
+        covered = (hotel | wing) & (z < .55)
+        if not covered.any():
+            continue
+        remove = [i for part in _islands(obj.data) if covered[part].all()
+                  and z[part].max() > .05 for i in part]
+        if remove and _write(obj, source, source, remove):
+            yield obj.name
+
+
 def build(dx):
     """Return the exact set of modified mesh object names."""
     if abs(dx + 17.4) > 1.e-4:
@@ -213,5 +290,7 @@ def build(dx):
                 raise ValueError('Unexpected mesh coordinates: ' + name)
             edited.add(name)
     bpy.context.view_layer.update()
+    edited.update(_apron(objects))
+    edited.update(_footprints(objects))
     print('Bridge edits', len(edited))
     return edited

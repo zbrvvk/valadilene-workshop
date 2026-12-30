@@ -16,7 +16,7 @@ from layout import BLOCKS, district
 DX = -17.4
 SOURCE = '0740a0934a6ed6681f84f98510e0786fc7e2b8c7494c588a1cdb27c24b8b2327'
 ESTATE = (-14, -16.4)
-POSES = {'E': ESTATE, 'N': (-56, -16.4), 'H': (56, 0), 'P': (DX, 0)}
+POSES = {'E': ESTATE, 'N': (-56, -16.4), 'H': (56, 2.75), 'P': (DX, 0)}
 
 
 def pose(o, group):
@@ -193,14 +193,21 @@ def assemble(output, manifest):
             pose(o, g)
     # Re-aim the approach, retaining the original lens and sensor shift.
     approach = next(o for o in town.objects if o.name.startswith('173 ·'))
-    approach.location = (-4.0, -6.3, 1.63)
-    approach.rotation_euler.z = -math.pi / 2 - .48
-    approach.rotation_euler.x = math.pi / 2 + .025
+    approach.location = (-8.8, -1.85, 3.25)
+    approach.rotation_euler.z = -math.pi / 2 - .46
+    approach.rotation_euler.x = math.pi / 2 - .03
     bpy.context.view_layer.update()
     print('Rebuilding terrain', flush=True)
     import bank, bridge
     edits = bank.build(DX) | bridge.build(DX)
-    from frontage import extend, clean_links
+    import seat, garden, roots, lamps, observations, feet
+    from frontage import extend, clean_links, end_pier
+    edits.update(seat.build())
+    edits.update(garden.build(reserve))
+    edits.update(roots.build())
+    edits.update(lamps.build())
+    edits.update(feet.build())
+    end_pier()
     extend()
     bpy.context.view_layer.update()
     edits.update(clean_links(town))
@@ -208,11 +215,18 @@ def assemble(output, manifest):
         if n in groups:
             groups[n] = 'T'
     maps()
+    observations.build(town)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'XCIV · Gate to fountain, south of road. Shared watercourse under test.'
+    town['street_layout'] = 'XCV · Gate to fountain, south of road. Shared watercourse under test.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
+    for s in bpy.data.scenes:
+        # Each copied scene must composite its own render.
+        if s.node_tree:
+            for node in s.node_tree.nodes:
+                if node.type == 'R_LAYERS':
+                    node.scene = s
     for s in bpy.data.scenes:
         print(s.name, len(s.objects), s.camera.name, flush=True)
     print('Groups', collections.Counter(groups.values()), flush=True)

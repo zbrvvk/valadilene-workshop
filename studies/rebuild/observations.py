@@ -1,0 +1,32 @@
+"""Additional inspection cameras. None are part of the numbered reference set."""
+import bpy
+from mathutils import Vector
+
+LOOKS = (
+    ('Along Grand-Rue', (-26.9,-8.3,1.72), (1,-8.3,3.15), 24),
+    ('Bakery from opposite pavement', (-29.91,-12.78,1.7), (-30,-.25,4.65), 21),
+    ('Approach to the bridge', (-17,-8,1.84), (13,-10.1,2.85), 30),
+    ('From the lamp at the gate', (-14.6,-14.2,1.68), (-6.1,5.8,3.19), 31),
+    ('From the hotel', (-6,-2.9,1.67), (-14,-16.4,1.76), 36),
+)
+
+
+def build(town):
+    scene=town.copy()
+    scene.name='08 · Grand-Rue · street level'
+    scene['purpose']='Inspect the geometry at eye level. These are new model views.'
+    for i,(name,eye,target,lens) in enumerate(LOOKS):
+        key='Street · '+name
+        data=bpy.data.cameras.new(key)
+        data.lens=lens
+        data.clip_start=.025
+        data.clip_end=440
+        data.sensor_width=36
+        data.passepartout_alpha=.93
+        camera=bpy.data.objects.new(key,data)
+        scene.collection.objects.link(camera)
+        camera.location=eye
+        camera.rotation_euler=(Vector(target)-Vector(eye)).to_track_quat('-Z','Y').to_euler()
+        if not i:
+            scene.camera=camera
+    return scene

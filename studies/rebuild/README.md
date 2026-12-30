@@ -4,15 +4,19 @@
 
 ![Blender plan of the road, gateway, courtyard and the two crossings](road.webp)
 
-## XCIV · Crossing the street
+## XCV · Walking to the gate
 
 The entrance faces the hotel side of Grand-Rue. The gate is 8 m west of the hotel door along the model’s X axis. The fountain is 24 m inside the estate. These are working dimensions. The [street sequence](../gate/README.md) supports the order of the buildings and the side of the road.
+
+![Gate 061 seen from the road in XCV](061.webp)
 
 The camera looking back from across the bridge shows the two arched windows again. The first assembly had trees in front of the lens and a house cutting through the hotel wing.
 
 ![View 102 looking back across the rebuilt bridge](102.webp)
 
-[Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). In the opposite direction, the near lamp still falls outside the frame of 173. The corner of the hotel, the wall end and the width of the approach need a second pass.
+[Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The image above is the XCIV study. In XCV we set the hotel back 2.75 m, fitted the end pier to the right bank and checked [the approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) again. Both lamps now fit in 173. We kept its lens and shift, and changed the camera position and aim.
+
+The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [five additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
 
 ### How the model changed
 
@@ -20,7 +24,9 @@ The camera looking back from across the bridge shows the two arched windows agai
 - [The channel and pavement](bank.py) use 19 ground sections. The sidewalk opening now meets the gate. The two water levels differ by about 42 cm. A short spill joins them. Their connection is a model test.
 - [The bend at the bridge](bridge.py) keeps the glass and ironwork together as the two windows move. [The wall](frontage.py) extends towards the bridge. The linked overview no longer draws retired parts and multiple gate poses at once.
 
-After reopening XCIV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [covered bridge render](067.webp) and plan use XCIII-Walls as the starting point. The public build follows the same layout with the earlier model’s details.
+- [The bench](seat.py) sits on the pavement. We tested 60 points on its four feet. [The garden](garden.py) uses 184 refitted stones at the fork. The [church lamps](lamps.py), [lamp feet](feet.py) and [trees](roots.py) now follow the local ground.
+
+After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [covered bridge render](067.webp) and plan use XCIII-Walls as the starting point. The public build follows the same layout with the earlier model’s details.
 
 ## Build from v84.2
 
@@ -36,9 +42,9 @@ python3 studies/rebuild/compare.py before.json after.json placement.json -17.4
 
 Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,562 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,521 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
-## Earlier trial
+## Earlier trial before the hotel moved
 
 The first full assembly puts the notary, bakery and hotel on the same side of the street. Across the road the gates open into the courtyard. The station, gardens, covered bridge and factory move with the fountain. View 101 with the second arch has its own study scene until a fixed landmark places it.
 

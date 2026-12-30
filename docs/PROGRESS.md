@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · From the pavement
+
+[Look up at the factory gate](../studies/rebuild/061.webp) from the rebuilt street. In [XCV](../studies/rebuild/README.md) we moved the hotel back, fitted the last pier of the striped wall and set the bench on four feet. Five new cameras in scene 08 show what a person on the street would see. The placement check passed on 4,532 objects in the workshop build and 4,521 in the build from the public model.
+
 ## 30 December 2026 · Moving the full estate
 
 The first full assembly keeps the gate, courtyard and factory together across the road from the hotel. [See the placement check](../studies/rebuild/README.md) and the remaining sightline problem at the bridge. View 101 is now a separate study in this assembly.

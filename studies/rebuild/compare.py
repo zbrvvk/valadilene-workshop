@@ -26,6 +26,16 @@ def measure(a, b, motion):
         if key == 'scenes':
             if not set(val).issubset(new):
                 raise ValueError('lost source scene')
+        elif key == 'frames':
+            # Scene 08 links the same numbered views as 01. All original
+            # view frames must match, and the additional copy must match 01.
+            expected = dict(val)
+            for extra in set(new) - set(val):
+                if not extra.startswith('08 · Grand-Rue'):
+                    raise ValueError('unexpected camera scene')
+                expected[extra] = next(frame for title,frame in val.items() if title.startswith('01 '))
+            if new != expected:
+                raise ValueError('changed camera frames')
         elif val != new:
             raise ValueError(f'changed {key}')
     old, new = a['matrix'], b['matrix']
@@ -62,7 +72,7 @@ def compare(before, after, membership, dx):
     motions = {
         'E': (-1, -14, -16.4),
         'N': (-1, -56, -16.4),
-        'H': (1, 56, 0),
+        'H': (1, 56, 2.75),
         'P': (1, dx, 0),
     }
     missing = set(before) - set(after)

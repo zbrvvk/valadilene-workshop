@@ -12,7 +12,7 @@ def bounds(objects):
 
 def check(town):
     scenes = {s.name[:2]: s for s in bpy.data.scenes}
-    assert town == scenes['01'] and set(scenes) == {'01','02','03','04','05','06','07'}
+    assert town == scenes['01'] and set(scenes) == {'01','02','03','04','05','06','07','08'}
     assert scenes['02'].camera.name.startswith('145 ') and scenes['03'].camera.name.startswith('146 ')
     assert scenes['04'].camera.name.startswith('179 ') and scenes['07'].camera.name.startswith('101 ')
     for scene in scenes.values():
@@ -21,7 +21,7 @@ def check(town):
             assert scene.render.resolution_x*3 == scene.render.resolution_y*4
     cams = {o.name[:3]:o for o in town.objects if o.type == 'CAMERA'}
     assert len(cams) == 57 and '101' not in cams
-    assert all(abs(cams['173'].matrix_world[i][3] - x) < .0001 for i,x in enumerate((-4,-6.3,1.63)))
+    assert all(abs(cams['173'].matrix_world[i][3] - x) < .0001 for i,x in enumerate((-8.8,-1.85,3.25)))
     plan = scenes['05']
     shared = set(plan.objects) - {plan.camera}
     assert shared == set(scenes['06'].objects) - {scenes['06'].camera}
@@ -71,3 +71,12 @@ def check(town):
 if __name__ == '__main__':
     bpy.context.view_layer.update()
     check(bpy.context.scene)
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import seat, garden, roots, lamps, feet
+    seat.verify()
+    garden.check(bpy.data.objects[garden.PAVING])
+    roots.check()
+    lamps.check()
+    feet.check()
