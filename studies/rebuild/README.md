@@ -14,6 +14,12 @@ The churchyard test checks 9,660 samples of the walk, 300 railing contacts and 2
 
 On the way back, [three cut tree trunks](bend.py) have their missing sections and [the alders](canopy.py) now branch out from their original limbs. We kept the early crowns in reserve. The [church skyline](ridge.py) uses the dedicated horizon in scene 04. Behind the manor the [ridge](rear_grade.py) previously rose through camera 183. Its summit and the camera stayed fixed while the lower slope moved clear of the garden.
 
+### One waterway, two crossings
+
+The strongest link is in [the opening at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109). The sloping rail with repeating iron arches crosses the foreground. Beyond it, the water extends past the mill wheel on the left to the covered bridge. The embankment on the right leads towards the other end of that bridge. Both crossings appear at once.
+
+[At 1:55](https://archive.org/details/PC_Longplay_382_Syberia?t=115) the projecting gable and the road come into view. [At 1:57](https://archive.org/details/PC_Longplay_382_Syberia?t=117) the railing, bench, lamp, wheel, rose and wall share a frame. These views support one waterway. They do not locate the separate second arch in 101, or fix either bank in metres.
+
 ### Two windows disagree
 
 Compare the upper window in the curved wing with the upper hall window beside the rose. These are horizontal separations in 800 × 600 frames. The PC figures are estimates. The model values project the centres of the glass even where another surface hides them.
@@ -119,7 +125,7 @@ The first full assembly puts the notary, bakery and hotel on the same side of th
 
 ### What failed in the trial
 
-The [approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) shows the arched bridge and the factory in one frame. Moving the bridge beyond the workshops would put the rose window behind the camera. We instead tested a channel running from the factory under the street bridge. The trial still has problems. The hotel return blocks the left bank in 173 and the old pavement does not reach the new abutment. The shared watercourse remains a hypothesis.
+The [approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) shows the arched bridge and the factory in one frame. Moving the bridge beyond the workshops would put the rose window behind the camera. We instead tested a channel running from the factory under the street bridge. The trial still has problems. The hotel return blocks the left bank in 173 and the old pavement does not reach the new abutment. The opening sequence above later supplied a much stronger link between the crossings.
 
 ### First full assembly check
 

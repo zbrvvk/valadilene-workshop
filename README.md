@@ -12,7 +12,7 @@ Walk towards the church, from left to right on the plan. The notary, bakery and 
 
 [![The courtyard and the path from its fountain to the factory, two Blender views of XCVI](studies/rebuild/court.webp)](studies/rebuild/README.md#xcvi--from-the-gate-to-the-works)
 
-Take the path between the two lamps on the left of the fountain. The covered bridge leads to the works. In this study the street bridge and the covered bridge span one channel. The connection is still under review.
+Take the path between the two lamps on the left of the fountain. The covered bridge leads to the works. In [the opening scene at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109), you can see this bridge from the street bridge. The mill wheel is on the left bank in that view. We are still checking the angle of the factory.
 
 ## The station
 

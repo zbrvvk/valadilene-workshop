@@ -8,6 +8,8 @@
 
 The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. At the bridge, the street narrows. It now meets the climb to the church. The direction of the climb and the western extent of the wall are estimates. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
 
+From the iron rail of the street bridge, [look towards the mill wheel and covered bridge](../studies/rebuild/README.md#one-waterway-two-crossings). Both bridges appear in the opening sequence. The [spacing of the two factory windows](../studies/rebuild/README.md#two-windows-disagree) still conflicts with our street view.
+
 ## Earlier model layout
 
 **The maps below document existing geometry. Do not use them to place the factory gate.** Two other connections remain open. How does the forest gate lead to the bridge? Where does the manor garden meet the maze? The 2002 PC game cuts away at both places. A fixed landmark on either side of a cut could change where we put an entire street.
