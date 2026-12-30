@@ -105,10 +105,21 @@ if __name__ == '__main__':
     spillway.check()
     import quayside, gate_foot, climb_edge
     quayside.check()
+    import mill_depth, hall_end
+    mill_depth.check()
+    hall_end.check()
+    import hall_contacts
+    hall_contacts.check()
+    import wing_contacts
+    wing_contacts.check()
     import wheel, bearing
     wheel.check()
     bearing.check()
     gate_foot.check()
+    import mortar
+    mortar.check()
+    import key_stem
+    key_stem.check()
     import street_apron
     street_apron.check()
     climb_edge.check()

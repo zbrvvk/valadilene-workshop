@@ -4,11 +4,27 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## CII · The mill wing
+
+[![Before and after shortening the mill wing. From above, from the covered bridge and from Grand-Rue.](wing.webp)](wing.webp)
+
+The brown roof belongs to the mill wing, the blue panes to the wing and main hall. The two rows use the same workshop geometry at the river end, the same cameras and the same crops. For clarity the [Blender study](window_study.py) isolates these two structures. The wheel, bridges, trees and other buildings are omitted.
+
+**What changed.** In [the view at 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935), part of a second upper hall window appears behind the lettering on the bridge. Our long wing passed through the window. At the exposed end of the hall, the last 1.12 m of each of two panes projected beyond the brickwork. We pulled back [the rear wall of the wing](mill_depth.py) by two bays and [extended the hall masonry](hall_end.py). The gable facing the water, wheel, axle and river stayed in place. All [190 parts of the last pair of windows](hall_contacts.py) connect to the masonry. The [trim on the wing](wing_contacts.py) stays attached.
+
+**What this fixes.** In camera 067 the wing now blocks 59 out of 861 sample points on the second upper window, down from 827. The new length of 5.53 m and the gap behind the wing are a trial. In [the street view at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205), the arched wing window and the hall window next to the rose should be distinguishable. In 173 the wing still hides both hall windows. The window emerging on the far left in the lower right image is a different bay.
+
+To inspect the two buildings alone, use a new output folder. The command writes three PNGs at twice the size of the PC frame.
+
+```sh
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P studies/rebuild/window_study.py -- crossing.blend mill-views
+```
+
 ## Inside the gate
 
 [![The Voralberg gate opens onto the path to the fountain](open-gate.webp)](open-gate.webp)
 
-This is a detail trial on the CI street, using the open leaf from 186 and the new key stem. Compare [the approach at 30:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1821) with [the return at 1:47:56](https://archive.org/details/PC_Longplay_382_Syberia?t=6476). Both shots look into the garden. They cannot identify which shop would be visible from inside the gate.
+This detail trial on the CI street shows the open leaf from 186 and the new key stem. Both the key and the mortar repair are part of the CII build. Compare [the approach at 30:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1821) with [the return at 1:47:56](https://archive.org/details/PC_Longplay_382_Syberia?t=6476). Both shots look into the garden. They cannot identify which shop would be visible from inside the gate.
 
 The view through the gate revealed a loose key and rivet heads. In all three poses, [a short stem and crosspin](key_stem.py) connect the key to the housing. The working dimensions are estimates. Each pose retains the original outline and 22 rivet heads. On either side of the entrance, light leaked through nine joints in the garden wall. We tested [recessed mortar](mortar.py) using the material already present in the gate piers.
 
@@ -70,7 +86,7 @@ In 173 the wing almost hides the next window. Passing the route tests does not s
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/windows.py
 ```
 
-A [second test](occlusion.py) aims at a 21 × 41 grid on each pane. Counting from the rose towards the mill, the tower blocks 0 of 861 samples on the first upper window and 827 on the next one in 067. In 173 it blocks all 861 on both. Other structures are excluded from this test. We found 80 cm of the second pane inside the solid brickwork, across its full width. Reframing alone cannot expose that part.
+On the longer wing in CI, a [second test](occlusion.py) aims at a 21 × 41 grid on each pane. Counting from the rose towards the mill, the tower blocks 0 of 861 samples on the first upper window and 827 on the next one in 067. In 173 it blocks all 861 on both. Other structures are excluded from this test. We found 80 cm of the second pane inside the solid brickwork, across its full width. Reframing alone cannot expose that part.
 
 ```sh
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/occlusion.py
@@ -168,7 +184,7 @@ blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/reb
 
 Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the closed gate, **04** for the climb to the church, **07** for the second arch, and **08** for the open gate and street-level views. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,239 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,236 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Historical placement trial
 

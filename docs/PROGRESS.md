@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · Two windows behind the wheel
+
+[CII](../studies/rebuild/README.md#cii--the-mill-wing) tests a shorter wing with the same river frontage. We repaired the brickwork behind the end windows and checked the attachments of the frames. [Compare three views](../studies/rebuild/wing.webp). The covered bridge view improved. The street still hides the two windows beside the rose. On Grand-Rue we fixed the key stem, rivets and 18 open mortar joints at the factory gate.
+
 ## 30 December 2026 · The wheel and its bearing
 
 [CI](../studies/rebuild/README.md#ci--at-the-waters-edge) fits the paddles to both the water and the old rim. The bearing, 197 smaller parts and quay railing have been checked against the surrounding meshes. We also repaired the factory gate hardware and the road leading up to the church. [Why the wing stayed in place](../studies/rebuild/README.md#would-moving-the-tower-fix-it).
