@@ -178,6 +178,24 @@ for i in [850,860]:
     pose(str(i+2),'067',(-7,26,3),(-0.32,1,-0.86),50,143)
     pose(str(i+3),'067',(-10,26,4),(-0.73,1,-0.69),50,103)
     pose(str(i+4),'067',(3,26,3),(0.14,1,-1.62),50,189)
+# Scale model: omit individual grass blades and use a common terrain finish.
+for obj in s.objects:
+    if obj.type!='MESH': continue
+    name=obj.name.lower()
+    if name.startswith(('cour • parterres | ', "chemin de l'usine | ", "tilleuls | ", "jardin ouest | ")) and any(name.endswith(u) for u in ('if3','if0','herbec','herbes')):
+        obj.hide_render=True
+    if name.startswith(('lxxx · cour • brins', 'parvis • herbe |', 'x 11 · gare • friche','lxxx · pluie au pied des réverbères')):
+        obj.hide_render=True
+    if name.startswith(('sol.','sol ','fond de vallée','labyrinthe • prairie','cour • fond','passerelle • rive ouest | cobble','chemin de l\'usine | herbec','liaison • sol')) or name=='sol':
+        for slot in obj.material_slots:
+            slot.link='OBJECT'
+            slot.material=earth
+sun.data.angle=0.105
+s.view_settings.exposure=-0.08
+pose('855','067',(3,24,2),(-0.67,1,-1.07),50,199)
+pose('856','067',(0,28,2),(-0.48,1,-1.04),50,185)
+pose('857','067',(0,28,2),(-0.96,1,-0.65),50,149)
+pose('858','067',(2,28,2),(0.06,1,-2.62),50,208)
 for k in views:
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
