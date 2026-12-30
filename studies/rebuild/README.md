@@ -2,7 +2,7 @@
 
 [Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Earlier map](../../docs/TOWN.md)
 
-![Blender plan of the road, gateway, courtyard and the two crossings](road.webp)
+![Blender plan of the road, gateway, courtyard the two crossings and the climb to the church](avenue.webp)
 
 ## XCVII · The climb beyond the bridge
 

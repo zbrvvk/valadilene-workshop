@@ -2,11 +2,11 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Previous layout](town.jpg)
 
-## The corrected street in XCIV
+## The church road in XCVII
 
-[![Rebuilt street with the hotel opposite the factory wall](../studies/rebuild/road.webp)](../studies/rebuild/README.md)
+[![Plan from the notary and hotel to the gate, the two bridges and the churchyard](../studies/rebuild/avenue.webp)](../studies/rebuild/README.md)
 
-The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. We still need a second view to place its ends. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
+The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. At the bridge, the street narrows. It now meets the climb to the church. The direction of the climb and the western extent of the wall are estimates. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
 
 ## Earlier model layout
 

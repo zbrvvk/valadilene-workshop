@@ -8,7 +8,7 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [![The hotel and bakery face the estate across Grand-Rue. The factory gate opens onto the fountain.](studies/rebuild/road.webp)](studies/rebuild/README.md)
 
-Walk towards the church, from left to right on the plan. The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Walk through it and the path reaches the fountain.
+Walk towards the church, from left to right on the plan. The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/avenue.webp).
 
 [![The courtyard and the path from its fountain to the factory, two Blender views of XCVI](studies/rebuild/court.webp)](studies/rebuild/README.md#xcvi--from-the-gate-to-the-works)
 
