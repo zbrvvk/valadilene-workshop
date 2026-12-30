@@ -11,7 +11,8 @@ s.frame_set(s.frame_current)
 import runpy
 runpy.run_path(str(Path(__file__).with_name('streets.py')))['finish_street'](s)
 bpy.context.window.scene=s
-runpy.run_path(str(Path(__file__).with_name('inspect_window.py')))['audit'](s)
+if prefix=='03 ':
+    runpy.run_path(str(Path(__file__).with_name('seat.py')))['repair']()
 cams={o.name[:3]:o for o in s.objects if o.type=='CAMERA'}
 s.render.resolution_percentage=100
 s.render.resolution_x=int(side)
