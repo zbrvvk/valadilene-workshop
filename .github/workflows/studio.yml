@@ -5,11 +5,17 @@ on:
     paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
   contents: read
+  actions: read
 jobs:
-  survey:
+  plates:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        batch: ["cycles 1440 36 090 149 148","cycles 1440 36 109 110","cycles 800 10 088 089 098 150 158 164","cycles 960 14 179","screen 1440 1 067"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 52
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,27 +42,36 @@ jobs:
           mkdir -p "$RUNNER_TEMP/blender"
           tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
-      - name: Build a separate release candidate and reopen it in a new process
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52672053384
+          name: candidate
+          github-token: ${{ github.token }}
+      - run: sha256sum --check v84.1.sha256
+      - name: Capture the Blender window or render the camera
+        env:
+          BATCH: ${{ matrix.batch }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
         run: |
           set -euo pipefail
-          for op in build check; do
-            f=Valadilene-LXXXIV-Community.blend
-            if [[ "$op" == check ]]; then f=Valadilene-v84.1.blend; fi
-            blender -b --factory-startup --disable-autoexec "$f" --python-exit-code 1 -P tools/rebuild.py -- "$op"
-          done
-          sha256sum --check SHA256SUMS
-          sha256sum Valadilene-v84.1.blend | tee v84.1.sha256
-          stat -c '%s' Valadilene-v84.1.blend
+          sudo apt-get -qq update
+          sudo apt-get -qq install imagemagick
+          read -ra args <<< "$BATCH"
+          if [[ "${args[0]}" = screen ]]; then
+            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
+            mkdir -p "$BLENDER_USER_CONFIG"
+            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/rcshoot.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          else
+            blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/rcshoot.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          fi
+      - name: Proofs for visual review
+        if: always()
+        run: python3 tools/studio/proofs.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: candidate
-          path: |
-            Valadilene-v84.1.blend
-            v84.1.sha256
-            v84-geometry.txt
-          compression-level: 0
-          retention-days: 3
+          name: plates-${{ strategy.job-index }}
+          path: proofs/
+          retention-days: 2
           if-no-files-found: error
-      - name: Check samples from all town cameras
-        run: |
-          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/visibility.py
