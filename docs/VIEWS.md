@@ -11,16 +11,16 @@ For 57 views, **exact** means the SHA-256 digest of the research image matches a
 | ID | View | Time | Reference | Pictures |
 |---|---|---|---|---|
 | <a name="cam-053"></a>053 | Grand Hôtel | [00:17:09](https://archive.org/details/PC_Longplay_382_Syberia?t=1029) | nearby | [Render](plates/053.jpg) · [Solid](plates/viewport-053.jpg) |
-| <a name="cam-058"></a>058 | Main street | [00:17:55](https://archive.org/details/PC_Longplay_382_Syberia?t=1075) | exact | [Render](plates/058.jpg) · [Solid](plates/viewport-058.jpg) |
+| <a name="cam-058"></a>058 | Main street | [00:17:55](https://archive.org/details/PC_Longplay_382_Syberia?t=1075) | exact | [Render](plates/058.jpg) · [Solid](plates/viewport-058.jpg) · [Compare](../studies/street/README.md) |
 | <a name="cam-059"></a>059 | Notary’s office | [00:18:57](https://archive.org/details/PC_Longplay_382_Syberia?t=1137) | exact | [Render](plates/059.jpg) |
 | <a name="cam-060"></a>060 | Church railings | [01:27:25](https://archive.org/details/PC_Longplay_382_Syberia?t=5245) | exact | — |
 | <a name="cam-061"></a>061 | Factory gates | [00:29:33](https://archive.org/details/PC_Longplay_382_Syberia?t=1773) | exact | — |
 | <a name="cam-062"></a>062 | Courtyard fountain | [00:30:31](https://archive.org/details/PC_Longplay_382_Syberia?t=1831) | exact | [Render](plates/062.jpg) · [Solid](plates/viewport-062.jpg) |
 | <a name="cam-063"></a>063 | Covered gallery | [00:31:13](https://archive.org/details/PC_Longplay_382_Syberia?t=1873) | exact | [Render](plates/063.jpg) |
 | <a name="cam-064"></a>064 | Path from the fountain | [00:30:45](https://archive.org/details/PC_Longplay_382_Syberia?t=1845) | exact | — |
-| <a name="cam-065"></a>065 | Factory approach | [00:32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=1927) | exact | [Render](plates/065.jpg) · [Solid](plates/viewport-065.jpg) |
-| <a name="cam-066"></a>066 | Factory door | [00:32:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1941) | exact | [Render](plates/066.jpg) |
-| <a name="cam-067"></a>067 | Covered bridge | [00:58:07](https://archive.org/details/PC_Longplay_382_Syberia?t=3487) | nearby | [Render](plates/067.jpg) · [Solid](plates/viewport-067.jpg) |
+| <a name="cam-065"></a>065 | Factory approach | [00:32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=1927) | exact | [Render](plates/065.jpg) · [Solid](plates/viewport-065.jpg) · [Compare](../studies/canopy/README.md) |
+| <a name="cam-066"></a>066 | Factory door | [00:32:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1941) | exact | [Render](plates/066.jpg) · [Compare](../studies/canopy/README.md) |
+| <a name="cam-067"></a>067 | Covered bridge | [00:58:07](https://archive.org/details/PC_Longplay_382_Syberia?t=3487) | nearby | [Render](plates/067.jpg) · [Solid](plates/viewport-067.jpg) · [Compare](../studies/canopy/README.md) |
 | <a name="cam-068"></a>068 | Manor | [00:58:25](https://archive.org/details/PC_Longplay_382_Syberia?t=3505) | exact | [Render](plates/068.jpg) |
 | <a name="cam-069"></a>069 | Manor porch | [00:58:37](https://archive.org/details/PC_Longplay_382_Syberia?t=3517) | exact | [Render](plates/069.jpg) |
 | <a name="cam-070"></a>070 | Hedge maze | [01:00:15](https://archive.org/details/PC_Longplay_382_Syberia?t=3615) | exact | — |
@@ -44,8 +44,8 @@ For 57 views, **exact** means the SHA-256 digest of the research image matches a
 | <a name="cam-105"></a>105 | Lift door | [01:32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=5527) | exact | — |
 | <a name="cam-109"></a>109 | Dam | [01:16:53](https://archive.org/details/PC_Longplay_382_Syberia?t=4613) | exact | — |
 | <a name="cam-110"></a>110 | Climb to the dam | [01:16:49](https://archive.org/details/PC_Longplay_382_Syberia?t=4609) | exact | — |
-| <a name="cam-145"></a>145 | Street corner | [01:14:15](https://archive.org/details/PC_Longplay_382_Syberia?t=4455) | exact | — |
-| <a name="cam-146"></a>146 | Street corner | [00:17:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1041) | exact | — |
+| <a name="cam-145"></a>145 | Street corner | [01:14:15](https://archive.org/details/PC_Longplay_382_Syberia?t=4455) | exact | [Compare](../studies/street/README.md) |
+| <a name="cam-146"></a>146 | Street corner | [00:17:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1041) | exact | [Compare](../studies/street/README.md) |
 | <a name="cam-148"></a>148 | Wooded slope | [01:15:15](https://archive.org/details/PC_Longplay_382_Syberia?t=4515) | exact | — |
 | <a name="cam-149"></a>149 | Far bank | [01:16:05](https://archive.org/details/PC_Longplay_382_Syberia?t=4565) | exact | — |
 | <a name="cam-150"></a>150 | Path to the grotto | [01:21:55](https://archive.org/details/PC_Longplay_382_Syberia?t=4915) | exact | — |

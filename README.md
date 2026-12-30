@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Blender screenshots](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 46 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 48 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -41,13 +41,13 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 <a href="docs/plates/074.jpg"><img src="docs/plates/074.jpg" width="49%" alt="The glazed entrance of the station"></a>
 </p>
 
-*New Cycles renders from [v84](docs/BUILD.md#community-build-v84). [See the station, manor, factory and more](docs/GALLERY.md#the-town-in-cycles).*
+*Cycles renders from our [public builds](docs/BUILD.md). [See the station, manor, factory and more](docs/GALLERY.md#the-town-in-cycles).*
 
 ## Inside the model
 
-[![The town from above in Blender, from the factory across the canal to the church](docs/plates/viewport-town.jpg)](docs/plates/viewport-town.jpg)
+[![The factory on the left, the canal and the glass roof of the station seen from above](docs/plates/town-above.jpg)](docs/plates/town-above.jpg)
 
-*From above, the railway is on the right and the factory on the left. The canal separates the church from the courtyard. [Open the town map](docs/TOWN.md).*
+*Our v84.1 model in a clay finish. Follow the five paths from the fountain. The factory is on the left and the station is on the right. [Open the town map](docs/TOWN.md) · [See the same area in Blender](docs/plates/viewport-town.jpg).*
 
 [![The factory bridge · cast iron and the rose window in Blender](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
 
@@ -66,7 +66,7 @@ In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syber
 
 **[Share a clue in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5)**. Can you see the same landmark before and after the cut? Two timestamps and a short description will help. Any language is welcome.
 
-Prefer working in Blender? [Check the canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
+Prefer working in Blender? [Follow the same canopy in three views](studies/canopy/README.md) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
 
 [![Download the editable v84.1 model](docs/plates/ticket.svg)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 

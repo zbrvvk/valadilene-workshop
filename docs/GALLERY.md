@@ -2,7 +2,7 @@
 
 [Download v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
-[Earlier renders](#from-the-bakery-to-the-viaduct) · [New renders](#the-town-in-cycles) · [Blender windows](#inside-the-blender-scene)
+[Earlier renders](#from-the-bakery-to-the-viaduct) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 
 ## From the bakery to the viaduct
 
@@ -34,7 +34,7 @@ Eleven views from our earlier XXVI Blender scene, at 1440 × 810. The public tow
 
 ## The town in Cycles
 
-These are new renders of the public v84 model in Blender 4.3.2. The camera numbers lead to the source times in the PC game. Lighting and fog vary between studies. Open any picture at full size to check a detail.
+We rendered the public model in Blender 4.3.2. The factory approach and bridge (065 and 067) use v84.1. The other views in this section use v84. The camera numbers lead to the source times in the PC game. Lighting and fog vary between studies. Open any picture at full size to check a detail.
 
 <p align="center">
 <a href="plates/053.jpg"><img src="plates/053.jpg" width="49%" alt="Grand Hôtel beneath the two lamps"></a>
@@ -50,7 +50,7 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 *[059](VIEWS.md#cam-059) Notary’s office　 ·　[062](VIEWS.md#cam-062) Courtyard fountain*
 
-[Can you place the other two street corners?](https://github.com/zbrvvk/valadilene-workshop/issues/1) · [Follow the five paths around the fountain](../studies/fountain/README.md)
+[Compare the two unplaced street corners](../studies/street/README.md) · [Follow the five paths around the fountain](../studies/fountain/README.md)
 
 <p align="center">
 <a href="plates/065.jpg"><img src="plates/065.jpg" width="49%" alt="The tree and the iron bench on the walk to the factory"></a>
@@ -66,7 +66,7 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 *[067](VIEWS.md#cam-067) Covered bridge　 ·　[063](VIEWS.md#cam-063) Covered gallery*
 
-[Which canopy are we looking at?](https://github.com/zbrvvk/valadilene-workshop/issues/2) Follow the ribs above the **door** in 066. The roof in the foreground of 067 belongs to the **bridge**. The doorway sits across the river.
+[Follow the orange canopy in three views](../studies/canopy/README.md) Follow the ribs above the **door** in 066. The roof in the foreground of 067 belongs to the **bridge**. The doorway sits across the river.
 
 <p align="center">
 <a href="plates/079.jpg"><img src="plates/079.jpg" width="49%" alt="The crane, stairs and rose window inside the factory"></a>
@@ -111,6 +111,14 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 [Help check the steps behind the locomotive](https://github.com/zbrvvk/valadilene-workshop/issues/4). The column and the bench are useful landmarks when you switch sides.
 
+## From above
+
+[![The factory on the left, the canal and the glass roof of the station seen from above](plates/town-above.jpg)](plates/town-above.jpg)
+
+[![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
+
+*Two orthographic views of the same town in v84.1. We used clay materials and left out fog, fine grass and overlapping patches of ground so you can follow the paths. The backs of many buildings are still blank. [See the working map](TOWN.md).*
+
 ## Inside the Blender scene
 
 [![The town from above in Blender, from the factory across the canal to the church](plates/viewport-town.jpg)](plates/viewport-town.jpg)
@@ -122,7 +130,7 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 *The factory and the town centre in v84.1. The streets are still an early draft. [Trace the roads on the plan](TOWN.md).*
 
-The 13 views below were captured in Blender 4.3.2 in Solid mode with v84. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
+The 13 views below show Blender 4.3.2 in Solid mode. The covered bridge (067) is the startup window in v84.1. The others show v84. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
 
 ### The hotel and the bakery
 

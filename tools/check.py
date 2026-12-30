@@ -57,6 +57,11 @@ if __name__=='__main__':
         for ray in [cam['center_ray'], *cam['frame_rays']]:
             require(vector(ray, 3) and abs(math.hypot(*ray)-1) < 0.00001, 'Invalid ray ' + key)
 
+    # Catch identity matrices from cameras in inactive background scenes.
+    for view, z in [('145', 3.35), ('146', 2.60)]:
+        camera = cameras[view]
+        require(camera['location_m'] == [0, 0, z] and camera['center_ray'][1] > 0.99,
+                'Street camera was not evaluated in its own coordinate system: ' + view)
     load_proposal(ROOT/'docs/example.json')
     paths=list((ROOT/'proposals').iterdir())
     for path in paths:
@@ -89,7 +94,9 @@ if __name__=='__main__':
                  'docs/TOWN.md', 'docs/VIEWS.md',
                  'studies/forest/README.md', 'studies/forest/CROSSING.md', 'studies/crane/README.md',
                  'studies/fountain/README.md',
-                 'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md'):
+                 'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md',
+                 'studies/canopy/README.md', 'studies/street/README.md', 'studies/crane/README.md',
+                 'studies/forest/CROSSING.md'):
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)
                 and doc.stat().st_size < 256000, f'Check page {page}')
