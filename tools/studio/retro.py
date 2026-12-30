@@ -83,7 +83,7 @@ pose('814','067',(3,26,3),(0.15,1,-1.36),50,160)
 s.render.use_compositing=False
 for o in s.objects:
     if o.type=='MESH' and o.display_type=='WIRE':
-        if int(views[0])>=840:
+        if 840<=int(views[0])<880:
             o.hide_render=True
         else:
             for m in o.data.materials:
@@ -92,7 +92,7 @@ for o in s.objects:
                 for n in list(nt.nodes):
                     if n.type=='PRINCIPLED_VOLUME':
                         density=n.inputs['Density']
-                        factor=0.28
+                        factor=0.40
                         if density.is_linked:
                             src=density.links[0].from_socket
                             scale=nt.nodes.new('ShaderNodeMath')
@@ -138,7 +138,7 @@ for m in bpy.data.materials:
                     orig=roughness.links[0].from_socket
                     adjust=nt.nodes.new("ShaderNodeMath")
                     adjust.operation='ADD'
-                    adjust.inputs[1].default_value=0.135
+                    adjust.inputs[1].default_value=0.14
                     nt.links.new(orig,adjust.inputs[0])
                     nt.links.new(adjust.outputs[0],roughness)
 sun.rotation_euler=Vector((-1,0.4,-0.46)).to_track_quat('-Z','Y').to_euler()
@@ -176,7 +176,30 @@ glow.threshold=2.2
 glow.mix=-0.67
 nt.links.new(mix.outputs[0],glow.inputs[0])
 nt.links.new(glow.outputs[0],node("Composite").inputs[0])
+pose('881','058',(-50.0,-6.20,1.52),(pi/2+0.047,0,-pi/2+0.052),34.2)
+pose('882','058',(-48.3,-5.84,1.46),(pi/2+0.042,0,-pi/2+0.062),33.8)
+pose('883','058',(-47.5,-5.8,1.35),(pi/2+0.057,0,-pi/2+0.062),30)
+pose('884','072',(44.51,25.44,2.77),(pi/2+0.064,0,0.733),39)
+mist.start=10
+mist.depth=128
+mist.falloff='QUADRATIC'
+factor.inputs[1].default_value=0.56
+mix.inputs[2].default_value=(1.68,1.59,1.50,1)
+sun.rotation_euler=Vector((-1,0.25,-0.36)).to_track_quat('-Z','Y').to_euler()
+sun.data.energy=3.12
+sun.data.angle=0.042
+sun.data.color=(1,0.77,0.48)
+s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=1.09
+s.world.node_tree.nodes['Background'].inputs['Color'].default_value=(0.50,0.57,0.68,1)
+s.view_settings.exposure=0.13
+s.view_settings.look='AgX - Medium High Contrast'
 for k in views:
+    if k=='884':
+        sun.rotation_euler=Vector((-1,0.12,-0.65)).to_track_quat('-Z','Y').to_euler()
+        sun.data.energy=2.8
+        mist.depth=162
+        factor.inputs[1].default_value=0.4
+        mix.inputs[2].default_value=(0.66,0.70,0.78,1)
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
     print('PROOF',k,s.name,flush=True)
