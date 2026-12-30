@@ -2,7 +2,7 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Previous layout](town.jpg)
 
-## Grand-Rue, the estate and the church in C
+## Grand-Rue, the estate and the church in CII
 
 [![Plan of Grand-Rue, the estate, the two bridges, station and churchyard](../studies/rebuild/overview.webp)](../studies/rebuild/overview.webp)
 
