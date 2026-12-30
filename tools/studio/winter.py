@@ -179,13 +179,20 @@ nt.links.new(glow.outputs[0],node("Composite").inputs[0])
 # Perspectives of the earlier render studies, made in the linked town.
 pose('901','072',(44.51,25.44,2.77),(pi/2+0.064,0,0.733),39)
 pose('902','072',(43.6,26.67,2.26),(pi/2+0.076,0,0.728),38.5)
-pose('903','072',(44.15,26.68,2.34),(pi/2+0.073,0,0.722),38.6)
+pose('903','072',(44.49,25.39,2.48),(pi/2+0.073,0,0.735),40.45)
 pose('904','053',(-63.25,-5.1,1.58),(1.667,0,-0.206),32)
 pose('905','053',(-63.66,-6.49,1.57),(1.696,0,-0.204),32.2)
 pose('906','053',(-63.45,-5.67,1.36),(1.712,0,-0.227),30)
 pose('907','101',(28.45,5.25,4.14),(1.282,0,-2.62),28)
 pose('908','101',(28.30,5.70,4.33),(1.248,0,-2.61),30)
 pose('909','101',(28.65,5.27,4.15),(1.261,0,-2.575),30.7)
+from pathlib import Path
+import runpy
+st=runpy.run_path(str(Path(__file__).with_name('canal.py')))
+if int(views[0])>=907:
+    st['canal']()
+elif int(views[0])<=903:
+    st['station']()
 for k in views:
     n=int(k)-901
     location,style=divmod(n,3)
@@ -208,5 +215,21 @@ for k in views:
     background.inputs['Strength'].default_value=(1.34,1.04,1.20)[style]
     background.inputs['Color'].default_value=(0.51,0.58,0.70,1)
     s.view_settings.exposure=[0.32,0.35,0.43][style]
+    if location==0:
+        mist.start=12
+        mist.depth=114
+        factor.inputs[1].default_value=(0.45,0.25,0.48)[style]
+        mix.inputs[2].default_value=(0.60,0.64,0.68,1)
+        sun.data.color=(1,0.86,0.69)
+    elif location==1:
+        sun.rotation_euler=Vector(((-0.15,1,-0.23),(0.07,1,-0.32),(0.04,1,-0.4))[style]).to_track_quat('-Z','Y').to_euler()
+        sun.data.energy=3.0
+        sun.data.angle=0.075
+    else:
+        mist.start=4
+        mist.depth=56
+        factor.inputs[1].default_value=(0.59,0.43,0.6)[style]
+        mix.inputs[2].default_value=(0.54,0.52,0.58,1)
+        sun.data.color=(1,0.89,0.74)
     print('PROOF',k,s.name,flush=True)
     bpy.ops.render.render(write_still=True,scene=s.name)
