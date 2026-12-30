@@ -9,13 +9,44 @@ PLATES = (
 )
 
 
+def fine_detail(obj):
+    name = obj.name.lower()
+    if name.startswith(('cour • parterres | ', "chemin de l'usine | ", "tilleuls | ", "jardin ouest | ")):
+        return name.endswith(('if3', 'if0', 'herbec', 'herbes'))
+    return name.startswith(('lxxx · cour • brins', 'parvis • herbe |', 'x 11 · gare • friche',
+                            'lxxx · pluie au pied des réverbères', 'labyrinthe • prairie | moussem',
+                            'labyrinthe • croisements | moussem', 'passerelle • rive ouest | cobble',
+                            'labyrinthe • allée | moussem'))
+
+
+def tint(ob):
+    # Object display colour. Main materials and their rendered colours stay intact.
+    hint = ob.name.lower()
+    mats = ' '.join(slot.name for slot in ob.material_slots).lower()
+    if ob.name in ('Canal', 'Canal • eau courante') or any(t in mats for t in
+          (' lac', ' eau', 'water', 'canal • eau', ' onde', 'rivière • onde')):
+        return (0.105, 0.245, 0.288, 1)
+    if any(t in hint for t in ('ель ·', 'épicéa', 'aulne', 'érable', 'pin ', 'pin.', 'fougère',
+                               'tilleuls', 'ветви', 'sapin', 'хвоя', 'feuillage', ' conif',
+                               'дерев', 'сосна', 'haie', 'ветки', 'подлес', 'лес ·', 'aiguilles')):
+        return (0.315, 0.371, 0.344, 1)
+    if (hint.startswith(('sol.', 'sol ', 'fond de vallée', 'cour • fond', 'crête ')) or
+            any(t in mats for t in ('terre ', 'herbe', 'sol ', 'pelous', 'gazon', 'mousse',
+                                     'grass', 'humus', 'prairie', 'herb', 'lichen'))):
+        return (0.49, 0.485, 0.424, 1)
+    if any(t in mats for t in ('toled', 'tôle', 'zinc', 'plomb', 'bronze', 'acier', 'cuivre',
+                                'черепица', 'кровл', 'крыша', 'fonte', 'iron')):
+        return (0.56, 0.444, 0.343, 1)
+    return (0.85, 0.785, 0.657, 1)
+
+
 def visible_geometry(town):
     # Workbench draws the Cycles fog volumes as opaque prisms in F12 renders.
     # Link just the visible surface objects into the inspection scenes.
     return {obj for obj in town.view_layers[0].objects
             if obj.type in ('MESH', 'CURVE', 'FONT', 'SURFACE')
             and obj.display_type not in ('WIRE', 'BOUNDS')
-            and not obj.hide_render and not obj.hide_viewport and obj.visible_camera}
+            and not obj.hide_render and not obj.hide_viewport and obj.visible_camera and not fine_detail(obj)}
 
 
 def create(town):
@@ -25,6 +56,10 @@ def create(town):
     assert len(members) > 2500
     for ob in sorted(members, key=lambda x: x.name):
         surfaces.objects.link(ob)
+        if all(not slot.material or not slot.material.node_tree or
+               not any(n.type == 'OBJECT_INFO' and n.outputs['Color'].is_linked
+                       for n in slot.material.node_tree.nodes) for slot in ob.material_slots):
+            ob.color = tint(ob)
     print('LINKED', len(members))
     for name, title, focus, direction, width, x, y in PLATES:
         scene = bpy.data.scenes.new(name)
@@ -52,20 +87,20 @@ def create(town):
         scene.render.image_settings.file_format = 'PNG'
         shade = scene.display.shading
         shade.light = 'STUDIO'
-        shade.color_type = 'SINGLE'
+        shade.color_type = 'OBJECT'
         shade.single_color = (0.63, 0.59, 0.52)
         shade.show_cavity = True
         shade.cavity_type = 'WORLD'
         shade.cavity_ridge_factor = 1.15
-        shade.cavity_valley_factor = 1.9
-        scene.display.matcap_ssao_distance = 1.2
+        shade.cavity_valley_factor = 1.25
+        scene.display.matcap_ssao_distance = 1.9
         scene.display.matcap_ssao_samples = 12
         shade.show_shadows = False
         shade.shadow_intensity = 0.36
         scene.display.render_aa = 'FXAA'
         scene.view_settings.view_transform = 'Standard'
         scene.view_settings.look = 'None'
-        scene.view_settings.exposure = 0
+        scene.view_settings.exposure = 0.36
         scene.view_settings.gamma = 1
         scene.view_layers[0].objects.active = camera
     check(town)
