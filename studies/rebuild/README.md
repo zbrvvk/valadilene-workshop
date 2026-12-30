@@ -4,6 +4,16 @@
 
 ![Blender plan of the road, gateway, courtyard and the two crossings](road.webp)
 
+## XCVI · From the gate to the works
+
+One lamp base stood in the middle of the factory path. In the PC views at [30:31](https://archive.org/details/PC_Longplay_382_Syberia?t=1831) and [30:45](https://archive.org/details/PC_Longplay_382_Syberia?t=1845), the lamps frame the exits. We moved all the parts of four lamps onto the ends of the low garden walls. The two side paths now have 1.24 m between the bases in this model.
+
+[Check the route](check_walk.py) in a reopened build with the command below. It follows the bend from just inside the gate, around the fountain and over the covered bridge to the factory sill. In XCVI the nine tracks span 64 cm. The first surface under each of 12,258 vertical probes stood between −8.5 and +10.5 cm relative to street datum. A further 1,530 probes check the west fork. Vertical probes can miss thin upright obstacles.
+
+The [riverbank](kerb.py) now has paving ends, a bollard on its slab and stonework over the exposed bank. The [hillside](slope.py) has continuous shading across the rock faces and grounded tree trunks. We also restored the [lake bed](lake.py). The earlier district split had moved part of it to the estate. The new check compares 11,873 vertices to the original shore.
+
+![Approach 173 in XCVI, looking past the end of the wall towards the bridge](173.webp)
+
 ## XCV · Walking to the gate
 
 The entrance faces the hotel side of Grand-Rue. The gate is 8 m west of the hotel door along the model’s X axis. The fountain is 24 m inside the estate. These are working dimensions. The [street sequence](../gate/README.md) supports the order of the buildings and the side of the road.
@@ -38,11 +48,12 @@ blender -b --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P stu
 blender -b --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P studies/rebuild/assemble.py -- crossing.blend placement.json
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/probe.py -- after.json
 python3 studies/rebuild/compare.py before.json after.json placement.json -17.4
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_walk.py
 ```
 
 Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,521 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,491 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Earlier trial before the hotel moved
 

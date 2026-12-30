@@ -22,6 +22,17 @@ def check(town):
     cams = {o.name[:3]:o for o in town.objects if o.type == 'CAMERA'}
     assert len(cams) == 57 and '101' not in cams
     assert all(abs(cams['173'].matrix_world[i][3] - x) < .0001 for i,x in enumerate((-8.8,-1.85,3.25)))
+    from observations import LOOKS
+    street = scenes['08']
+    new = set(street.objects) - set(town.objects)
+    assert len(new) == len(LOOKS) and street.camera in new
+    for label, eye, target, lens in LOOKS:
+        view = street.objects['Street · ' + label]
+        assert view in new and view.type == 'CAMERA' and view.data.lens == lens
+        assert (view.location - Vector(eye)).length < .0001
+        assert view.data.clip_start < .03 and view.data.clip_end >= 400
+        ray = -view.matrix_basis.col[2].xyz
+        assert ray.dot((Vector(target) - view.location).normalized()) > .99999
     plan = scenes['05']
     shared = set(plan.objects) - {plan.camera}
     assert shared == set(scenes['06'].objects) - {scenes['06'].camera}
@@ -70,12 +81,20 @@ def check(town):
 
 if __name__ == '__main__':
     bpy.context.view_layer.update()
-    check(bpy.context.scene)
     import sys
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import seat, garden, roots, lamps, feet
+    import alders, bankside, lake
+    check(bpy.context.scene)
+    alders.check()
+    bankside.check()
+    lake.check()
     seat.verify()
+    import court
+    court.check()
+    import slope
+    slope.check()
     garden.check(bpy.data.objects[garden.PAVING])
     roots.check()
     lamps.check()

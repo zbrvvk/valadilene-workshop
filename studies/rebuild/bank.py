@@ -1,6 +1,6 @@
 """Rebuild the street and channel beds after the district transforms.
 
-Use on the XCIII source once. Meshes in the reserve are excluded from the
+Use after district placement. Meshes in the reserve are excluded from the
 linked overview scenes. Coordinates are metres in the town's (+X) road frame.
 """
 import math
@@ -239,6 +239,18 @@ def build(dx):
     for i in range(4):
         _cut_flags(edit(f'Retour • Trottoirs | {i}', mesh=True))
 
+    # Hold the slab normals at right angles. Smooth shading used to
+    # interpolate from the vertical river bank across the entire meadow.
+    for name in [*names, 'Trottoir', 'Trottoir.001', 'Trottoir.002', 'Trottoir.003',
+                 'Grand-Rue', 'Grand-Rue.001', 'Chemin']:
+        obj = objects[name]
+        if len(obj.data.vertices) <= 16 and any(p.use_smooth for p in obj.data.polygons):
+            if obj.data.users > 1:
+                obj.data = obj.data.copy()
+            for face in obj.data.polygons:
+                face.use_smooth = False
+            obj.data.update()
+    objects['Sol'].color = objects['Sol.001'].color
     # Reuse the original staggered sets of cobbles up to the bridge apron.
     start, stop = -15.78, 13.45 + dx
     count = round((stop - start) / 4.175)

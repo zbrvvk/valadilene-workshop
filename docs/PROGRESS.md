@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · Four lamps and a clear path
+
+A lamp blocked the route from the fountain to the works. [XCVI](../studies/rebuild/README.md) seats the lamps on the returns and checks both side paths. On the street side, new stonework closes the exposed ends of the pavement at the bridge. We restored the lakeshore and checked the riverbank trees separately. The church approach is under review. The current road lets you bypass the climb in view 179.
+
 ## 30 December 2026 · From the pavement
 
 [Look up at the factory gate](../studies/rebuild/061.webp) from the rebuilt street. In [XCV](../studies/rebuild/README.md) we moved the hotel back, fitted the last pier of the striped wall and set the bench on four feet. Five new cameras in scene 08 show what a person on the street would see. The placement check passed on 4,532 objects in the workshop build and 4,521 in the build from the public model.

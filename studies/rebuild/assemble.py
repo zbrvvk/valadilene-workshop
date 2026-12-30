@@ -1,4 +1,4 @@
-"""Rebuild a new Blender still study from the unmodified XCIII-Walls file."""
+"""Rebuild a Blender town study from v84.2 or XCIII-Walls."""
 import collections
 import hashlib
 import json
@@ -104,7 +104,7 @@ def fragments(o, reserve):
                 group = 'X'
             elif y < 36 and x > 24:
                 group = 'P'
-            elif y > 110 or x < 0:
+            elif y > 145 or x < 0:
                 group = 'E'
         else:
             if x > 46 and y < 40:
@@ -203,8 +203,17 @@ def assemble(output, manifest):
     import seat, garden, roots, lamps, observations, feet
     from frontage import extend, clean_links, end_pier
     edits.update(seat.build())
+    import court, kerb
+    edits.update(court.build())
+    edits.update(kerb.build())
+    import slope
+    edits.update(slope.build())
     edits.update(garden.build(reserve))
     edits.update(roots.build())
+    import alders, bankside, lake
+    edits.update(alders.build())
+    edits.update(bankside.build())
+    lake.check()
     edits.update(lamps.build())
     edits.update(feet.build())
     end_pier()
@@ -218,7 +227,7 @@ def assemble(output, manifest):
     observations.build(town)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'XCV · Gate to fountain, south of road. Shared watercourse under test.'
+    town['street_layout'] = 'XCVI · Gate to fountain, south of road. Shared watercourse under test.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
     for s in bpy.data.scenes:

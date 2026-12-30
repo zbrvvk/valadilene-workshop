@@ -41,7 +41,7 @@ def _feet(obj):
     mesh = obj.data
     world = obj.matrix_basis
     assert not obj.modifiers and not obj.parent
-    assert len(mesh.vertices) == len(mesh.polygons) == 6696
+    assert len(mesh.vertices) == len(mesh.polygons) and len(mesh.vertices) in (6696, 6606)
     for start in range(0, 724*8, 8):
         ring = [world @ mesh.vertices[start+i].co for i in range(4)]
         centre = sum(ring, Vector()) / 4
