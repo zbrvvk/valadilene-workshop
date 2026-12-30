@@ -2,7 +2,15 @@
 
 [Workshop](README.md) · [Camera index](docs/VIEWS.md) · [Town plan](docs/TOWN.md) · [Open issues](https://github.com/zbrvvk/valadilene-workshop/issues)
 
-Choose [one question](docs/tasks.json) or start with [the agent guide](AGENTS.md). Run `python3 -I tools/start.py 2` for the camera times and links for issue #2. No Blender installation is needed for this step.
+## Two ways to help with Syberia’s Valadilène
+
+**Remember the train?** [Compare the two staircases](studies/rail/README.md). The short steps under the arched door lead into the locomotive. The tall ones lead over the tracks. Can you spot the short ones in [Ravenlord’s recording of *Syberia*](https://archive.org/details/PC_Longplay_382_Syberia) (PC, 2002) or another playthrough? [Reply in #4](https://github.com/zbrvvk/valadilene-workshop/issues/4) with a link, a time and the first detail you recognise. We still need a timestamp for view 187. No download or code required.
+
+**Work in Blender?** [Follow the orange canopy through three views](studies/canopy/README.md). Start at the foot of the right post in 066 and check it against the door frame in 067 and 065. [Tell us in #2](https://github.com/zbrvvk/valadilene-workshop/issues/2) which edge lines up or disappears. Include your model version if you tested it in Blender. A careful observation is enough.
+
+A reply can be as short as “In [edition and recording link] at [time], I can see [detail]. The [obstruction] hides [part].” Comments in any language are welcome. Please share links instead of game images.
+
+[Browse all five questions](https://github.com/zbrvvk/valadilene-workshop/issues) or see the [agent guide](AGENTS.md). Run `python3 -I tools/start.py 2` for the camera times and links for issue #2.
 
 ## Share a detail
 
@@ -14,7 +22,7 @@ You can [compare the forest gate with the bridge](docs/TOWN.md#the-forest-gate-a
 2. Describe what you can see. If you have a theory about what lies outside the frame, explain how another angle could confirm or rule it out.
 3. Use the 2002 PC edition as the baseline. Identify other editions separately. Share links and timestamps only for game references. Leave out personal data, screenshots and extracted assets.
 
-We use English for issue titles, documentation and review. Comments in any language are welcome. A short English summary helps others find your observation.
+We use English for issue titles, documentation and review. A short English summary helps others find your observation.
 
 ## Suggest a change in Blender
 
