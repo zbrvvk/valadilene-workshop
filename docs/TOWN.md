@@ -1,6 +1,6 @@
 # How does Valadilène fit together?
 
-[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Previous layout](town.jpg)
+[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [CII cameras](#camera-positions-in-cii) · [Previous layout](town.jpg)
 
 ## Grand-Rue, the estate and the church in CII
 
@@ -9,6 +9,18 @@
 The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. From the gate, follow the path to the fountain. The factory is across the water on the left. The station lies beyond the garden. At the street bridge, the road narrows. It now meets the climb to the church. The direction of the climb and the western extent of the wall are estimates. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
 
 From the iron rail of the street bridge, [look towards the mill wheel and covered bridge](../studies/rebuild/README.md#one-waterway-two-crossings). Both bridges appear in the opening sequence. The [spacing of the two factory windows](../studies/rebuild/README.md#two-windows-disagree) still conflicts with our street view.
+
+## Camera positions in CII
+
+[![Street cameras and their viewing directions, with the near clip of 058 shown as a dashed line](../studies/rebuild/rays.webp)](../studies/rebuild/rays.webp)
+
+Follow the street towards the church at **A**. Turn right at **061** for the gate and **062** for the fountain. Continue down the street instead to reach **B**, the view from the bridge towards the mill. A and B are inspection cameras in scene 08. The other numbers correspond to the [PC views](VIEWS.md).
+
+**Why the bakery view can mislead us.** The dashed part of the centre ray lies in front of the near plane of 058. A wall could stand there and never appear in the render. Check the same stretch of pavement from **Bakery from opposite pavement** in scene 08 before extending the estate wall.
+
+[Camera coordinates](../studies/rebuild/cameras.csv) cover the 57 numbered cameras in scene 01 and 16 street views in 08. The arrows show the horizontal direction through the centre of each frame, including lens shift. Their lengths are illustrative. The table gives world coordinates in metres, unit rays, near planes and pixel coordinates measured from the upper left. Use `full` for the uncropped 2600 × 2880 render and `plan` for the 2320 × 1710 image above. Blank pairs lie outside the crop. Views 101, 145 and 146 have separate origins.
+
+To regenerate the table from the [saved poses](../studies/rebuild/README.md#run-the-checks-individually), run `python3 studies/rebuild/cameras.py after.json > cameras.csv`. We obtained identical tables from both CII builds.
 
 ## Earlier model layout
 
@@ -27,6 +39,8 @@ We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene
 *Select **05 · Town plan** in the [Blender file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to inspect the buildings. Scene [06](plates/viewport-rooftop.jpg) looks across the same roofs.*
 
 ## Where the cameras stand
+
+This section uses the earlier v84 layout. [See the new camera positions in CII](#camera-positions-in-cii).
 
 In Blender choose **05 · Town plan** from the scene selector at the top right. **06 · Factory and station** looks across the roofs. Press **Numpad 0** if you have left the camera view. Both scenes share the town meshes with scene 01. Moving a building changes it in every linked scene. The two cameras use the same framing as our clay pictures. The working views use Workbench. They omit the fog volumes and some grass and ground detail.
 
