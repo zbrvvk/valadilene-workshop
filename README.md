@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**　·　[Town map](docs/TOWN.md)　·　[All 25 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Blender screenshots](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 46 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -12,8 +12,8 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 </p>
 
 <p align="center">
+<a href="docs/plates/bakery.jpg"><img src="docs/plates/bakery.jpg" width="49%" alt="Bakery windows and shutters in the morning light"></a>
 <a href="docs/plates/canal.jpg"><img src="docs/plates/canal.jpg" width="49%" alt="Iron bridges over the canal"></a>
-<a href="docs/plates/bridge.jpg"><img src="docs/plates/bridge.jpg" width="49%" alt="The covered bridge into the factory"></a>
 </p>
 
 [![The glass station facade behind the tree](docs/plates/station.jpg)](docs/plates/station.jpg)
@@ -29,7 +29,25 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 *Earlier Blender renders from our XXVI scene. Some shots, including the viaduct, belong to the earlier study. [See the full set](docs/GALLERY.md).*
 
+## The town we’re building
+
+<p align="center">
+<a href="docs/plates/065.jpg"><img src="docs/plates/065.jpg" width="49%" alt="The tree and the iron bench on the walk to the factory"></a>
+<a href="docs/plates/066.jpg"><img src="docs/plates/066.jpg" width="49%" alt="The factory door and the curved canopy"></a>
+</p>
+
+<p align="center">
+<a href="docs/plates/103.jpg"><img src="docs/plates/103.jpg" width="49%" alt="Suspended tools in the workshop"></a>
+<a href="docs/plates/074.jpg"><img src="docs/plates/074.jpg" width="49%" alt="The glazed entrance of the station"></a>
+</p>
+
+*New Cycles renders from [v84](docs/BUILD.md#community-build-v84). [See the station, manor, factory and more](docs/GALLERY.md#the-town-in-cycles).*
+
 ## Inside the model
+
+[![The town from above in Blender, from the factory across the canal to the church](docs/plates/viewport-town.jpg)](docs/plates/viewport-town.jpg)
+
+*From above, the railway is on the right and the factory on the left. The canal separates the church from the courtyard. [Open the town map](docs/TOWN.md).*
 
 [![The factory bridge · cast iron and the rose window in Blender](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
 
@@ -38,7 +56,7 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 <a href="docs/plates/viewport-176.jpg"><img src="docs/plates/viewport-176.jpg" width="49%" alt="The locomotive under the footbridge in Blender"></a>
 </p>
 
-*Actual Blender windows from v84. [Explore all 13 views](docs/GALLERY.md) or [look up a camera in the original game](docs/VIEWS.md).*
+*Blender 4.3.2 in Solid mode. [Open all 16 screenshots](docs/GALLERY.md#inside-the-blender-scene) or [look up a camera in the original game](docs/VIEWS.md).*
 
 ## Can you find the gate?
 
@@ -50,9 +68,9 @@ In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syber
 
 Prefer working in Blender? [Check the canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
 
-[![Download the editable v84 model](docs/plates/ticket.png)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
+[![Download the editable v84.1 model](docs/plates/ticket.svg)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 
-Open **Valadilene-LXXXIV-Community.blend** in Blender 4.3.2 with auto-run disabled. Start at the covered bridge, camera **067**. Select a camera in the Outliner and press **Ctrl + Numpad 0** over the viewport to look through it. Keep collection 99 hidden.
+Open **Valadilene-v84.1.blend** in Blender 4.3.2 with auto-run disabled. You’ll start at the covered bridge, camera **067**, in Solid mode. Select a camera in the Outliner and press **Ctrl + Numpad 0** over the viewport to look through it. Use scene **04** for view **179**. Keep collection 99 hidden.
 
 [Trace the five paths](studies/fountain/README.md) · [Contribute](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
 

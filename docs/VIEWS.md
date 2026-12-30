@@ -2,7 +2,7 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Town plan](TOWN.md)
 
-Each ID identifies a Blender camera. Select a time to open [Ravenlord’s PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) at the corresponding moment. The times apply only to that recording. The [58 town cameras](TOWN.md) share one scene. We still need help placing [145 and 146](https://github.com/zbrvvk/valadilene-workshop/issues/1).
+Each ID identifies a Blender camera. Select a time to open [Ravenlord’s PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) at the corresponding moment. The times apply only to that recording. The [58 town cameras](TOWN.md) share the same objects. For v84.1 use scene **01** for the town and **04** for **179**, which uses a separate skyline. Street studies **145** and **146** are in scenes **02** and **03**. We still need help placing [145 and 146](https://github.com/zbrvvk/valadilene-workshop/issues/1).
 
 For 57 views, **exact** means the SHA-256 digest of the research image matches a frame in our archive. The match identifies the reference image. The model can still differ from it. **053** and **067** have approximate times. **187** shares the reference for **155** and [needs a second angle](https://github.com/zbrvvk/valadilene-workshop/issues/4). The public model contains no game backgrounds.
 
@@ -59,7 +59,7 @@ For 57 views, **exact** means the SHA-256 digest of the research image matches a
 | <a name="cam-173"></a>173 | Bridge approach | [01:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) | exact |
 | <a name="cam-175"></a>175 | Above the bell tower | [01:32:39](https://archive.org/details/PC_Longplay_382_Syberia?t=5559) | exact |
 | <a name="cam-176"></a>176 | Beneath the footbridge | [01:51:33](https://archive.org/details/PC_Longplay_382_Syberia?t=6693) | exact |
-| <a name="cam-179"></a>179 | Climb to the church | [01:27:07](https://archive.org/details/PC_Longplay_382_Syberia?t=5227) | exact |
+| <a name="cam-179"></a>179 | Climb to the church · scene 04 | [01:27:07](https://archive.org/details/PC_Longplay_382_Syberia?t=5227) | exact |
 | <a name="cam-180"></a>180 | Garden wall | [00:58:43](https://archive.org/details/PC_Longplay_382_Syberia?t=3523) | exact |
 | <a name="cam-181"></a>181 | Path through the maze | [00:59:13](https://archive.org/details/PC_Longplay_382_Syberia?t=3553) | exact |
 | <a name="cam-182"></a>182 | By the sculpture | [01:00:55](https://archive.org/details/PC_Longplay_382_Syberia?t=3655) | exact |

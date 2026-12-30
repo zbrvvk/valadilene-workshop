@@ -1,12 +1,12 @@
 # Inside Valadilène
 
-[Download v84](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
+[Download v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
-[Earlier renders](#from-the-bakery-to-the-viaduct) · [Blender windows](#inside-the-blender-scene)
+[Earlier renders](#from-the-bakery-to-the-viaduct) · [New renders](#the-town-in-cycles) · [Blender windows](#inside-the-blender-scene)
 
 ## From the bakery to the viaduct
 
-Twelve views from our earlier XXVI Blender scene, at 1440 × 810. The public town has changed since then. These images show lighting and framing we want to keep. They include separate studies such as the train on the viaduct.
+Eleven views from our earlier XXVI Blender scene, at 1440 × 810. The public town has changed since then. These images show lighting and framing we want to keep. They include separate studies such as the train on the viaduct.
 
 [![The wet cobbles of the main street looking past the bakery](plates/street.jpg)](plates/street.jpg)
 
@@ -17,10 +17,7 @@ Twelve views from our earlier XXVI Blender scene, at 1440 × 810. The public tow
 
 [![The bell, letter rack and staircase at the Grand Hôtel](plates/lobby.jpg)](plates/lobby.jpg)
 
-<p align="center">
-<a href="plates/canal.jpg"><img src="plates/canal.jpg" width="49%" alt="Iron bridges over the canal"></a>
-<a href="plates/bridge.jpg"><img src="plates/bridge.jpg" width="49%" alt="The covered bridge into the factory"></a>
-</p>
+[![Iron bridges over the canal](plates/canal.jpg)](plates/canal.jpg)
 
 [![The glass station facade behind the tree](plates/station.jpg)](plates/station.jpg)
 
@@ -35,11 +32,99 @@ Twelve views from our earlier XXVI Blender scene, at 1440 × 810. The public tow
 
 [![The train crossing the viaduct](plates/viaduct.jpg)](plates/viaduct.jpg)
 
+## The town in Cycles
+
+These are new renders of the public v84 model in Blender 4.3.2. The camera numbers lead to the source times in the PC game. Lighting and fog vary between studies. Open any picture at full size to check a detail.
+
+<p align="center">
+<a href="plates/053.jpg"><img src="plates/053.jpg" width="49%" alt="Grand Hôtel beneath the two lamps"></a>
+<a href="plates/058.jpg"><img src="plates/058.jpg" width="49%" alt="The bakery and its neighbours"></a>
+</p>
+
+*[053](VIEWS.md#cam-053) Grand Hôtel　 ·　[058](VIEWS.md#cam-058) Main street*
+
+<p align="center">
+<a href="plates/059.jpg"><img src="plates/059.jpg" width="49%" alt="The notary’s bell and the pavement benches"></a>
+<a href="plates/062.jpg"><img src="plates/062.jpg" width="49%" alt="The courtyard fountain seen between two lamp posts"></a>
+</p>
+
+*[059](VIEWS.md#cam-059) Notary’s office　 ·　[062](VIEWS.md#cam-062) Courtyard fountain*
+
+[Can you place the other two street corners?](https://github.com/zbrvvk/valadilene-workshop/issues/1) · [Follow the five paths around the fountain](../studies/fountain/README.md)
+
+<p align="center">
+<a href="plates/065.jpg"><img src="plates/065.jpg" width="49%" alt="The tree and the iron bench on the walk to the factory"></a>
+<a href="plates/066.jpg"><img src="plates/066.jpg" width="49%" alt="The factory door and the curved canopy"></a>
+</p>
+
+*[065](VIEWS.md#cam-065) Factory approach　 ·　[066](VIEWS.md#cam-066) Factory door*
+
+<p align="center">
+<a href="plates/067.jpg"><img src="plates/067.jpg" width="49%" alt="The covered bridge and the rose window"></a>
+<a href="plates/063.jpg"><img src="plates/063.jpg" width="49%" alt="The covered gallery"></a>
+</p>
+
+*[067](VIEWS.md#cam-067) Covered bridge　 ·　[063](VIEWS.md#cam-063) Covered gallery*
+
+[Which canopy are we looking at?](https://github.com/zbrvvk/valadilene-workshop/issues/2) Follow the ribs above the **door** in 066. The roof in the foreground of 067 belongs to the **bridge**. The doorway sits across the river.
+
+<p align="center">
+<a href="plates/079.jpg"><img src="plates/079.jpg" width="49%" alt="The crane, stairs and rose window inside the factory"></a>
+<a href="plates/169.jpg"><img src="plates/169.jpg" width="49%" alt="The upper gallery and pipes"></a>
+</p>
+
+*[079](VIEWS.md#cam-079) Workshop entrance　 ·　[169](VIEWS.md#cam-169) Upper gallery*
+
+[Check the crane support](../studies/crane/README.md). Looking down from the gallery, you can see where the crane meets the paving. The railing hides the base in the second view.
+
+<p align="center">
+<a href="plates/103.jpg"><img src="plates/103.jpg" width="49%" alt="Suspended tools in the workshop"></a>
+<a href="plates/104.jpg"><img src="plates/104.jpg" width="49%" alt="The conveyor belt curves round the workshop"></a>
+</p>
+
+*[103](VIEWS.md#cam-103) Workshop　 ·　[104](VIEWS.md#cam-104) Workshop from above*
+
+<p align="center">
+<a href="plates/068.jpg"><img src="plates/068.jpg" width="49%" alt="The manor through the garden"></a>
+<a href="plates/069.jpg"><img src="plates/069.jpg" width="49%" alt="The shutters above the manor steps"></a>
+</p>
+
+*[068](VIEWS.md#cam-068) Manor　 ·　[069](VIEWS.md#cam-069) Manor porch*
+
+<p align="center">
+<a href="plates/075.jpg"><img src="plates/075.jpg" width="49%" alt="The stone staircase up to the church"></a>
+<a href="plates/074.jpg"><img src="plates/074.jpg" width="49%" alt="The glazed entrance of the station"></a>
+</p>
+
+*[075](VIEWS.md#cam-075) Church steps　 ·　[074](VIEWS.md#cam-074) Station entrance*
+
+[![The locomotive between two platform columns](plates/locomotive-side.jpg)](plates/locomotive-side.jpg)
+
+*Looking back along the locomotive. We used a temporary 15 mm camera for this angle. It is not saved in the download.*
+
+<p align="center">
+<a href="plates/155.jpg"><img src="plates/155.jpg" width="49%" alt="The platform and stair treads from the winding mechanism"></a>
+<a href="plates/176.jpg"><img src="plates/176.jpg" width="49%" alt="Looking under the footbridge beside the train"></a>
+</p>
+
+*[155](VIEWS.md#cam-155) Stairs above the tracks　 ·　[176](VIEWS.md#cam-176) Beneath the footbridge*
+
+[Help check the steps behind the locomotive](https://github.com/zbrvvk/valadilene-workshop/issues/4). The column and the bench are useful landmarks when you switch sides.
+
 ## Inside the Blender scene
 
-These are screenshots of Blender 4.3.2 in Solid mode. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
+[![The town from above in Blender, from the factory across the canal to the church](plates/viewport-town.jpg)](plates/viewport-town.jpg)
 
-## The hotel and the bakery
+<p align="center">
+<a href="plates/viewport-factory.jpg"><img src="plates/viewport-factory.jpg" width="49%" alt="The rose window, the courtyard and the winding house in Solid mode"></a>
+<a href="plates/viewport-birds.jpg"><img src="plates/viewport-birds.jpg" width="49%" alt="The railway and the street on opposite sides of the fountain"></a>
+</p>
+
+*The factory and the town centre in v84.1. The streets are still an early draft. [Trace the roads on the plan](TOWN.md).*
+
+The 13 views below were captured in Blender 4.3.2 in Solid mode with v84. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
+
+### The hotel and the bakery
 
 [![Grand Hôtel · the canopy and lanterns](plates/viewport-053.jpg)](plates/viewport-053.jpg)
 
@@ -49,7 +134,7 @@ These are screenshots of Blender 4.3.2 in Solid mode. Select an image for the fu
 
 *[058](VIEWS.md#cam-058) · Main street · bakery and lamp posts*
 
-## The factory
+### The factory
 
 [![The fountain · lanes into the courtyard](plates/viewport-062.jpg)](plates/viewport-062.jpg)
 
@@ -75,7 +160,7 @@ These are screenshots of Blender 4.3.2 in Solid mode. Select an image for the fu
 
 *[169](VIEWS.md#cam-169) · The upper gallery · trusses and pipes*
 
-## Along the canal
+### Along the canal
 
 [![Canal · two bridges and the far stairs](plates/viewport-101.jpg)](plates/viewport-101.jpg)
 
@@ -83,7 +168,7 @@ These are screenshots of Blender 4.3.2 in Solid mode. Select an image for the fu
 
 [Check the missing link to the forest in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5).
 
-## The railway
+### The railway
 
 [![The station clock and the tree](plates/viewport-072.jpg)](plates/viewport-072.jpg)
 

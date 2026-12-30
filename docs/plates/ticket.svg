@@ -1,0 +1,50 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1470" height="222" viewBox="0 0 980 148" role="img" aria-labelledby="name">
+  <title id="name">Download the Valadilène Blender scene · v84.1 · 417 MiB</title>
+  <defs>
+    <linearGradient id="stock" x1="0%" y1="0%" x2="95%" y2="100%">
+      <stop stop-color="#dfc18d"/><stop offset=".46" stop-color="#f8eaca"/><stop offset="1" stop-color="#dabb83"/>
+    </linearGradient>
+    <pattern id="engraving" width="52" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 4 Q13 -3 26 4 T52 4" fill="none" stroke="#996533" stroke-width=".55" opacity=".29"/>
+    </pattern>
+    <path id="paper" d="M12 0H770a10 10 0 0 0 20 0H968a12 12 0 0 0 12 12V136a12 12 0 0 0 -12 12H790a10 10 0 0 0 -20 0H12a12 12 0 0 0 -12 -12V12A12 12 0 0 0 12 0Z"/>
+  </defs>
+  <use xlink:href="#paper" fill="url(#stock)"/>
+  <use xlink:href="#paper" fill="url(#engraving)"/>
+  <g stroke="#243e3f" fill="none">
+    <rect x="17" y="12" width="744" height="124" rx="8" stroke-width="2"/>
+    <rect x="21" y="16" width="736" height="116" rx="5" stroke-width=".8"/>
+    <path d="M780 12V136" stroke-dasharray="4 5"/>
+    <rect x="799" y="12" width="164" height="124" rx="8" stroke-width="2"/>
+    <g transform="translate(95 74)" stroke-width="1.7">
+      <circle r="52"/><circle r="49" stroke-dasharray="1 3.81" stroke-width="3"/><circle r="46"/>
+      <path transform="rotate(0)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(22.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(45)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(67.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(90)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(112.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(135)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(157.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(180)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(202.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(225)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(247.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(270)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(292.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(315)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <path transform="rotate(337.5)" d="M 0 -7 C -15 -33 -7 -46 0 -45 C 7 -46 15 -33 0 -7 Z"/>
+      <circle r="10" fill="#e1c49b"/><circle r="6" fill="#243e3f"/>
+    </g>
+    <path d="M176 44h70m393 0h82M176 113h545M180 110l-6 3 6 3M717 110l6 3-6 3"/>
+  </g>
+  <g text-anchor="middle" fill="#203634" font-family="Georgia, 'DejaVu Serif', serif">
+    <text x="448" y="50" font-size="17" letter-spacing="5">VALADILÈNE</text>
+    <text x="448" y="96" font-size="34">Download the Blender scene</text>
+    <g fill="#803e2c">
+      <text x="881" y="43" font-size="16" letter-spacing="3">RELEASE</text>
+      <text x="881" y="87" font-size="42">v84.1</text>
+      <text x="881" y="116" font-size="19">417 MiB</text>
+    </g>
+  </g>
+</svg>
