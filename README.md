@@ -8,6 +8,10 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 ## Grand-Rue
 
+[![Looking towards the church from Grand-Rue in CII. The hotel is on the left, the gate between two lamps on the right.](studies/rebuild/street.webp)](studies/rebuild/street.webp)
+
+[Stand here in Blender](docs/TOWN.md#camera-positions-in-cii) · [Compare the hotel wing and striped wall at 17:33](https://archive.org/details/PC_Longplay_382_Syberia?t=1053)
+
 [![The hotel and bakery face the estate across Grand-Rue. The factory gate opens onto the fountain.](studies/rebuild/road.webp)](studies/rebuild/overview.webp)
 
 Walk towards the church, from left to right on the [full town plan](studies/rebuild/overview.webp). The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/avenue.webp).

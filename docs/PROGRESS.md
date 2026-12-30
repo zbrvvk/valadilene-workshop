@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · Looking down Grand-Rue
+
+[The hotel and the gate](../studies/rebuild/street.webp) share a single frame in scene 08. [See where the camera stands](TOWN.md#camera-positions-in-cii). The same diagram marks the section of the street that falls outside the bakery camera’s near plane. Both saved CII builds produced the same 73 camera records and passed all 17 surface and projection checks for the town plan. We verified 4,269 rigid placements in the workshop model and 4,236 in the build based on v84.2.
+
 ## 30 December 2026 · Two windows behind the wheel
 
 [CII](../studies/rebuild/README.md#cii--the-mill-wing) tests a shorter wing with the same river frontage. We repaired the brickwork behind the end windows and checked the attachments of the frames. [Compare three views](../studies/rebuild/wing.webp). The covered bridge view improved. The street still hides the two windows beside the rose. On Grand-Rue we fixed the key stem, rivets and 18 open mortar joints at the factory gate.

@@ -181,6 +181,12 @@ python3 studies/rebuild/plan.py plan.png Valadilene.svg
 
 The [14 landmarks](plan.py) are specified in model metres. The script places their labels over the rendered town and embeds the unchanged PNG in the SVG. The view crops the outer margin at the same scale as the [published plan](overview.webp). The numbers describe this Blender layout. Actual street lengths are estimates.
 
+To verify the positions, run the [marker check](check_plan.py) on the saved model. It casts vertical rays through the 14 locations and compares them with camera 05. At the covered bridge it checks both roof and deck, at the sacristy both roof and rug, and at the crypt both cover and floor. The [camera table](../../docs/TOWN.md#camera-positions-in-cii) uses the same coordinates.
+
+```sh
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_plan.py
+```
+
 ### Run the checks individually
 
 Use fresh output names when running the stages separately.
