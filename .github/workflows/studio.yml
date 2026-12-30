@@ -1,77 +1,48 @@
-name: Survey community scene
+name: Release the verified Blender scene
 on:
   push:
     branches: ['studio/v84']
-    paths: ['tools/studio/**', '.github/workflows/studio.yml']
+    paths: ['.github/workflows/studio.yml']
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
-  plates:
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        batch: ["cycles 3840 60 819","cycles 3840 64 885"]
-    if: github.repository == 'zbrvvk/valadilene-workshop'
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 14
+    if: github.repository == 'zbrvvk/valadilene-workshop' && github.ref == 'refs/heads/studio/v84'
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: '243e8a63eb3fe490d87d9e72e38508649f967afc'
           persist-credentials: false
-      - name: Restore Blender archive and the unmodified model
-        uses: actions/cache@v4
-        with:
-          path: |
-            blender-4.3.2-linux-x64.tar.xz
-            Valadilene-LXXXIV-Community.blend
-          key: linux-blender432-v84-cb5f4f1b
-      - name: Fetch and verify the published community scene
-        run: |
-          set -euo pipefail
-          test -s Valadilene-LXXXIV-Community.blend || curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
-          sha256sum --check SHA256SUMS
-      - name: Verify Blender 4.3.2
-        run: |
-          set -euo pipefail
-          dir=https://download.blender.org/release/Blender4.3
-          f=blender-4.3.2-linux-x64.tar.xz
-          test -s "$f" || curl -fsSL --retry 2 -O "$dir/$f"
-          printf '%s  %s\n' 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6 "$f" | sha256sum -c
-          mkdir -p "$RUNNER_TEMP/blender"
-          tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
-          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
       - uses: actions/download-artifact@v4
         with:
           run-id: 52682025052
           name: city
           github-token: ${{ github.token }}
-      - run: sha256sum --check v84.2.sha256
-      - name: Capture the Blender window or render the camera
-        env:
-          BATCH: ${{ matrix.batch }}
-          LIBGL_ALWAYS_SOFTWARE: "1"
+          path: checked
+      - name: Verify the reviewed commit and model
         run: |
           set -euo pipefail
-          read -ra args <<< "$BATCH"
-          if [[ "${args[0]}" = screen ]]; then
-            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
-            mkdir -p "$BLENDER_USER_CONFIG"
-            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/heritage.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          else
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/heritage.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          fi
-      - name: Proofs for visual review
-        if: always()
+          test "$(git rev-parse HEAD)" = "243e8a63eb3fe490d87d9e72e38508649f967afc"
+          python3 -I tools/check.py
+          cmp v84.2.sha256 checked/v84.2.sha256
+          test "$(cat checked/v84.2-geometry.txt)" = "bd1df4941e9441afc3feccd32a8a1069ac07eb896c0b122f034417f5053a8627"
+          cd checked
+          test "$(stat -c %s Valadilene-v84.2.blend)" = "437086262"
+          printf '%s  %s\n' '9ca6a63470ebd10ca4c5c17e9c79eb076c5aeb95123f84139102f3bf675ac9df' 'Valadilene-v84.2.blend' | sha256sum -c
+          sha256sum --check v84.2.sha256
+      - name: Publish new immutable version files
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 -m pip install --quiet Pillow
-          python3 tools/studio/samples.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: plates-${{ strategy.job-index }}
-          path: proofs/
-          retention-days: 2
-          if-no-files-found: error
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          test "$(gh api "repos/$repo/commits/main" --jq .sha)" = "23911ac91cd1f62340f36232b8991764e551b99c"
+          test "$(gh api "repos/$repo/git/ref/heads/studio/v84" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$repo/git/matching-refs/tags/v84.2" --jq length)" = 0
+          gh release create v84.2 checked/Valadilene-v84.2.blend v84.2.sha256 \
+            --repo "$repo" --target "243e8a63eb3fe490d87d9e72e38508649f967afc" --latest \
+            --title "Valadilène · v84.2 · The town from above" --notes-file docs/RELEASE.md
+          gh release view v84.2 --repo "$repo" --json tagName,isDraft,url,assets --jq '[.tagName,.isDraft,.url,(.assets[]|[.name,.size,.state])]'
