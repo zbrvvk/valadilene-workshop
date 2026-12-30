@@ -2,11 +2,13 @@
 
 [Workshop log](../../docs/PROGRESS.md) · [Station approach](../../docs/VIEWS.md#cam-072) · [Canal](../../docs/VIEWS.md#cam-173)
 
-At the station, look along the terrace to the left of the steps. One thin vertical line frames a strip of the building behind it. At the canal, the same effect runs horizontally between courses of stone.
+At the station, look along the terrace to the left of the steps. A sliver of terrace paving shows through one of the vertical joints. At the canal, the same effect runs horizontally between courses of stone.
 
 ![Before and after. A peg reaches the stone, a vertical slot loses its view of the building behind it, and an open bed joint receives backing.](joints.webp)
 
 These are close-ups of selected Blender meshes with temporary materials. The columns use the same camera and light for each pair. The numbered cameras above locate the neighbourhoods. The close-ups use separate inspection angles.
+
+[Which view reveals the gap? Compare the numbered cameras, check the plan and try a street or crane question.](SIGHTLINES.md)
 
 ## What changed in XCIII-Walls
 

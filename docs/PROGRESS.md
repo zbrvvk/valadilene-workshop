@@ -8,9 +8,9 @@ We placed the Voralberg gate directly opposite the notary. The long street view 
 
 ## 30 December 2026 · Through the station wall
 
-A narrow line between two stones gave a clear view of the building behind them. In **XCIII-Walls**, a working copy of XCIII, we fitted backing into twelve vertical joints at the station and four horizontal joints along the canal. Two pegs now reach the stone. We reopened the file and checked that all 5,357 original objects retained their fingerprints.
+A narrow opening between two stones revealed the paving behind them. In **XCIII-Walls**, a working copy of XCIII, we fitted backing into twelve vertical joints at the station and four horizontal joints along the canal. Two pegs now reach the stone. We reopened the file and checked that all 5,357 original objects retained their fingerprints.
 
-[See the three before-and-after views and run the Blender check](../studies/walls/README.md). The public download remains v84.2.
+[See the three before-and-after views and run the Blender check](../studies/walls/README.md). In [views 072 and 180](../studies/walls/SIGHTLINES.md) the same joint looks quite different. The public download remains v84.2.
 
 ## 30 December 2026 · Station, bridges and manor
 
