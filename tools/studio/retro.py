@@ -1,0 +1,87 @@
+"""Make reference-camera proofs from the reopened v84.1 scene."""
+import bpy, sys, os, traceback, subprocess
+from pathlib import Path
+out=Path('proofs').resolve()
+out.mkdir(exist_ok=True)
+mode, side, quality, *views = sys.argv[sys.argv.index('--')+1:]
+s=next(x for x in bpy.data.scenes if x.name.startswith("04 " if "179" in views else "01 "))
+bpy.context.window.scene=s
+cams={o.name[:3]:o for o in s.objects if o.type=='CAMERA'}
+s.render.resolution_percentage=100
+s.render.resolution_x=int(side)
+s.render.resolution_y=int(side)*9//16
+s.render.image_settings.file_format='JPEG'
+s.render.image_settings.quality=94
+s.render.use_border=False
+s.render.use_persistent_data=True
+s.cycles.samples=int(quality)
+s.cycles.use_denoising=True
+s.cycles.denoiser='OPENIMAGEDENOISE'
+s.cycles.device='CPU'
+s.cycles.max_bounces=5
+s.cycles.diffuse_bounces=2
+s.cycles.glossy_bounces=3
+s.cycles.volume_bounces=2
+s.cycles.sample_clamp_indirect=5
+
+from mathutils import Vector
+from math import pi
+s.cycles.transparent_max_bounces=12
+s.cycles.adaptive_min_samples=min(int(quality),8)
+s.cycles.adaptive_threshold=0.018
+def lantern(obj):
+    m=obj.data.materials[0].copy()
+    output=next(n for n in m.node_tree.nodes if n.type=='OUTPUT_MATERIAL')
+    shader=m.node_tree.nodes.new('ShaderNodeEmission')
+    shader.inputs[0].default_value=(1,0.70,0.38,1)
+    shader.inputs[1].default_value=4.8
+    m.node_tree.links.new(shader.outputs[0],output.inputs[0])
+    obj.material_slots[0].link='OBJECT'
+    obj.material_slots[0].material=m
+for o in s.objects:
+    if 'Grand-Rue • Réverbères | laitD' in o.name or 'Virage • pavés | laitD' in o.name:
+        print('GLASS',o.name,sorted(set((round(p.x),round(p.y),round(p.z)) for p in (o.matrix_world@v.co for v in o.data.vertices) if p.z>2.8)))
+    if o.type=='MESH' and any(x in o.name for x in ('Réverbères | laitD','Virage • pavés | laitD','Pont • réverbères | lampePont','Hôtel • lanternes | htLamp','Фонарь у булочной · стекло','фонарь · стекло')):
+        lantern(o)
+sun=next(o for o in s.objects if o.type=='LIGHT' and o.data.type=='SUN')
+sun.rotation_euler=Vector((-1,0.32,-0.43)).to_track_quat('-Z','Y').to_euler()
+sun.data.energy=4.8
+sun.data.angle=0.055
+sun.data.color=(1,0.77,0.52)
+s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=0.74
+s.view_settings.exposure=0.45
+s.view_settings.look='AgX - Medium High Contrast'
+def pose(k,ref,eye,rot,lens,ortho=0):
+    c=cams[ref].copy()
+    c.data=cams[ref].data.copy()
+    c.data.type='ORTHO' if ortho else 'PERSP'
+    c.data.lens=lens
+    c.data.sensor_width=36
+    c.data.shift_x=c.data.shift_y=0
+    c.data.clip_start=0.1
+    c.data.dof.use_dof=False
+    if ortho:
+        c.data.ortho_scale=ortho
+        c.location=Vector(eye)-Vector(rot).normalized()*190
+        c.rotation_euler=Vector(rot).to_track_quat('-Z','Y').to_euler()
+    else:
+        c.location=eye
+        c.rotation_euler=rot
+    s.collection.objects.link(c)
+    cams[k]=c
+pose('801','058',(-47.5,-6.7,1.66),(pi/2+0.039,0,-pi/2+0.064),31.0)
+pose('802','058',(-55,-6.7,1.66),(pi/2+0.032,0,-pi/2+0.054),38)
+pose('803','058',(-45.4,-5.7,1.69),(pi/2+0.045,0,-pi/2+0.082),27.5)
+pose('804','067',(-21.7,23.72,1.65),(pi/2+0.035,0,1.49),29)
+pose('805','072',(40.4,29.3,2.4),(pi/2+0.062,0,0.777),42)
+pose('806','101',(28.85,4.76,4.3),(1.269,0,-2.61),32)
+pose('807','053',(-63.25,-5.1,1.58),(1.667,0,-0.206),32)
+pose('811','067',(3,31,2),(-0.67,1,-1.07),50,142)
+pose('812','067',(-7,26,3),(-0.43,1,-0.80),50,106)
+pose('813','067',(-10,26,4),(-0.73,1,-0.69),50,80)
+pose('814','067',(3,26,3),(0.15,1,-1.36),50,160)
+for k in views:
+    s.camera=cams[k]
+    s.render.filepath=str(out/(mode+k+'.jpg'))
+    print('PROOF',k,s.name,flush=True)
+    bpy.ops.render.render(write_still=True,scene=s.name)
