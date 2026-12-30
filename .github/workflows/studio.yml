@@ -11,10 +11,10 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        batch: ["screen 1440 1 067 053 058 072 074 101 077 079 155 062 065 063 169 103 176","cycles 800 16 067 058 072 074 065"]
+        batch: ["cycles 1920 48 156 176 155","cycles 1600 40 103 104 079 169","cycles 1600 40 053 101 105 075","cycles 1600 40 062 063 061 066"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,7 +37,7 @@ jobs:
           dir=https://download.blender.org/release/Blender4.3
           f=blender-4.3.2-linux-x64.tar.xz
           test -s "$f" || curl -fsSL --retry 2 -O "$dir/$f"
-          curl -fsSL --retry 2 "$dir/blender-4.3.2.sha256" | grep -F "$f" | tee /dev/stderr | sha256sum -c
+          printf '%s  %s\n' 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6 "$f" | sha256sum -c
           mkdir -p "$RUNNER_TEMP/blender"
           tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
