@@ -1,8 +1,16 @@
 # How does Valadilène fit together?
 
-[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Route map](town.jpg)
+[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Previous layout](town.jpg)
 
-**This is an early draft. We need help with two missing connections.** How does the forest gate lead to the bridge? Where does the manor garden meet the maze? The 2002 PC game cuts away at both places. A fixed landmark on either side of a cut could change where we put an entire street.
+**Correction · The factory gate is on the wrong side of the street in the model.** Heading towards the church bridge, the bakery and the hotel are on the left. The Voralberg wall and its two lamps are on the right. The position along the wall is provisional.
+
+[![The old layout and the proposed change of pavement](../studies/gate/street.svg)](../studies/gate/README.md)
+
+[Check the 2002 PC frames and both Blender scenes](../studies/gate/README.md) · [Current positions](../studies/gate/A.webp) · [Trial placement](../studies/gate/B.webp)
+
+## Earlier model layout
+
+**The maps below document existing geometry. Do not use them to place the factory gate.** Two other connections remain open. How does the forest gate lead to the bridge? Where does the manor garden meet the maze? The 2002 PC game cuts away at both places. A fixed landmark on either side of a cut could change where we put an entire street.
 
 [![Plan of v84 showing the forest path, gate and station](town.jpg)](town.jpg)
 
@@ -51,7 +59,7 @@ Get X and Y in metres from `location_m` in [cameras.json](cameras.json). Startin
 | Mark | What to follow | What we still need |
 |---|---|---|
 | **A** | Street → forest gate → bridge → forest steps | Can you match a landmark across the cut? The route behind the manor is a guess. [Compare the transitions](https://github.com/zbrvvk/valadilene-workshop/issues/5). |
-| **B** | Street → factory gate → fountain | Which exits are visible together? Check one gate position at a time. |
+| **B** | Street → factory gate → fountain | [The street side conflicts with the PC views](../studies/gate/README.md). The internal path remains under study. |
 | **C** | Fountain → raised station forecourt → platform | Where does each flight of steps start and end? A continuous line on the map can hide a change in height. |
 
 ### Five ways out of the courtyard

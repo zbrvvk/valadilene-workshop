@@ -31,6 +31,8 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 ## From the workshop
 
+**Map correction · The factory gate belongs across the street from the hotel area.** Our download places it opposite the notary. [Compare the two layouts and the PC references](studies/gate/README.md). We are still checking where the wall ends.
+
 <p align="center">
 <a href="docs/progress/072.webp"><img src="docs/progress/072.webp" width="49%" alt="The station clock above the misty garden"></a>
 <a href="docs/progress/101.webp"><img src="docs/progress/101.webp" width="49%" alt="Looking across the water at the iron arches of the town bridge"></a>
@@ -96,6 +98,8 @@ From the street, these windows looked fine. From the side we found a gap of near
 We still don’t know where this house stands. [Can you recognise it from another street?](https://github.com/zbrvvk/valadilene-workshop/issues/1)
 
 ## Can you find the gate?
+
+This question concerns the **forest gate**, separate from the [Voralberg factory gates](studies/gate/README.md).
 
 In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate. The camera cuts. She’s on a bridge. [vespry spotted](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) a second bridge in the distance. When we [checked our map](studies/forest/CROSSING.md), the path we had tested missed both bridges.
 

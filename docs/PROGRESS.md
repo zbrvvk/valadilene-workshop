@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · The gate across the street
+
+We placed the Voralberg gate directly opposite the notary. The long street view and the return from the estate contradict that layout. [Compare the two street plans](../studies/gate/README.md). We turned the estate as a unit in a separate Blender study. Extending the gate wall towards the bakery exposed a second problem with camera 058. The release still shows the old layout.
+
 ## 30 December 2026 · Through the station wall
 
 A narrow line between two stones gave a clear view of the building behind them. In **XCIII-Walls**, a working copy of XCIII, we fitted backing into twelve vertical joints at the station and four horizontal joints along the canal. Two pegs now reach the stone. We reopened the file and checked that all 5,357 original objects retained their fingerprints.

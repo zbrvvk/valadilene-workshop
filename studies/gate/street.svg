@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="706" viewBox="0 0 1240 706">
+<rect width="1240" height="706" fill="#f6f2e8"/>
+<text x="48" y="46" font-family="DejaVu Sans" font-size="16" font-weight="700" fill="#146967" text-anchor="start">VALADILÈNE     /     STREET STUDY     •     061</text>
+<text x="48" y="99" font-family="DejaVu Serif" font-size="42" font-weight="400" fill="#193738" text-anchor="start">Which side of the street?</text>
+<text x="1190" y="45" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#58685f" text-anchor="end">PC   /   2002</text>
+<path d="M48 126 L1190 126" stroke="#d9d5c8" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<text x="48" y="169" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#915438" text-anchor="start">A    Current model</text>
+<text x="48" y="199" font-family="DejaVu Sans" font-size="18" font-weight="400" fill="#58685f" text-anchor="start">Gate opposite the notary</text>
+<rect x="48" y="298" width="549" height="44" fill="#ded7c5"/>
+<path d="M64 320 L573 320" stroke="#7c796b" stroke-width="1.8" stroke-dasharray="8 6" fill="none"/>
+<path d="M567 313 l14 7 -14 7" fill="#7c796b"/>
+<text x="594" y="280" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#193738" text-anchor="end">Bridge</text>
+<path d="M98 291v-14h24v14h-24" fill="#915438"/>
+<text x="110" y="261" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#915438" text-anchor="middle">Hotel</text>
+<path d="M245 291v-14h24v14h-24" fill="#915438"/>
+<text x="257" y="261" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#915438" text-anchor="middle">Bakery</text>
+<path d="M369 284 L405 284" stroke="#146967" stroke-width="7" stroke-dasharray="none" fill="none"/>
+<path d="M425 284 L461 284" stroke="#146967" stroke-width="7" stroke-dasharray="none" fill="none"/>
+<circle cx="405" cy="284" r="6" fill="#146967"/>
+<circle cx="425" cy="284" r="6" fill="#146967"/>
+<text x="415" y="261" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#146967" text-anchor="middle">Gate</text>
+<path d="M403 363v-14h24v14h-24" fill="#915438"/>
+<text x="415" y="393" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#915438" text-anchor="middle">Notary</text>
+<path d="M415 294 L415 346" stroke="#915438" stroke-width="2" stroke-dasharray="3 3" fill="none"/>
+<text x="48" y="468" font-family="DejaVu Sans" font-size="23" font-weight="700" fill="#915438" text-anchor="start">Two contradictions</text>
+<text x="48" y="505" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#193738" text-anchor="start">The hotel and gate share a pavement.</text>
+<text x="48" y="534" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#193738" text-anchor="start">The notary sits across the street from</text>
+<text x="48" y="563" font-family="DejaVu Sans" font-size="20" font-weight="400" fill="#193738" text-anchor="start">the bakery, right at the gate.</text>
+<text x="637" y="169" font-family="DejaVu Sans" font-size="25" font-weight="700" fill="#146967" text-anchor="start">B    Crossing test</text>
+<text x="637" y="199" font-family="DejaVu Sans" font-size="18" font-weight="400" fill="#58685f" text-anchor="start">Estate across from the hotel area</text>
+<rect x="637" y="298" width="549" height="44" fill="#ded7c5"/>
+<path d="M653 320 L1162 320" stroke="#7c796b" stroke-width="1.8" stroke-dasharray="8 6" fill="none"/>
+<path d="M1156 313 l14 7 -14 7" fill="#7c796b"/>
+<text x="1183" y="280" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#193738" text-anchor="end">Bridge</text>
+<path d="M687 291v-14h24v14h-24" fill="#915438"/>
+<text x="699" y="261" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#915438" text-anchor="middle">Notary</text>
+<path d="M826 291v-14h24v14h-24" fill="#915438"/>
+<text x="838" y="261" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#915438" text-anchor="middle">Bakery</text>
+<path d="M997 291v-14h24v14h-24" fill="#915438"/>
+<text x="1009" y="261" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#915438" text-anchor="middle">Hotel</text>
+<path d="M904 356 L940 356" stroke="#146967" stroke-width="7" stroke-dasharray="none" fill="none"/>
+<path d="M960 356 L996 356" stroke="#146967" stroke-width="7" stroke-dasharray="none" fill="none"/>
+<circle cx="940" cy="356" r="6" fill="#146967"/>
+<circle cx="960" cy="356" r="6" fill="#146967"/>
+<text x="950" y="393" font-family="DejaVu Sans" font-size="18" font-weight="700" fill="#146967" text-anchor="middle">Gate</text>
+<path d="M950 297 L950 345" stroke="#146967" stroke-width="2" stroke-dasharray="3 3" fill="none"/>
+<path d="M950 407 L950 465" stroke="#146967" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<circle cx="950" cy="470" r="13" fill="#146967"/>
+<circle cx="950" cy="470" r="7" fill="#f6f2e8"/>
+<text x="926" y="476" font-family="DejaVu Sans" font-size="20" font-weight="700" fill="#146967" text-anchor="end">Fountain</text>
+<path d="M940 481 L766 537" stroke="#146967" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<path d="M962 480 L1104 518" stroke="#146967" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<circle cx="766" cy="537" r="6" fill="#146967"/>
+<circle cx="1104" cy="518" r="6" fill="#146967"/>
+<text x="766" y="573" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#146967" text-anchor="middle">Manor</text>
+<text x="1104" y="553" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#146967" text-anchor="middle">Factory</text>
+<path d="M48 613 L1190 613" stroke="#d9d5c8" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<text x="48" y="649" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#193738" text-anchor="start">Both diagrams face the same way. The arrow points towards the church bridge.</text>
+<text x="48" y="680" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#58685f" text-anchor="start">Schematic only. Dotted lines show relative positions. Distances and bends remain open.</text>
+</svg>

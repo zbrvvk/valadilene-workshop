@@ -22,6 +22,10 @@
 
 In v84.1, **058** is in scene 01. **145** and **146** are separate studies in scenes 02 and 03. The two cameras sit at (0, 0, 3.35) and (0, 0, 2.60) m in their respective scenes. Those heights are local to the studies. Neither camera has a position on the town plan.
 
+## Which side faces the factory?
+
+[The factory gate study](../gate/README.md) uses the long view at 00:17:33 and the return at 01:13:43 to test the two sides of the street. The small projecting gable in 146 is a candidate landmark. The exact positions of 145 and 146 remain open.
+
 ## Why a second angle matters
 
 Viewed from the street, both upstairs windows on the small house seem to fit. From the side you can see the sills hanging away from the curved wall.
