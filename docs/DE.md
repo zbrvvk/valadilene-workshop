@@ -1,18 +1,24 @@
-# Valadilène
+# Valadilène in Syberia (2002) · 3D-Modell in Blender
 
 [Galerie](GALLERY.md) · [Kamerapositionen](plates/camera-map.jpg) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
 Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. **Das Modell ist noch ein grober Entwurf.** Hinter dem Herrenhaus führt der Weg durch eine Hecke und zwei Tannen. Zwei Straßenansichten konnten wir bisher nicht auf dem Stadtplan einordnen.
 
-Wir brauchen deine Hilfe. Erinnerst du dich an den Weg in den Wald? Ein Detail, das du vor und nach dem Kamerawechsel wiedererkennst, könnte uns weiterbringen. Dafür brauchst du keine Blender-Kenntnisse.
+**Erinnerst du dich an den Weg in den Wald?** Für den Einstieg reicht eine halbe Minute aus der Spielaufnahme. Du brauchst dafür kein Blender.
 
-[![Wasserrad und Laternen an der überdachten Brücke](plates/bridge-lanterns.jpg)](plates/bridge-lanterns.jpg)
+[![Blender-Ansicht 101. Links die Treppe, rechts im Hintergrund die zweite Brücke.](previews/101.webp)](plates/101.jpg)
 
 ## Wo liegt das Tor zum Wald?
 
-Schau dir [diese halbe Minute aus der PC-Fassung](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) an. Bei **01:14:31** siehst du das Tor neben dem Backsteinhaus. Um **01:14:49** wechselt die Kamera. Bei **01:14:51** ist Kate schon auf der Brücke. Im Hintergrund ist eine zweite Brücke zu erkennen.
+In der PC-Fassung siehst du bei **01:14:31** [das Tor neben dem Backsteinhaus](https://archive.org/details/PC_Longplay_382_Syberia?t=4471). Um **01:14:49** wechselt die Kamera. Bei [01:14:51](https://archive.org/details/PC_Longplay_382_Syberia?t=4491) steht Kate schon auf der Brücke.
 
-Entdeckst du etwas, das sowohl von der Straße als auch von der Brücke aus zu sehen ist? [Beschreibe das Detail mit Zeitangabe](https://github.com/zbrvvk/valadilene-workshop/issues/5). Unsere Arbeitssprache ist Englisch. Du kannst in jeder Sprache schreiben. Ein kurzer Satz auf Englisch hilft anderen, deinen Hinweis zu finden.
+[vespry hat die zweite Brücke entdeckt](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594). In unserer Blender-Ansicht 101 siehst du sie rechts im Hintergrund. Schau links auf die Stelle, an der das Geländer auf den Treppenabsatz trifft. **Erkennst du diese Stelle von der Straße aus wieder?** [Schreib in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5), woran du sie erkennst, und gib beide Zeitangaben an. Du kannst auf Deutsch antworten.
+
+[Vergleiche die beiden Blickwinkel im Modell](../studies/forest/CROSSING.md#across-the-canal-and-back). Der [Rückweg bei 01:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209) hilft dabei, die Brücke wiederzuerkennen. Wie Kate vom Tor zur Brücke gelangt, bleibt offen.
+
+## Du arbeitest mit Blender?
+
+[Vergleiche die Werkstattansichten 079 und 169](../studies/crane/README.md). Rechts neben der Tür sind der Fuß der Kranstütze und eine Bodenfuge die entscheidenden Details. Von der Galerie aus ist der Boden im Modell verdeckt. Findest du einen Blickwinkel, aus dem du beides siehst? [Antworte in #3](https://github.com/zbrvvk/valadilene-workshop/issues/3) mit der Version und der Zeitangabe oder Kameranummer.
 
 <details>
 <summary>Den Stadtplan lesen und den fünf Wegen am Brunnen folgen</summary>

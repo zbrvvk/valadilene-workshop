@@ -1,18 +1,24 @@
-# Valadilène
+# Valadilène dans Syberia (2002) · Maquette 3D sous Blender
 
 [Galerie](GALLERY.md) · [Emplacement des caméras](plates/camera-map.jpg) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
 Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (2002). **La maquette est encore très sommaire.** Derrière le manoir, le sentier traverse une haie et deux sapins. Nous cherchons toujours où placer deux vues de la rue sur le plan.
 
-Nous avons besoin de votre aide. Vous souvenez-vous du chemin qui mène au bois ? Un détail que vous reconnaissez avant et après le changement de plan pourrait nous aider à situer la grille. Pas besoin de connaître Blender.
+**Vous souvenez-vous du chemin qui mène au bois ?** Trente secondes de jeu suffisent pour commencer, sans installer Blender.
 
-[![La roue et les lanternes à l’entrée du pont couvert](plates/bridge-lanterns.jpg)](plates/bridge-lanterns.jpg)
+[![Vue 101 dans Blender. Escalier à gauche et second pont au fond à droite.](previews/101.webp)](plates/101.jpg)
 
 ## Où se trouve la grille du bois ?
 
-Regardez [ces trente secondes de la version PC](https://archive.org/details/PC_Longplay_382_Syberia?t=4471). À **01:14:31**, on aperçoit la grille près de la maison en briques. Le plan change vers **01:14:49**. À **01:14:51**, Kate est déjà sur le pont. On en distingue un second à l’arrière-plan.
+Dans la version PC, on voit [la grille près de la maison en briques](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) à **01:14:31**. Le plan change vers **01:14:49**. À [01:14:51](https://archive.org/details/PC_Longplay_382_Syberia?t=4491), Kate est déjà sur le pont.
 
-Voyez-vous un même repère depuis la rue et depuis le pont ? [Indiquez le détail et le moment où il apparaît](https://github.com/zbrvvk/valadilene-workshop/issues/5). Nous travaillons en anglais, mais vous pouvez écrire dans la langue de votre choix. Une courte phrase en anglais aidera les autres à retrouver votre observation.
+[vespry a repéré le second pont](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) à l’arrière-plan. Sur la vue 101 de notre maquette, il se trouve à droite. À gauche, regardez où la rampe rejoint le palier. **Retrouvez-vous ce détail depuis la rue ?** [Répondez dans la discussion nº 5](https://github.com/zbrvvk/valadilene-workshop/issues/5) avec les deux minutages et ce qui vous a mis sur la piste. Vous pouvez écrire en français.
+
+[Comparez les deux angles de la maquette](../studies/forest/CROSSING.md#across-the-canal-and-back). Le [trajet de retour à 01:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209) aide à reconnaître le pont. Il reste à vérifier comment Kate rejoint le pont depuis la grille.
+
+## Vous travaillez avec Blender ?
+
+[Comparez les vues de l’atelier 079 et 169](../studies/crane/README.md). À droite de la porte, cherchez le pied de la grue et un joint du dallage. Depuis la galerie, le sol est masqué dans notre maquette. Si vous trouvez un angle où les deux repères sont visibles, [indiquez-le dans la discussion nº 3](https://github.com/zbrvvk/valadilene-workshop/issues/3) avec la version et le minutage ou le numéro de caméra.
 
 <details>
 <summary>Lire le plan et suivre les cinq chemins de la fontaine</summary>
