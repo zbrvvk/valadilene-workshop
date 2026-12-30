@@ -8,6 +8,10 @@ LOOKS = (
     ('Approach to the bridge', (-17,-8,1.84), (13,-10.1,2.85), 30),
     ('From the lamp at the gate', (-14.6,-14.2,1.68), (-6.1,5.8,3.19), 31),
     ('From the hotel', (-6,-2.9,1.67), (-14,-16.4,1.76), 36),
+    ('Hotel and gate', (-25.1,-7.4,1.81), (5,-9.2,3.66), 17.0),
+    ('Between the bridge and the climb', (24.6,-8.19,1.8), (55,-9,3.8), 34),
+    ('Back towards the gate', (-14,-37.68,1.72), (-14,-16.4,1.83), 32),
+    ('Factory path from the fountain', (-11.84,-40.4,1.68), (7,-38.25,2.49), 26),
 )
 
 

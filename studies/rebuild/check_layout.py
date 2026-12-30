@@ -90,6 +90,15 @@ if __name__ == '__main__':
     alders.check()
     bankside.check()
     lake.check()
+    import approach, lampside, shop_clean, junction
+    approach.check()
+    import verge
+    verge.check()
+    lampside.check()
+    shop_clean.check()
+    junction.check()
+    import apron
+    apron.check()
     seat.verify()
     import court
     court.check()

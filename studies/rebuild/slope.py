@@ -129,12 +129,48 @@ def _surface():
     return BVHTree.FromPolygons(pts, faces, all_triangles=True)
 
 
+# Two truncated skirts protrude through the repaired, continuous trunks.
+# Each entry gives first complete ring, preceding partial vertex count,
+# expected isolated triangles and source vertex count. Keep study copies.
+SKIRTS = {'chemin des sources': (15250, 18, 28, 20946),
+          'versant': (10923, 32, 51, 21592)}
+
+
+def _trim(obj, family):
+    import bmesh
+    stop, size, triangles, total = SKIRTS[family]
+    if len(obj.data.vertices) != total:
+        raise ValueError('Unexpected trunk topology: ' + family)
+    if obj.data.users > 1:
+        obj.data = obj.data.copy()
+    f = _faces(obj)
+    mask = (f >= stop-size) & (f < stop)
+    if mask.all(1).sum() != triangles or mask.any(1).sum() != triangles:
+        raise ValueError('Branch attached to lower skirt')
+    bm = bmesh.new()
+    try:
+        bm.from_mesh(obj.data)
+        bmesh.ops.delete(bm, geom=list(bm.verts)[stop-size:stop], context='VERTS')
+        bm.to_mesh(obj.data)
+    finally:
+        bm.free()
+    obj.data.update()
+    assert len(obj.data.vertices) == total-size
+
+
 def _roots(edit):
     ground = _surface()
     changed, axes = set(), []
     maximum, repaired = -math.inf, 0
     for family, stems in STEMS.items():
         obj = _object(family,'écorce')
+        if family in SKIRTS:
+            stop, size, _, total = SKIRTS[family]
+            if edit:
+                _trim(obj, family)
+                changed.add(obj.name)
+            assert len(obj.data.vertices) == total-size
+            stems = [(i-size if i >= stop else i, n) for i,n in stems]
         old = _coords(obj)
         p = old.copy()
         for start, count in stems:
@@ -212,7 +248,104 @@ def _branches(axes):
         coll.objects.link(obj)
 
 
+
+def _boulders(xyz, tri):
+    # Original stone and moss faces use different vertices at every seam.
+    keys, group = np.unique(xyz.round(4), axis=0, return_inverse=True)
+    face = group.ravel()[tri]
+    label = np.arange(len(keys))
+    while True:
+        old = label.copy()
+        np.minimum.at(label, face, label[face].min(axis=1)[:,None])
+        label = label[label]
+        if np.array_equal(old, label):
+            break
+    ids = label[face[:,0]]
+    mask = np.zeros(len(tri), dtype=bool)
+    for i in np.flatnonzero(np.bincount(ids) >= 200):
+        p = xyz[tri[ids == i]].reshape(-1,3)
+        x,y,z = p.min(axis=0)
+        X,Y,Z = p.max(axis=0)
+        if x > 23.9 and -27 < y < Y < -11.8 and .5 < Z < 3.8 and z < 0:
+            mask |= ids == i
+    return mask
+
+STONE = 'Bank · weathered schist'
+BANK = ('végétation des rives', 'enrochement amont', 'rive nord', 'falaise')
+
+
+def _schist():
+    """Continuous stone grain in world metres across the split material slots."""
+    mat = bpy.data.materials.new(STONE)
+    mat.use_nodes = True
+    mat.diffuse_color = (.053, .056, .049, 1)
+    nodes, links = mat.node_tree.nodes, mat.node_tree.links
+    surface = nodes.get('Principled BSDF')
+    surface.inputs['Roughness'].default_value = .78
+    surface.inputs['Specular IOR Level'].default_value = .17
+    world = nodes.new('ShaderNodeNewGeometry')
+    world.location = (-1020, 80)
+    def noise(y, scale):
+        node = nodes.new('ShaderNodeTexNoise')
+        node.location = (-780, y)
+        node.inputs['Scale'].default_value = scale
+        node.inputs['Detail'].default_value = 5
+        node.inputs['Roughness'].default_value = .65
+        links.new(world.outputs['Position'], node.inputs['Vector'])
+        return node.outputs['Fac']
+    grain = nodes.new('ShaderNodeValToRGB')
+    grain.location = (-510, 160)
+    dark, pale = grain.color_ramp.elements
+    dark.position, dark.color = .30, (.019, .021, .023, 1)
+    pale.position, pale.color = .69, (.102, .105, .087, 1)
+    grain.color_ramp.elements.new(.52).color = mat.diffuse_color
+    links.new(noise(180, 2.6), grain.inputs[0])
+    links.new(grain.outputs[0], surface.inputs['Base Color'])
+    bump = nodes.new('ShaderNodeBump')
+    bump.location = (-470, -170)
+    bump.inputs['Strength'].default_value = .40
+    bump.inputs['Distance'].default_value = .025
+    links.new(noise(-300, 21.), bump.inputs['Height'])
+    links.new(bump.outputs['Normal'], surface.inputs['Normal'])
+    return mat
+
+
+def _bank_material(edit):
+    # Only complete boulders at the bridge end. Exclude leaves mixed into
+    # the same meshes and the small stones on the upstream bank.
+    material = _schist() if edit else bpy.data.materials[STONE]
+    chosen = {}
+    for family in BANK:
+        rock, moss = (_object(family, name) for name in ('roc','mousse'))
+        a,b = _faces(rock), _faces(moss)
+        p,q = _coords(rock), _coords(moss)
+        pick = _boulders(np.vstack((p,q)), np.vstack((a,b+len(p))))
+        chosen[rock] = pick[:len(a)]
+        chosen[moss] = pick[len(a):]
+    # The later study already joined a few of the split islands.
+    for family in ('végétation des rives', 'enrochement amont', 'rive', 'falaise'):
+        obj = bpy.context.scene.objects.get('XCI • Rocs | ' + family)
+        if obj:
+            chosen[obj] = np.ones(len(obj.data.polygons), dtype=bool)
+    for obj, pick in chosen.items():
+        if not pick.any() or len(pick) != len(obj.data.polygons):
+            raise ValueError('Unexpected bank topology on ' + obj.name)
+        if edit:
+            if obj.data.users > 1:
+                obj.data = obj.data.copy()
+            obj.data.materials.append(material)
+            obj.data.polygons.foreach_set('material_index', pick.astype(np.int32))
+            obj.data.update()
+        assert len(obj.data.materials) == 2 and obj.data.materials[1] == material
+        index = np.empty(len(pick), np.int32)
+        obj.data.polygons.foreach_get('material_index', index)
+        assert np.array_equal(index, pick)
+    print('Bank schist triangles:', sum(int(mask.sum()) for mask in chosen.values()))
+    return {obj.name for obj in chosen}
+
+
 def check():
+    _bank_material(False)
     for family in ROCKS:
         for mat in ('roc','mousse'):
             if not _object(family,mat).data.has_custom_normals:
@@ -237,6 +370,7 @@ def build():
     if CROWN in bpy.data.objects:
         raise ValueError('Run once after the bridge pass')
     changed = {name for family in ROCKS for name in _weather(family)}
+    changed.update(_bank_material(True))
     roots, axes = _roots(True)
     _branches(axes)
     bpy.context.view_layer.update()

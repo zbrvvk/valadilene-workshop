@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · The road to the church
+
+In [XCVII](../studies/rebuild/README.md) the road beyond the bridge meets the hillside path. The church, graveyard, outer gate and crypt moved together with twelve cameras. Back at the hotel, 988 sandstone setts fill the transition to the narrower road. The checks found 4,398 rigid placements in the workshop copy and 4,386 in the public rebuild. The underground passage still needs work.
+
 ## 30 December 2026 · Four lamps and a clear path
 
 A lamp blocked the route from the fountain to the works. [XCVI](../studies/rebuild/README.md) seats the lamps on the returns and checks both side paths. On the street side, new stonework closes the exposed ends of the pavement at the bridge. We restored the lakeshore and checked the riverbank trees separately. The church approach is under review. The current road lets you bypass the climb in view 179.

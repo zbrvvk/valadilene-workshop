@@ -4,6 +4,10 @@ Run with --python-exit-code 1. Cast against named surfaces in the town only.
 This checks physical support and height continuity, not architectural evidence.
 """
 import math
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import bpy
 from mathutils import Vector
@@ -58,7 +62,11 @@ def check(objects):
         biggest = max(biggest, max(abs(a-b) for a, b in zip(values, values[1:])))
     assert biggest < .025, biggest
     print(f'Water: {sampled} cross-checks, max 1 cm spill step {1000*biggest:.2f} mm')
-    for x, y in [(42.2, 21), (42.2, 29), (88, 96), (12, 2), (44, 29)]:
+    from approach import FLAG, TURN
+    crypt = [(42.2, 21), (42.2, 29), (44, 29)]
+    if bpy.context.scene.get(FLAG):
+        crypt = [(TURN @ Vector((x, y, 0))).xy for x, y in crypt]
+    for x, y in crypt + [(88, 96), (12, 2)]:
         assert ground(x, y) < -5, (x, y)
     for x, y in [(-31, -102), (-70, -64), (-5, 10), (67, 80)]:
         assert abs(ground(x, y) + .0505) < .0001, (x, y)

@@ -42,6 +42,8 @@ def _sample(name, spec):
             groups[a:b] = [group] * (b-a)
     assert all(len({groups[i] for i in f.vertices}) == 1 for f in src.data.polygons)
     points = []
+    from approach import FLAG, TURN
+    turned = bpy.context.scene.get(FLAG)
     for vertex, group in zip(src.data.vertices, groups, strict=True):
         if not group:
             continue
@@ -52,7 +54,7 @@ def _sample(name, spec):
             p = Vector((-14-x, -16.4-y, z))
             if group == 3:
                 p += SHIFT
-        points.append(p)
+        points.append(TURN @ p if turned and p.x > 40 else p)
     return src, groups, points
 
 

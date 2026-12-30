@@ -14,6 +14,8 @@ import sys
 def moved(vector, motion, direction=False):
     x, y, z = vector
     sign, tx, ty = motion
+    if sign == 'clockwise':
+        return (y, -x, z) if direction else (y + tx, -x + ty, z)
     if direction:
         tx = ty = 0
     return sign * x + tx, sign * y + ty, z
@@ -74,6 +76,7 @@ def compare(before, after, membership, dx):
         'N': (-1, -56, -16.4),
         'H': (1, 56, 2.75),
         'P': (1, dx, 0),
+        'C': ('clockwise', 87.24, 41.32-dx),
     }
     missing = set(before) - set(after)
     if missing:

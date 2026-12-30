@@ -129,7 +129,7 @@ def fragments(o, reserve):
 
 def maps():
     for name, center, direction, width, size in (
-        ('05 · Town plan', (-4, -5, 1), (0, 0, -1), 232, (2320, 2880)),
+        ('05 · Town plan', (6, -5, 1), (0, 0, -1), 260, (2600, 2880)),
         ('06 · Factory and station', (-12, -46, 2), (.54, -1, -1.04), 204, (2304, 1440)),
     ):
         s = bpy.data.scenes[name]
@@ -192,10 +192,10 @@ def assemble(output, manifest):
         else:
             pose(o, g)
     # Re-aim the approach, retaining the original lens and sensor shift.
-    approach = next(o for o in town.objects if o.name.startswith('173 ·'))
-    approach.location = (-8.8, -1.85, 3.25)
-    approach.rotation_euler.z = -math.pi / 2 - .46
-    approach.rotation_euler.x = math.pi / 2 - .03
+    street_camera = next(o for o in town.objects if o.name.startswith('173 ·'))
+    street_camera.location = (-8.8, -1.85, 3.25)
+    street_camera.rotation_euler.z = -math.pi / 2 - .46
+    street_camera.rotation_euler.x = math.pi / 2 - .03
     bpy.context.view_layer.update()
     print('Rebuilding terrain', flush=True)
     import bank, bridge
@@ -216,10 +216,20 @@ def assemble(output, manifest):
     lake.check()
     edits.update(lamps.build())
     edits.update(feet.build())
+    import lampside, shop_clean, junction
+    edits.update(lampside.build())
+    edits.update(shop_clean.build())
+    edits.update(junction.build())
+    import apron
+    edits.update(apron.build())
     end_pier()
     extend()
     bpy.context.view_layer.update()
     edits.update(clean_links(town))
+    import approach
+    edits.update(approach.build(rows, groups, reserve))
+    import verge
+    edits.update(verge.build(town.objects))
     for n in edits:
         if n in groups:
             groups[n] = 'T'
@@ -227,7 +237,7 @@ def assemble(output, manifest):
     observations.build(town)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'XCVI · Gate to fountain, south of road. Shared watercourse under test.'
+    town['street_layout'] = 'XCVII · Gate south of the road. Church climb east of the bridge. Test layout.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
     for s in bpy.data.scenes:

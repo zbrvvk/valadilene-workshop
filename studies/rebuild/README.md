@@ -1,8 +1,18 @@
-# The two bridges of Grand-Rue
+# From Grand-Rue to the churchyard
 
 [Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Earlier map](../../docs/TOWN.md)
 
 ![Blender plan of the road, gateway, courtyard and the two crossings](road.webp)
+
+## XCVII · The climb beyond the bridge
+
+Our earlier road took a shortcut to the church while the foot of the climb ended in a field. Follow [the far end of the bridge](https://archive.org/details/PC_Longplay_382_Syberia?t=5209), [the climb](https://archive.org/details/PC_Longplay_382_Syberia?t=5227), [the church gate](https://archive.org/details/PC_Longplay_382_Syberia?t=5237) and [the steps inside](https://archive.org/details/PC_Longplay_382_Syberia?t=5249). The views establish an order. We cannot measure the turns between them.
+
+In [this layout](approach.py), the church, crypt, cemetery and twelve cameras turn together through a quarter turn. The bridge stays put. The road now meets the curved ascent in 179. The model rises about 3 m before dropping to the gate. The compass bearing and this change in height are working assumptions.
+
+After reopening both builds we sampled five tracks from the bridge to the gate, up the front steps and through the cemetery to the crypt entrance. The check covers 12,555 surface points. It ends at the entrance. In the underground gallery a ground slab still crosses the stairs.
+
+On the town side, the [north kerb and street](junction.py) and [south pavement](apron.py) now narrow together. A lamp opposite the bakery had only a crown. We [recovered its post](lampside.py) and [removed two unused uprights](shop_clean.py) from the hotel forecourt. The original fragments remain in the model studies.
 
 ## XCVI · From the gate to the works
 
@@ -30,7 +40,7 @@ The camera looking back from across the bridge shows the two arched windows agai
 
 [Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The render above is from XCVI. In XCV we set the hotel back 2.75 m, fitted the end pier to the right bank and checked [the approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) again. Both lamps now fit in 173. We kept its lens and shift, and changed the camera position and aim.
 
-The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [five additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
+The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [nine additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
 
 ### How the model changed
 
@@ -57,17 +67,17 @@ blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/reb
 
 Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,491 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,386 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
-## Earlier trial before the hotel moved
+## Historical placement trial
 
 The first full assembly puts the notary, bakery and hotel on the same side of the street. Across the road the gates open into the courtyard. The station, gardens, covered bridge and factory move with the fountain. View 101 with the second arch has its own study scene until a fixed landmark places it.
 
-## What failed
+### What failed in the trial
 
 The [approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) shows the arched bridge and the factory in one frame. Moving the bridge beyond the workshops would put the rose window behind the camera. We instead tested a channel running from the factory under the street bridge. The trial still has problems. The hotel return blocks the left bank in 173 and the old pavement does not reach the new abutment. The shared watercourse remains a hypothesis.
 
-## First full assembly check
+### First full assembly check
 
 We opened the saved trial again in Blender 4.3.2 and compared it to XCIII-Walls. All 5,360 source objects were still present. The rigid check covered 4,831 objects including 58 cameras and 169 lights. The largest discrepancy in an origin or bounding-box centre was 0.022 mm. That measures how well details stayed together during the move. It says nothing about distances in the original game.
 
@@ -83,7 +93,7 @@ The trial has 178 custom edits and 351 objects assigned to reserve or to the sep
 
 ## Check a pair of local copies
 
-[probe.py](probe.py) records static local mesh fingerprints, world poses, light settings and camera frame rays. [compare.py](compare.py) reads a JSON object mapping source object names to the letters above. F means fixed, T is a custom edit, X is set aside. An empty JSON object checks an unchanged copy. Use fresh paths for all outputs.
+[probe.py](probe.py) records static local mesh fingerprints, world poses, light settings and camera frame rays. [compare.py](compare.py) reads a JSON object mapping source object names to the letters above. In the current build H includes 2.75 m in Y, and C maps (x, y) to (87.24 + y, 58.72 − x). F means fixed, T is a custom edit, X is set aside. An empty JSON object checks an unchanged copy. Use fresh paths for all outputs.
 
 ```sh
 cd studies/rebuild

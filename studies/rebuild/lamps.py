@@ -16,10 +16,13 @@ MIN_DEPTH = .002
 
 
 def _check_or_fit(edit):
+    from approach import FLAG, TURN
+    from mathutils import Matrix
+    local = TURN.inverted() if bpy.context.scene.get(FLAG) else Matrix.Identity(4)
     objs = bpy.context.scene.objects
     deps = bpy.context.evaluated_depsgraph_get()
     kerb = objs[KERB].evaluated_get(deps)
-    kerbs = BVHTree.FromPolygons([kerb.matrix_world @ v.co for v in kerb.data.vertices],
+    kerbs = BVHTree.FromPolygons([local @ kerb.matrix_world @ v.co for v in kerb.data.vertices],
                                   [tuple(f.vertices) for f in kerb.data.polygons])
 
     def top(p):
@@ -33,7 +36,7 @@ def _check_or_fit(edit):
         for x, names in ((left, [f'{LEFT}{j}_{i}' for j in range(944, 947)]),
                          (right, RIGHT)):
             iron = objs[names[0]]
-            pts = [iron.matrix_basis @ v.co for v in iron.data.vertices]
+            pts = [local @ iron.matrix_basis @ v.co for v in iron.data.vertices]
             z = min(p.z for p in pts if abs(p.y-y) < .15)
             rim = [p for p in pts if abs(p.y-y) < .15 and abs(p.z-z) < .0001]
             assert len(rim) == 24
