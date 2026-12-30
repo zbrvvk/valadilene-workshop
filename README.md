@@ -2,6 +2,8 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
+[Open the town plan](studies/rebuild/overview.webp) · [Build CII in Blender](docs/BUILD.md#current-town--cii) · [Recent work](docs/PROGRESS.md)
+
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from XCIV](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
 ## Grand-Rue
@@ -26,7 +28,7 @@ Look over the iron railing of the street bridge. The mill wheel stands on the le
 
 From the fountain, the direct path and the longer walk through the park meet at the foot of these steps. [Follow both approaches](studies/rebuild/check_station.py).
 
-[Build the new layout from v84.2](studies/rebuild/README.md#build-from-v842) · [Compare the street plans](studies/gate/README.md) · [Workshop log](docs/PROGRESS.md)
+[Why the gate changed sides](studies/gate/README.md) · [The two factory windows](studies/rebuild/README.md#cii--the-mill-wing)
 
 ## Earlier builds
 

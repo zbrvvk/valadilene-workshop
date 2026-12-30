@@ -1,5 +1,15 @@
 # Inside Valadilène
 
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/overview.webp) · [Build in Blender](BUILD.md#current-town--cii)
+
+[![The factory gate and fountain](../studies/rebuild/entry.webp)](../studies/rebuild/README.md#inside-the-gate)
+
+[![Both bridges seen across the mill water](../studies/rebuild/crossings.webp)](../studies/rebuild/README.md#one-waterway-two-crossings)
+
+## Earlier gallery
+
+The street and courtyard views below predate the new placement of the factory gate. For orientation, use the plan above.
+
 [Download v84.2](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) · [Town plan](TOWN.md) · [Workshop](../README.md) · [Render five of these views](ANGLES.md)
 
 [Earlier renders](#from-the-bakery-to-the-viaduct) · [Familiar angles](#back-to-the-bridge) · [Station and hotel](#the-station-clock) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)

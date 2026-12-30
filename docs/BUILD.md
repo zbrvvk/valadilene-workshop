@@ -2,6 +2,27 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Current town · CII
+
+[Build CII](../studies/rebuild/README.md#build-from-v842) with Python 3.11 or newer and Blender 4.3.2. The download below is the starting file. It still has the old Grand-Rue. From a checkout with the original v84.2 file in its root, choose a fresh output name.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CII.blend
+```
+
+The builder reopens the new file in Blender and checks its geometry before saving the final copy. [See the current town plan](../studies/rebuild/overview.webp).
+
+| Scene | What to inspect |
+|---|---|
+| 01 | Covered bridge 067, closed factory gate 061 and the street approach 173 |
+| 02 and 03 | Separate street studies 145 and 146 |
+| 04 | Approach to the church in 179, with its own skyline |
+| 05 and 06 | The town from above and across the roofs |
+| 07 | The second arch in 101, still unplaced |
+| 08 | The open gate, fountain, two bridges and sacristy from ground level |
+
+The [window comparison](../studies/rebuild/wing.webp) shows an unresolved sightline from Grand-Rue. The original camera positions and counts below describe the release used as input.
+
 ## v84.2 · The town from above
 
 The download opens in **01** at the covered bridge. In the top right scene selector, choose **05 · Town plan** or **06 · Factory and station**. Both [inspection scenes](../tools/city_views.py) link to visible objects in the same town. They omit fog volumes and selected grass and ground meshes so that the routes are visible. We set Workbench display colours on shared objects and used flat face shading on 19 rectangular ground slabs to remove false ridges. The overview scenes link 4,977 objects each. A change to a shared building in one scene is visible in the others.

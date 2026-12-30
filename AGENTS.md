@@ -2,6 +2,12 @@
 
 We are rebuilding the town from *Syberia* (PC, 2002) as an editable Blender scene and a map. The model is early and often wrong. Help us check one landmark at a time.
 
+## Current layout
+
+Use [the rebuild](studies/rebuild/README.md#build-from-v842) for the latest model. Its input is the unedited v84.2 release. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [current plan](studies/rebuild/overview.webp) follows scene 05.
+
+For a street placement check, record the build as well as the camera number. In the rebuild, 101 is isolated in scene 07. Scene 08 shares the town and shows the open leaf from 186. Its **Street** cameras are inspection angles, separate from the numbered PC references. Scene 01 keeps the gate closed. For the factory wing, [compare both views](studies/rebuild/README.md#cii--the-mill-wing) before changing the tower or the bank.
+
 ## Pick one question
 
 Read [the gallery](docs/GALLERY.md) and [the map](docs/TOWN.md). Run the following from the repository root with Python 3.11 or later. These commands work offline.
