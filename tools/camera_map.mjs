@@ -30,6 +30,7 @@ for (const [id,[dx,dy]] of Object.entries(labels)) {
   const {scene,location_m:[mx,my],center_ray:[rx,ry]} = cameras[id]
   assert(scene==='01' || (scene==='04' && id==='179'))
   const x = (mx+94)*5, y = (127-my)*5
+  const length = id==='062' ? 0.63 : id==='068' ? 0.72 : 1
   const angle = Math.atan2(-ry,rx)*180/Math.PI
   assert(x>0 && x<1040 && y>0 && y<910 && Math.hypot(rx,ry)>0.1)
   const tx=x+dx, ty=y+dy
@@ -38,7 +39,7 @@ for (const [id,[dx,dy]] of Object.entries(labels)) {
   out.push(`<g transform="translate(${x.toFixed(3)},${y.toFixed(3)})">
     <path d="M0 0L${dx} ${dy}" stroke="${ivory}" stroke-width="4"/>
     <path d="M0 0L${dx} ${dy}" stroke="${ink}" stroke-width="2"/>
-    <path transform="rotate(${angle.toFixed(3)})" d="M3 -4H14V-9L30 0L14 9V4H3Z"
+    <path transform="rotate(${angle.toFixed(3)}) scale(${length} 1)" d="M3 -4H14V-9L29 0L14 9V4H3Z"
           fill="${gold}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>
     <circle r="6.5" fill="${ink}" stroke="${ivory}" stroke-width="2"/>
     <circle r="2" fill="${gold}"/>

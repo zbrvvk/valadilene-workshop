@@ -38,6 +38,7 @@ jobs:
           convert map.png -quality 96 -sampling-factor 4:4:4 approved/camera-map.jpg
           cp approved/camera-map.jpg proofs/directions.jpg
           identify approved/*.jpg
+          rm approved/{876,878}.jpg
           python3 tools/studio/proofs.py
       - name: Store each reviewed image as a Git blob without a branch update
         env:
