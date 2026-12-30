@@ -12,7 +12,7 @@ rv=space.region_3d
 space.shading.type='SOLID'
 space.shading.light='STUDIO'
 space.shading.color_type='SINGLE'
-space.shading.single_color=(0.68,0.64,0.56)
+space.shading.single_color=(0.66,0.65,0.60)
 space.shading.show_cavity=True
 space.shading.cavity_type='SCREEN'
 space.shading.curvature_ridge_factor=1.1
@@ -29,22 +29,22 @@ space.lens=50
 for o in bpy.context.selected_objects:
     o.select_set(False)
 for c in s.objects:
-    if ('Brume' in c.name or 'Гребень за колокольней' in c.name) and c.type=='MESH':
+    if (c.display_type=='WIRE' or 'Гребень за колокольней' in c.name) and c.type=='MESH':
         c.hide_set(True)
 def shoot():
     for k,target,direction,distance in [
-        ('plain',(4,34,2),(0.14,0.8,-1.2),145),
-        ('town',(3,33,1),(-0.67,1,-1.04),125),
-        ('birds',(3,33,1),(0.78,1,-1.0),120),
+        ('plain',(4,34,2),(-0.09,0.9,-1.22),160),
+        ('town',(3,33,1),(-0.67,1,-1.04),142),
+        ('birds',(3,33,1),(0.49,1,-1.20),137),
         ('high',(4,33,0),(0,0.14,-1),140),
         ('factory',(-17,24,4),(-0.75,1,-0.98),58),
-        ('valley',(-3,30,4),(0.24,1,-0.76),74),
+        ('valley',(-6,29,4),(-0.31,1,-0.68),105),
         ('square',(-7,24,3),(0.28,1,-1.55),51),
         ('canal',(31,-11,2),(-0.45,0.95,-1.65),42),
         ('station',(23,62,4),(0.5,1,-0.80),46),
         ('church',(61,8,2),(-0.42,1,-1),55)
     ]:
-        if k not in ('plain','town','high','factory','square','canal'):
+        if k not in ('plain','town','factory','canal','birds','valley','station'):
             continue
         rv.view_perspective='ORTHO'
         rv.view_rotation=Vector(direction).to_track_quat('-Z','Y')
