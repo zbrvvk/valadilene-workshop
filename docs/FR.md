@@ -1,10 +1,12 @@
 # Valadilène
 
-[Galerie](GALLERY.md) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
+[Galerie](GALLERY.md) · [Emplacement des caméras](plates/camera-map.jpg) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 
 Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (2002). **La maquette est encore très sommaire.** Derrière le manoir, le sentier traverse une haie et deux sapins. Nous cherchons toujours où placer deux vues de la rue sur le plan.
 
 Nous avons besoin de votre aide. Vous souvenez-vous du chemin qui mène au bois ? Un détail que vous reconnaissez avant et après le changement de plan pourrait nous aider à situer la grille. Pas besoin de connaître Blender.
+
+[![La roue et les lanternes à l’entrée du pont couvert](plates/bridge-lanterns.jpg)](plates/bridge-lanterns.jpg)
 
 ## Où se trouve la grille du bois ?
 

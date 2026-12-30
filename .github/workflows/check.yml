@@ -16,3 +16,5 @@ jobs:
           python3 -I tools/start.py
           python3 -I tools/start.py 2
           python3 -I tools/start.py --json | python3 -I -c 'import json, sys; tasks = json.load(sys.stdin); assert tasks and all(t["views"] for t in tasks)'
+      - name: Check the positions on the overhead plan
+        run: node tools/camera_map.mjs > /dev/null

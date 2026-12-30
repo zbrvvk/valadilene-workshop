@@ -1,10 +1,12 @@
 # Валадилена
 
-[Галерея](GALLERY.md) · [Карта города](town-ru.jpg) · [Модель для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
+[Галерея](GALLERY.md) · [Положение камер](plates/camera-map.jpg) · [Карта города](town-ru.jpg) · [Модель для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 
 Мы собираем город из первой «Сибири» Бенуа Сокаля (2002) в Blender. **Пока это ранний, сырой макет.** На тропе за усадьбой мешают пройти кусты и две ели. Два поворота улицы мы до сих пор не смогли разместить на карте.
 
 Нам нужна помощь. Если помните дорогу к лесу, попробуйте найти деталь, которую видно и до, и после смены камеры. Для этого хватит полминуты прохождения.
+
+[![Колесо и фонари у входа на фабричный мост](plates/bridge-lanterns.jpg)](plates/bridge-lanterns.jpg)
 
 ## Где калитка в лес?
 

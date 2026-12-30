@@ -7,7 +7,7 @@ import runpy
 from pathlib import Path
 import sys
 import bpy
-import numpy as np
+
 
 BASE = 'cb5f4f1be7e0a92f3909eb23f6bc9bd0828d2733e7d0949e733443d7e34635d3'
 RIDGE = '11 · Хребет за колокольней · 179'
@@ -15,33 +15,7 @@ OUT = Path('Valadilene-v84.1.blend')
 CHECK = Path('v84-geometry.txt')
 
 
-def fingerprint(exclude=None):
-    digest = hashlib.sha256()
-    def add(*fields):
-        digest.update((repr(fields) + '\n').encode())
-    for obj in sorted(bpy.data.objects, key=lambda x: x.name):
-        add(obj.name, obj.type, getattr(obj.data, 'name', None),
-            tuple(obj.location), tuple(obj.rotation_euler), tuple(obj.scale),
-            obj.hide_viewport, obj.hide_render, obj.visible_camera)
-        if obj.type == 'CAMERA':
-            d = obj.data
-            add(d.lens, d.shift_x, d.shift_y, d.clip_start, d.clip_end,
-                d.sensor_width, d.sensor_height, d.sensor_fit)
-    for mesh in sorted(bpy.data.meshes, key=lambda x: x.name):
-        if mesh == exclude:
-            continue
-        add(mesh.name, [m.name if m else None for m in mesh.materials])
-        for attr, prop, width, dtype in (
-            ('vertices', 'co', 3, np.float32), ('edges', 'vertices', 2, np.int32),
-            ('loops', 'vertex_index', 1, np.int32), ('polygons', 'loop_start', 1, np.int32),
-            ('polygons', 'material_index', 1, np.int32),
-        ):
-            data = getattr(mesh, attr)
-            add(attr, prop, len(data))
-            arr = np.empty(len(data) * width, dtype=dtype)
-            data.foreach_get(prop, arr)
-            digest.update(arr)
-    return digest.hexdigest()
+fingerprint = runpy.run_path(str(Path(__file__).with_name('geometry_digest.py')))['fingerprint']
 
 
 def layers(node):

@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 48 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 52 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -27,9 +27,13 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 [![The train crossing the viaduct](docs/plates/viaduct.jpg)](docs/plates/viaduct.jpg)
 
-*Earlier Blender renders from our XXVI scene. Some shots, including the viaduct, belong to the earlier study. [See the full set](docs/GALLERY.md).*
+*The first ten pictures come from our earlier XXVI Blender scene. Some places, including the viaduct, are separate studies. [See the full set](docs/GALLERY.md).*
 
 ## The town we’re building
+
+[![Looking down the covered factory bridge between the two lanterns](docs/plates/bridge-lanterns.jpg)](docs/plates/bridge-lanterns.jpg)
+
+*Back at the factory bridge. We set up the earlier shot again in [v84.1](docs/BUILD.md). [See the street in morning mist](docs/GALLERY.md#back-to-the-bridge).*
 
 <p align="center">
 <a href="docs/plates/065.jpg"><img src="docs/plates/065.jpg" width="49%" alt="The tree and the iron bench on the walk to the factory"></a>
@@ -47,7 +51,7 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 [![The factory on the left, the canal and the glass roof of the station seen from above](docs/plates/town-above.jpg)](docs/plates/town-above.jpg)
 
-*Our v84.1 model in a clay finish. Follow the five paths from the fountain. The factory is on the left and the station is on the right. [Open the town map](docs/TOWN.md) · [See the same area in Blender](docs/plates/viewport-town.jpg).*
+*Our v84.1 model in a clay finish. Follow the five paths from the fountain. The factory is on the left and the station is on the right. [Find 19 cameras on the plan](docs/TOWN.md#where-the-cameras-stand) · [See the same area in Blender](docs/plates/viewport-town.jpg).*
 
 [![The factory bridge · cast iron and the rose window in Blender](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
 
@@ -56,7 +60,7 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 <a href="docs/plates/viewport-176.jpg"><img src="docs/plates/viewport-176.jpg" width="49%" alt="The locomotive under the footbridge in Blender"></a>
 </p>
 
-*Blender 4.3.2 in Solid mode. [Open all 16 screenshots](docs/GALLERY.md#inside-the-blender-scene) or [look up a camera in the original game](docs/VIEWS.md).*
+*Blender 4.3.2 in Solid mode. [Open all 16 screenshots](docs/GALLERY.md#inside-the-blender-scene) or [compare a view with the original game](docs/VIEWS.md).*
 
 ## Can you find the gate?
 

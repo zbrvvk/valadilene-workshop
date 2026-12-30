@@ -2,7 +2,7 @@
 
 [Download v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
-[Earlier renders](#from-the-bakery-to-the-viaduct) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
+[Earlier renders](#from-the-bakery-to-the-viaduct) · [Two familiar angles](#back-to-the-bridge) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 
 ## From the bakery to the viaduct
 
@@ -31,6 +31,18 @@ Eleven views from our earlier XXVI Blender scene, at 1440 × 810. The public tow
 [![A cup of coffee by the blue chair in the carriage](plates/compartment.jpg)](plates/compartment.jpg)
 
 [![The train crossing the viaduct](plates/viaduct.jpg)](plates/viaduct.jpg)
+
+## Back to the bridge
+
+We went back to two of our earlier compositions in v84.1. Both are new 2304 × 1296 Cycles renders. We used temporary cameras, lit the lamps and adjusted the morning light. These camera positions are for presentation. For the PC views, use the numbered cameras below.
+
+[![Looking down the covered factory bridge between the two lanterns](plates/bridge-lanterns.jpg)](plates/bridge-lanterns.jpg)
+
+*The waterwheel beside the factory bridge. We removed two stray rows of rivets at the entrance. [See the same structure in Solid mode](plates/viewport-067.jpg).*
+
+[![Looking past the bakery towards the stairs in the morning mist](plates/street-morning.jpg)](plates/street-morning.jpg)
+
+*Looking down the wet street past the bakery. [See the shopfront from across the street](plates/viewport-058.jpg).*
 
 ## The town in Cycles
 
@@ -117,7 +129,11 @@ We rendered the public model in Blender 4.3.2. The factory approach and bridge (
 
 [![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
 
-*Two orthographic views of the same town in v84.1. We used clay materials and left out fog, fine grass and overlapping patches of ground so you can follow the paths. The backs of many buildings are still blank. [See the working map](TOWN.md).*
+[![The fountain, the conservatory and the water tower beside the factory](plates/courtyard.jpg)](plates/courtyard.jpg)
+
+[![The town looking straight down from above, with the station at the top](plates/town-plan.jpg)](plates/town-plan.jpg)
+
+*Four orthographic views of the same town in v84.1. We used clay materials and left out fog, fine grass and overlapping patches of ground so you can follow the paths. The backs of many buildings are still blank. [See the camera positions](TOWN.md#where-the-cameras-stand).*
 
 ## Inside the Blender scene
 

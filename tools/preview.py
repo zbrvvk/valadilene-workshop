@@ -22,10 +22,11 @@ check(obj is not None and obj.type=='MESH' and not obj.constraints and not obj.a
 cams=[o for o in bpy.data.objects if o.type=='CAMERA' and o.name.startswith(p['view']+' ')]
 check(len(cams)==1,'Unknown camera')
 scenes=[s for s in bpy.data.scenes if cams[0].name in s.objects and obj.name in s.objects]
-if p['release']=='v84.1':
+if p['release'] in ('v84.1', 'v84.2'):
     # The town and the church skyline share the same objects.
     want_sky = p['view']=='179'
-    scenes=[s for s in scenes if s.name.startswith('04 ') == want_sky
+    scenes=[s for s in scenes if s.name[:2] in ('01','02','03','04')
+            and s.name.startswith('04 ') == want_sky
             and obj.name in s.view_layers[0].objects]
 check(len(scenes)==1,'Camera and mesh must belong to one scene')
 scene=scenes[0]

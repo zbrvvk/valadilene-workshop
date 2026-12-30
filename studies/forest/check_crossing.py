@@ -11,9 +11,9 @@ source = Path(bpy.data.filepath)
 with source.open('rb') as f:
     digest = hashlib.file_digest(f, 'sha256').hexdigest()
 expected = {(ROOT / name).read_text(encoding='ascii').split()[0]
-            for name in ('SHA256SUMS', 'v84.1.sha256')}
+            for name in ('SHA256SUMS', 'v84.1.sha256', 'v84.2.sha256')}
 if digest not in expected:
-    raise ValueError('This test is calibrated against the public v84 and v84.1 files')
+    raise ValueError('This test is calibrated against the public v84, v84.1 and v84.2 files')
 
 route = json.loads((ROOT / 'routes/forest.json').read_text(encoding='utf8'))
 points = route['centreline_xy_m']
