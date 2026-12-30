@@ -1,6 +1,6 @@
 # How does Valadilène fit together?
 
-[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Full map](town.jpg)
+[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Route map](town.jpg)
 
 **This is an early draft. We need help with two missing connections.** How does the forest gate lead to the bridge? Where does the manor garden meet the maze? The 2002 PC game cuts away at both places. A fixed landmark on either side of a cut could change where we put an entire street.
 
@@ -11,6 +11,34 @@ We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene
 [![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
 
 *Looking across the street towards the factory and the railway in v84.1. This clay view helps locate buildings. Use the plan above for distances. [Higher view](GALLERY.md#from-above) · [Find a camera](VIEWS.md).*
+
+## Where the cameras stand
+
+[![Nineteen camera positions and viewing directions on the town model](plates/camera-map.jpg)](plates/camera-map.jpg)
+
+The dots mark the cameras. The gold arrows point towards the centre of each frame. A marker on a roof can represent a camera inside the building below. The station is at the top, the hotel at the lower left. **Choose a number** to see the matching time in the PC recording.
+
+| Area | Camera index |
+|---|---|
+| Grand Hôtel, bakery and notary | [053](VIEWS.md#cam-053) · [058](VIEWS.md#cam-058) · [059](VIEWS.md#cam-059) |
+| Fountain and factory approach | [062](VIEWS.md#cam-062) · [063](VIEWS.md#cam-063) · [065](VIEWS.md#cam-065) · [066](VIEWS.md#cam-066) · [067](VIEWS.md#cam-067) |
+| Inside the workshop | [079](VIEWS.md#cam-079) · [103](VIEWS.md#cam-103) |
+| Manor and canal | [068](VIEWS.md#cam-068) · [069](VIEWS.md#cam-069) · [101](VIEWS.md#cam-101) |
+| Station and platform | [072](VIEWS.md#cam-072) · [074](VIEWS.md#cam-074) · [155](VIEWS.md#cam-155) |
+| Dam and church hill | [109](VIEWS.md#cam-109) · [179](VIEWS.md#cam-179) · [075](VIEWS.md#cam-075) |
+
+[Clean overhead view](plates/town-plan.jpg) · [Full size with arrows](plates/camera-map.jpg) · [All 60 cameras](VIEWS.md)
+
+<details>
+<summary>Measure a distance or locate another view</summary>
+
+This 2496 × 2184 orthographic render covers 208 × 182 metres in v84.1. The top of the image is **+Y** in Blender. Every metre spans 12 pixels. The drawing shows the model layout, which still has gaps. A camera position gives no evidence that a path is walkable.
+
+Get X and Y in metres from `location_m` in [cameras.json](cameras.json). Starting at the top left of the full-size image, count `12 × (X + 94)` pixels to the right and `12 × (127 − Y)` pixels down. For example, camera 067 is near (955, 1247). All 58 town cameras fit in this image. The separate studies 145 and 146 have no coordinates here.
+
+[Rebuild the annotated plan](../tools/camera_map.mjs) with Node.js and rsvg-convert. The drawing uses the horizontal projection of `center_ray` for direction. Arrow length has no scale. The overhead view uses clay materials and omits haze, fine grass and overlapping patches of ground.
+
+</details>
 
 ## One town, three questions
 

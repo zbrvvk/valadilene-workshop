@@ -1,6 +1,6 @@
 # Camera index
 
-[Workshop](../README.md) · [Gallery](GALLERY.md) · [Town plan](TOWN.md)
+[Workshop](../README.md) · [Gallery](GALLERY.md) · [Town plan](TOWN.md) · [Find 19 cameras on the model](TOWN.md#where-the-cameras-stand)
 
 Each ID identifies a Blender camera. Select a time to open [Ravenlord’s PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) at the corresponding moment. The times apply only to that recording. The [58 town cameras](TOWN.md) share the same objects. For v84.1 use scene **01** for the town and **04** for **179**, which uses a separate skyline. Street studies **145** and **146** are in scenes **02** and **03**. We still need help placing [145 and 146](https://github.com/zbrvvk/valadilene-workshop/issues/1).
 
@@ -76,7 +76,7 @@ For 57 views, **exact** means the SHA-256 digest of the research image matches a
 [Camera settings](cameras.json) come from v84.1 in Blender 4.3.2. Use the three-digit key to join them to the [recording index](views.json). The exact Outliner name is in `object`. The two street studies **145** and **146** have independent origins. Their coordinates do not place them on the town map.
 
 - `location_m` gives the camera origin in scene metres. Z is up in the town.
-- `center_ray` points through the centre of the frame, including lens shift. `frame_rays` lists the four corners clockwise from top right. These are unit vectors in the scene. The camera can sit outside a building even when the frame shows its interior.
+- `center_ray` points through the centre of the frame, including lens shift. `frame_rays` lists the four corners clockwise from top right. These are unit vectors in the scene. [Locate a camera on the plan](TOWN.md#where-the-cameras-stand). The camera can sit outside a building even when the frame shows its interior.
 - `lens_mm` is the focal length. `shift` contains the two Blender camera shifts. `clip_m` records the near and far clipping distances.
 
 To compare the data with a fresh download, use a trusted checkout. This only reads the scene.

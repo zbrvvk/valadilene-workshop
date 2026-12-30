@@ -1,10 +1,12 @@
 # Valadilène
 
-[Galerie](GALLERY.md) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
+[Galerie](GALLERY.md) · [Kamerapositionen](plates/camera-map.jpg) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 
 Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. **Das Modell ist noch ein grober Entwurf.** Hinter dem Herrenhaus führt der Weg durch eine Hecke und zwei Tannen. Zwei Straßenansichten konnten wir bisher nicht auf dem Stadtplan einordnen.
 
 Wir brauchen deine Hilfe. Erinnerst du dich an den Weg in den Wald? Ein Detail, das du vor und nach dem Kamerawechsel wiedererkennst, könnte uns weiterbringen. Dafür brauchst du keine Blender-Kenntnisse.
+
+[![Wasserrad und Laternen an der überdachten Brücke](plates/bridge-lanterns.jpg)](plates/bridge-lanterns.jpg)
 
 ## Wo liegt das Tor zum Wald?
 
