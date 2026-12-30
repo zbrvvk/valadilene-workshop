@@ -190,6 +190,8 @@ sun.data.angle=0.038
 sun.data.color=(1,0.77,0.53)
 s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=0.89
 s.view_settings.exposure=0.35
+pose('819','067',(-20.4,20.78,1.58),(pi/2+0.039,0,1.196),32)
+factor.inputs[1].default_value=0.19
 for k in views:
     if k=='818':
         sun.rotation_euler=Vector((-0.24,-1,-0.55)).to_track_quat('-Z','Y').to_euler()
