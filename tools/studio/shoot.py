@@ -71,7 +71,10 @@ if mode=='cycles':
             else:
                 density.default_value*=factor
             print('DENSITY',m.name,factor)
+    ridge=bpy.data.objects['179 · Гребень за колокольней']
+    print('RIDGE',ridge.name,[c.name for c in ridge.users_collection],ridge.hide_render,ridge.visible_camera,ridge.visible_shadow)
     for k in views:
+        ridge.hide_render=k in ('109','110')
         s.camera=cams[k]
         s.render.filepath=str(out/(mode+k+'.jpg'))
         print('PROOF',k,flush=True)
