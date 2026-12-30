@@ -2,6 +2,24 @@
 
 [Download v84](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
+## From the bakery to the waiting train
+
+Six earlier Blender renders from our XXVI scene. Lighting, framing and some objects differ from the current download.
+
+[![The wet cobbles of the main street looking past the bakery](plates/street.jpg)](plates/street.jpg)
+
+[![Bakery windows and shutters in the morning light](plates/bakery.jpg)](plates/bakery.jpg)
+
+[![Twin lamps and the mechanical porter above the Grand Hôtel entrance](plates/hotel.jpg)](plates/hotel.jpg)
+
+[![The bell, letter rack and staircase at the Grand Hôtel](plates/lobby.jpg)](plates/lobby.jpg)
+
+[![The clockwork locomotive under the station roof](plates/locomotive.jpg)](plates/locomotive.jpg)
+
+[![A cup of coffee by the blue chair in the carriage](plates/compartment.jpg)](plates/compartment.jpg)
+
+## Inside the Blender scene
+
 These are screenshots of Blender 4.3.2 in Solid mode. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
 
 ## The hotel and the bakery

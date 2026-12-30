@@ -1,38 +1,45 @@
 # Valadilène in Blender
 
-[![The iron canopy of the Voralberg bridge, looking towards the rose window](docs/plates/067.jpg)](docs/GALLERY.md)
+We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**　·　[Town map](docs/TOWN.md)　·　[Gallery](docs/GALLERY.md)　·　[60 cameras](docs/VIEWS.md)
+**[Download the Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**　·　[Town map](docs/TOWN.md)　·　[Gallery](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
-We’re piecing together Valadilène from Benoît Sokal’s *Syberia* (PC, 2002) in one editable Blender scene. **The town is still very rough, and we need help.** One path runs into a hedge. Two street corners still live in separate scenes. When the game cuts to a new angle, a familiar window or a bend in a railing can tell us where two streets belong.
+[![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
-**[Check the factory canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2)** · [Check the crane position](studies/crane/README.md) · [Start with an agent](AGENTS.md)
+<p align="center">
+<a href="docs/plates/hotel.jpg"><img src="docs/plates/hotel.jpg" width="49%" alt="Twin lamps and the mechanical porter above the Grand Hôtel entrance"></a>
+<a href="docs/plates/lobby.jpg"><img src="docs/plates/lobby.jpg" width="49%" alt="The bell, letter rack and staircase at the Grand Hôtel"></a>
+</p>
+
+[![The clockwork locomotive under the station roof](docs/plates/locomotive.jpg)](docs/plates/locomotive.jpg)
+
+<p align="center">
+<a href="docs/plates/bakery.jpg"><img src="docs/plates/bakery.jpg" width="49%" alt="Bakery windows and shutters in the morning light"></a>
+<a href="docs/plates/compartment.jpg"><img src="docs/plates/compartment.jpg" width="49%" alt="A cup of coffee by the blue chair in the carriage"></a>
+</p>
+
+*The main street, Grand Hôtel and railway. These are earlier lighting studies of our model. The public scene has changed since then.*
 
 ## Inside the model
 
-[![The factory bridge · cast iron and the rose window](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
+[![The factory bridge · cast iron and the rose window in Blender](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
 
-*[067](docs/VIEWS.md#cam-067) · The factory bridge · cast iron and the rose window*
+<p align="center">
+<a href="docs/plates/viewport-058.jpg"><img src="docs/plates/viewport-058.jpg" width="49%" alt="Main street · bakery and lamp posts in Blender"></a>
+<a href="docs/plates/viewport-176.jpg"><img src="docs/plates/viewport-176.jpg" width="49%" alt="The locomotive under the footbridge in Blender"></a>
+</p>
 
-[![Main street · bakery and lamp posts](docs/plates/viewport-058.jpg)](docs/plates/viewport-058.jpg)
+*Actual Blender windows from v84. [Explore all 13 views](docs/GALLERY.md) or [look up a camera in the original game](docs/VIEWS.md).*
 
-*[058](docs/VIEWS.md#cam-058) · Main street · bakery and lamp posts*
+## Can you find the gate?
 
-[![Canal · two bridges and the far stairs](docs/plates/viewport-101.jpg)](docs/plates/viewport-101.jpg)
+In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate. The camera cuts. She’s on a bridge. [vespry spotted](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) a second bridge in the distance. When we [checked our map](studies/forest/CROSSING.md), the path we had tested missed both bridges.
 
-*[101](docs/VIEWS.md#cam-101) · Canal · two bridges and the far stairs*
+[![Canal · two bridges and the far stairs in Blender](docs/plates/viewport-101.jpg)](docs/plates/viewport-101.jpg)
 
-[![The locomotive under the footbridge](docs/plates/viewport-176.jpg)](docs/plates/viewport-176.jpg)
+**[Share a clue in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5)**. Can you see the same landmark before and after the cut? Two timestamps and a short description will help. Any language is welcome.
 
-*[176](docs/VIEWS.md#cam-176) · The locomotive under the footbridge*
-
-[See all 13 Blender views](docs/GALLERY.md) · [Compare the town with the map](docs/TOWN.md)
-
-### Can you find the gate?
-
-In [this half-minute of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate beside a brick building. The view changes. She’s already on a bridge. A second bridge is just visible in the distance. [Our first path misses both bridges](studies/forest/CROSSING.md).
-
-Can you spot something that stays in view on both sides of the cut? [Leave the two times and the detail in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5). Any language is welcome. You can help without opening Blender.
+Prefer working in Blender? [Check the canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
 
 [![Download the editable v84 model](docs/plates/ticket.png)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
 
