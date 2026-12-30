@@ -1,0 +1,73 @@
+"""Check the rebuilt street using actual mesh centres and saved camera poses."""
+from math import dist
+import bpy
+from mathutils import Vector
+
+
+
+def bounds(objects):
+    pts = [obj.matrix_basis @ Vector(corner) for obj in objects for corner in obj.bound_box]
+    return Vector(tuple(map(min, zip(*pts)))), Vector(tuple(map(max, zip(*pts))))
+
+
+def check(town):
+    scenes = {s.name[:2]: s for s in bpy.data.scenes}
+    assert town == scenes['01'] and set(scenes) == {'01','02','03','04','05','06','07'}
+    assert scenes['02'].camera.name.startswith('145 ') and scenes['03'].camera.name.startswith('146 ')
+    assert scenes['04'].camera.name.startswith('179 ') and scenes['07'].camera.name.startswith('101 ')
+    for scene in scenes.values():
+        assert scene.camera in list(scene.objects)
+        if scene.name[:2] not in ('05','06'):
+            assert scene.render.resolution_x*3 == scene.render.resolution_y*4
+    cams = {o.name[:3]:o for o in town.objects if o.type == 'CAMERA'}
+    assert len(cams) == 57 and '101' not in cams
+    assert all(abs(cams['173'].matrix_world[i][3] - x) < .0001 for i,x in enumerate((-4,-6.3,1.63)))
+    plan = scenes['05']
+    shared = set(plan.objects) - {plan.camera}
+    assert shared == set(scenes['06'].objects) - {scenes['06'].camera}
+    members = set(town.objects)
+    assert all(o in members and o.visible_get() and not o.hide_render for o in shared)
+    # Inactive overview scenes have stale world matrices on file open.
+    view = plan.camera.matrix_basis.inverted()
+    width = plan.camera.data.ortho_scale
+    height = width * plan.render.resolution_y / plan.render.resolution_x
+    for id, camera in cams.items():
+        x,y,z = view @ camera.matrix_basis.translation
+        u,v,d = .5+x/width, .5+y/height, -z
+        assert 0 < u < 1 and 0 < v < 1 and d > 0, (id,u,v,d)
+
+    print('Plan covers all',len(cams),'town cameras. Shared surfaces',len(shared))
+    objects = town.objects
+
+    def point(*prefixes):
+        lo,hi = bounds(o for o in objects if o.name.startswith(prefixes) and o.visible_get())
+        return (lo+hi)*.5
+
+    gate = point('Battant -1 | panel', 'Battant 1 | panel')
+    fountain = point('Cour • Vigie | font')
+    rose = point('X 17 · Rosace')
+    hotel = point('Hôtel • seuil')
+    bakery = point('058 · Фонарь')
+    notary = point('Étude • seuil')
+    bridge = point('Pont • ferronnerie')
+    road = -8.2
+    for title, pt in zip(('notary','bakery lamp','hotel','gate','fountain','rose','bridge'),
+                         (notary,bakery,hotel,gate,fountain,rose,bridge)):
+        print(title, tuple(round(x,3) for x in pt))
+    assert notary.x < bakery.x < gate.x < hotel.x < bridge.x < rose.x
+    assert min(notary.y,bakery.y,hotel.y) > road > gate.y > fountain.y
+    assert abs(gate.x-fountain.x) < .01 and abs(dist(gate.xy, fountain.xy)-24) < .02
+    assert abs(bridge.x-16.6) < .1
+    assert not any(o.name.startswith(('185 · Battant','186 · Battant','Резерв')) for o in shared)
+    assert sum(o.name.startswith('Wall · bridge approach') for o in shared) == 40
+    for i in ('053','059','061','067','102','173'):
+        assert cams[i].data.clip_start < .1
+    for code in ('061','185','186'):
+        facing = -cams[code].matrix_basis.col[2].xyz
+        assert facing.y < -.4
+    print('Checked street sides, estate axis, bridge, gate states and separate camera groups.')
+
+
+if __name__ == '__main__':
+    bpy.context.view_layer.update()
+    check(bpy.context.scene)

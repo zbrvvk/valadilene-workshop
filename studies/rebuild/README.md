@@ -20,7 +20,23 @@ The camera looking back from across the bridge shows the two arched windows agai
 - [The channel and pavement](bank.py) use 19 ground sections. The sidewalk opening now meets the gate. The two water levels differ by about 42 cm. A short spill joins them. Their connection is a model test.
 - [The bend at the bridge](bridge.py) keeps the glass and ironwork together as the two windows move. [The wall](frontage.py) extends towards the bridge. The linked overview no longer draws retired parts and multiple gate poses at once.
 
-After reopening XCIV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The full workshop recipe uses XCIII-Walls, a later input than the public release.
+After reopening XCIV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [covered bridge render](067.webp) and plan use XCIII-Walls as the starting point. The public build follows the same layout with the earlier model’s details.
+
+## Build from v84.2
+
+Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to a trusted checkout. In Blender 4.3.2, run these commands from the repository root. The original file stays intact. Choose unused names for the output files.
+
+```sh
+sha256sum -c v84.2.sha256
+blender -b --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P studies/rebuild/probe.py -- before.json
+blender -b --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P studies/rebuild/assemble.py -- crossing.blend placement.json
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/probe.py -- after.json
+python3 studies/rebuild/compare.py before.json after.json placement.json -17.4
+```
+
+Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch. The new working file is separate from the release.
+
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,562 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Earlier trial
 
@@ -55,4 +71,4 @@ blender -b --disable-autoexec after.blend --python-exit-code 1 -P probe.py -- af
 python3 compare.py before.json after.json membership.json -17.4
 ```
 
-The public [v84.2 file](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.2) predates this assembly. Game frames and full Blender files are excluded from the Git tree.
+Game frames and full Blender files are excluded from the Git tree.

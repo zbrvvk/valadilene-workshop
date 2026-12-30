@@ -161,14 +161,22 @@ def collect(town):
 
 def assemble(output, manifest):
     src = Path(bpy.data.filepath)
+    from runpy import run_path
     with src.open('rb') as fp:
-        if hashlib.file_digest(fp, 'sha256').hexdigest() != SOURCE:
-            raise ValueError('Expected XCIII-Walls as input')
+        source_digest = hashlib.file_digest(fp, 'sha256').hexdigest()
+    release = '9ca6a63470ebd10ca4c5c17e9c79eb076c5aeb95123f84139102f3bf675ac9df'
+    if source_digest not in (SOURCE, release):
+        # A local rebuild of the public download can have a different
+        # compressed representation. Require the same measured geometry.
+        tool = Path(__file__).resolve().parents[2] / 'tools' / 'geometry_digest.py'
+        digest = run_path(str(tool))['fingerprint']()
+        if digest != 'bd1df4941e9441afc3feccd32a8a1069ac07eb896c0b122f034417f5053a8627':
+            raise ValueError('Expected the v84.2 release or XCIII-Walls')
     if output.exists() or manifest.exists() or output == manifest or output.suffix != '.blend':
         raise FileExistsError('Choose separate new output files')
     bpy.context.preferences.filepaths.save_version = 0
     town = bpy.context.scene
-    assert len(town.objects) == 5312 and town.name.startswith('01 ')
+    assert len(town.objects) in (5293, 5312) and town.name.startswith('01 ')
     rows = collect(town)
     print('Districts', collections.Counter(g for o,i,g in rows), flush=True)
     study = separate(town, rows)
