@@ -1,47 +1,77 @@
-name: Prepare reviewed images
+name: Survey community scene
 on:
   push:
     branches: ['studio/v84']
     paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
-  contents: write
+  contents: read
   actions: read
 jobs:
-  prepare:
-    if: github.repository == 'zbrvvk/valadilene-workshop' && github.ref == 'refs/heads/studio/v84'
+  plates:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        batch: ["cycles 1088 15 146"]
+    if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Restore Blender archive and the unmodified model
+        uses: actions/cache@v4
+        with:
+          path: |
+            blender-4.3.2-linux-x64.tar.xz
+            Valadilene-LXXXIV-Community.blend
+          key: linux-blender432-v84-cb5f4f1b
+      - name: Fetch and verify the published community scene
+        run: |
+          set -euo pipefail
+          test -s Valadilene-LXXXIV-Community.blend || curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
+          sha256sum --check SHA256SUMS
+      - name: Verify Blender 4.3.2
+        run: |
+          set -euo pipefail
+          dir=https://download.blender.org/release/Blender4.3
+          f=blender-4.3.2-linux-x64.tar.xz
+          test -s "$f" || curl -fsSL --retry 2 -O "$dir/$f"
+          printf '%s  %s\n' 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6 "$f" | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/blender"
+          tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
       - uses: actions/download-artifact@v4
         with:
-          run-id: 52680177178
+          run-id: 52674840151
+          name: candidate
           github-token: ${{ github.token }}
-          path: capture/52680177178
-      - name: Prepare images without changing any refs
-        run: |
-          set -euo pipefail
-          command -v identify || sudo apt-get -qq update
-          command -v identify || sudo apt-get -qq install imagemagick
-          mkdir -p approved proofs
-          for f in capture/*/*/cycles*.jpg; do
-            name="$(basename "$f")"
-            [[ "$name" =~ ^cycles[0-9]{3}\.jpg$ ]]
-            cp "$f" "approved/${name#cycles}"
-          done
-          for k in 921 922 924 925; do rm "approved/$k.jpg"; done
-          identify approved/*.jpg
-          python3 tools/studio/proofs.py
-      - name: Store each reviewed image as a Git blob without a branch update
+      - run: sha256sum --check v84.1.sha256
+      - name: Capture the Blender window or render the camera
         env:
-          GH_TOKEN: ${{ github.token }}
+          BATCH: ${{ matrix.batch }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
         run: |
           set -euo pipefail
-          for f in approved/*.jpg; do
-            [[ "$f" =~ ^approved/[a-z0-9-]+\.jpg$ ]]
-            actual=$(base64 -w0 "$f" | jq -Rs '{encoding:"base64",content:.}' | gh api "repos/$GITHUB_REPOSITORY/git/blobs" --input - --jq .sha)
-            test "$actual" = "$(git hash-object "$f")"
-            echo "ASSET $(basename "$f") $actual $(stat -c %s "$f")"
-          done
+          read -ra args <<< "$BATCH"
+          if [[ "${args[0]}" = screen ]]; then
+            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
+            mkdir -p "$BLENDER_USER_CONFIG"
+            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/mapmini.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          else
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/mapmini.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          fi
+      - name: Proofs for visual review
+        if: always()
+        run: |
+          python3 -m pip install --quiet Pillow
+          python3 tools/studio/samples.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: plates-${{ strategy.job-index }}
+          path: proofs/
+          retention-days: 2
+          if-no-files-found: error
