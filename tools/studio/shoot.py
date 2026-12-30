@@ -50,11 +50,27 @@ if mode=='cycles':
     s.cycles.adaptive_min_samples=min(int(quality),8)
     s.cycles.transparent_max_bounces=12
     s.render.image_settings.quality=95
-    for o in s.objects:
-        if 'Brume' in o.name:
-            for m in o.data.materials:
-                if m and m.node_tree:
-                    print('HAZE',o.name,[(node.type,node.name) for node in m.node_tree.nodes])
+    # Valley haze at the bakery was veiling the windows in reference 058.
+    # These settings are temporary and do not touch the release geometry.
+    for m in bpy.data.materials:
+        if not m.use_nodes or 'Brume de la vallée' not in m.name and 'Eau vive' not in m.name and 'Brume du parc' not in m.name:
+            continue
+        nt=m.node_tree
+        for node in list(nt.nodes):
+            if node.type!='PRINCIPLED_VOLUME':
+                continue
+            density=node.inputs['Density']
+            factor=0.32 if 'vallée' in m.name else 0.45
+            if density.is_linked:
+                src=density.links[0].from_socket
+                scale=nt.nodes.new('ShaderNodeMath')
+                scale.operation='MULTIPLY'
+                scale.inputs[1].default_value=factor
+                nt.links.new(src,scale.inputs[0])
+                nt.links.new(scale.outputs[0],density)
+            else:
+                density.default_value*=factor
+            print('DENSITY',m.name,factor)
     for k in views:
         s.camera=cams[k]
         s.render.filepath=str(out/(mode+k+'.jpg'))
