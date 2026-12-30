@@ -187,6 +187,16 @@ To verify the positions, run the [marker check](check_plan.py) on the saved mode
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_plan.py
 ```
 
+### Which side of the street?
+
+Use **Hotel and gate** in scene 08. From [point A](../../docs/TOWN.md#camera-positions-in-cii), the [camera](street.webp) faces the bridge on the way to the church. The hotel wing should be on the left, the striped wall and gate on the right. [The street sequence](../gate/README.md) supports that arrangement. The camera height of 1.81 m and 17 mm lens are choices for this inspection.
+
+```sh
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_street.py
+```
+
+The [test](check_street.py) casts 520 rays through a horizontal band in the frame. It skips the boundaries of the fog volumes and counts the first solid surfaces. In each CII build 63 rays reached the hotel walls on the left. On the right 34 reached the piers and four reached the open gate leaf. None of those surfaces appeared on the opposite side in the sample. Swapping the two halves of the result makes the test fail. This checks the saved model. It cannot establish the gate’s distance from the bakery.
+
 ### Run the checks individually
 
 Use fresh output names when running the stages separately.
