@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · Through the station wall
+
+A narrow line between two stones gave a clear view of the building behind them. In **XCIII-Walls**, a working copy of XCIII, we fitted backing into twelve vertical joints at the station and four horizontal joints along the canal. Two pegs now reach the stone. We reopened the file and checked that all 5,357 original objects retained their fingerprints.
+
+[See the three before-and-after views and run the Blender check](../studies/walls/README.md). The public download remains v84.2.
+
 ## 30 December 2026 · Station, bridges and manor
 
 **The downloadable scene is v84.2.** XC through XCIII are working revisions. The four views below are Cycles renders of XCII. We left out some off-camera geometry during rendering to save memory, which can affect reflections and indirect light.
