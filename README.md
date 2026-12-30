@@ -10,9 +10,9 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 Walk towards the church, from left to right on the [full town plan](studies/rebuild/overview.webp). The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/avenue.webp).
 
-[![The courtyard and the path from its fountain to the factory, two Blender views of XCVI](studies/rebuild/court.webp)](studies/rebuild/README.md#xcvi--from-the-gate-to-the-works)
+[![The view through the open gate and the same fountain seen from above](studies/rebuild/entry.webp)](studies/rebuild/README.md#inside-the-gate)
 
-Take the path between the two lamps on the left of the fountain. The covered bridge leads to the works. In [the opening scene at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109), you can see this bridge from the street bridge. The mill wheel is on the left bank in that view. We are still checking the angle of the factory.
+Take [the path between the two lamps](studies/rebuild/064.webp) on the left of the fountain. The covered bridge leads to the works. In [the opening scene at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109), you can see this bridge from the street bridge. The mill wheel is on the left bank in that view. We are still checking the angle of the factory.
 
 ## The station
 

@@ -4,6 +4,14 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## Inside the gate
+
+[![The Voralberg gate opens onto the path to the fountain](open-gate.webp)](open-gate.webp)
+
+This is a detail trial on the CI street, using the open leaf from 186 and the new key stem. Compare [the approach at 30:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1821) with [the return at 1:47:56](https://archive.org/details/PC_Longplay_382_Syberia?t=6476). Both shots look into the garden. They cannot identify which shop would be visible from inside the gate.
+
+The view through the gate revealed a loose key and rivet heads. In all three poses, [a short stem and crosspin](key_stem.py) connect the key to the housing. The working dimensions are estimates. Each pose retains the original outline and 22 rivet heads. On either side of the entrance, light leaked through nine joints in the garden wall. We tested [recessed mortar](mortar.py) using the material already present in the gate piers.
+
 ## CI · At the water’s edge
 
 In [the bridge view at 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935), the tips of the mill wheel barely rise above its rim. The model put the tips about 60 pixels too high in a frame 600 pixels tall. We shortened the [32 paddles](wheel.py), lowered the shaft by 52 cm and kept the bearing in the wall. All [197 original fittings](bearing.py) follow the assembly. The lowest paddle enters the water by 8.8 cm.
