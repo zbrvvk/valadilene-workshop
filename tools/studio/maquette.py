@@ -222,7 +222,23 @@ for l in list(p.inputs['Base Color'].links):earth.node_tree.links.remove(l)
 pose('873','067',(3,24,2),(-0.67,1,-1.07),50,199)
 pose('874','067',(2,28,2),(0.06,1,-2.62),50,208)
 pose('875','067',(3,24,2),(-0.96,1,-0.80),50,184)
+from bpy_extras.object_utils import world_to_camera_view
+pose('876','067',(10,36,1),(0,0,-1),50,208)
+pose('877','067',(8,28,1),(0,0,-1),50,182)
+pose('878','067',(-15,26,2),(-0.67,1,-0.72),50,91)
+pose('879','067',(50,-2,2),(0.85,1,-0.85),50,99)
+pose('880','067',(40,36,2),(0.95,-1,-0.8),50,110)
 for k in views:
+    if k in ('876','877'):
+        s.render.resolution_y=int(side)*7//8
+        cams[k].rotation_euler=(0,0,0)
+        cams[k].data.sensor_fit='HORIZONTAL'
+        bpy.context.view_layer.update()
+        for key in ['053','058','067','079','109','179']:
+            pt=cams[key].matrix_world.translation
+            screen=world_to_camera_view(s,cams[k],pt)
+            print('PIXEL',k,key,tuple(screen))
+
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
     print('PROOF',k,s.name,flush=True)
