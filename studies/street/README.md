@@ -19,3 +19,26 @@
 [Tell us which details match or rule out a match](https://github.com/zbrvvk/valadilene-workshop/issues/1). A useful reply names two fixed details, the order they appear in and a timestamp.
 
 In v84.1, **058** is in scene 01. **145** and **146** are separate studies in scenes 02 and 03. The two cameras sit at (0, 0, 3.35) and (0, 0, 2.60) m in their respective scenes. Those heights are local to the studies. Neither camera has a position on the town plan.
+
+## Why a second angle matters
+
+Viewed from the street, both upstairs windows on the small house seem to fit. From the side you can see the sills hanging away from the curved wall.
+
+<p align="center">
+<a href="before.jpg"><img src="before.jpg" width="49%" alt="Original model with straight frames projecting away from the bowed wall"></a>
+<a href="after.jpg"><img src="after.jpg" width="49%" alt="The same windows following the angle of the brickwork"></a>
+</p>
+
+**Left** · v84.1. **Right** · the correction in [v84.2](../../docs/BUILD.md). We isolated the same mesh in Blender and used the same camera and plain materials in both images. The side view is for inspection. We have no corresponding side view from the game.
+
+In [146 at 00:17:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1041), look for the two small windows above the red door. The reference gives us their outline. The depth of each surround comes from the curved wall in our model.
+
+| Surround | Largest gap sampled at the back before fitting | After fitting |
+|---|---:|---|
+| Left window | 46.9 cm | Inside the wall |
+| Right window | 49.7 cm | Inside the wall |
+| Door | 4.4 cm | Inside the wall |
+
+The [fitting script](../../tools/seat.py) measures along rays from camera 146. Before fitting it checks the 21 rear outline vertices of each surround. It then moves the frames along those rays and extends the rear stone edges into the wall. It checks 210 points per side on each surround. All sampled front edges are clear of the wall and all sampled back edges pass into it. The largest displacement in the 800 × 600 view is below 0.001 pixel. The test uses the base mesh before bevels.
+
+The wall is still a study. Fitting the frames tells us nothing about where the street belongs. [Can you locate it from a second view?](https://github.com/zbrvvk/valadilene-workshop/issues/1)

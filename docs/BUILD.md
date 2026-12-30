@@ -2,6 +2,39 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md)
 
+## v84.2 · The town from above
+
+The download opens in **01** at the covered bridge. In the top right scene selector, choose **05 · Town plan** or **06 · Factory and station**. Both [inspection scenes](../tools/city_views.py) link to visible objects in the same town. They omit fog volumes and selected grass and ground meshes so that the routes are visible. We set Workbench display colours on shared objects and used flat face shading on 19 rectangular ground slabs to remove false ridges. The overview scenes link 4,977 objects each. A change to a shared building in one scene is visible in the others.
+
+[Check camera positions on the plan](TOWN.md#where-the-cameras-stand). We verified the projection of all 58 town camera origins. Scene 05 spans 208 × 182 m and uses 12 pixels per metre. The two street studies have independent origins. All 60 numbered camera settings match v84.1.
+
+### Changes you can inspect
+
+- [Two windows and a door](../studies/street/README.md#why-a-second-angle-matters). In scene 03, the straight surrounds left a gap against the curved wall. We fitted 1,606 vertices to the surface along the camera rays. The side view shows the change. The original framing is preserved.
+- [Street corners](../tools/streets.py). In 145 the kerb reused several materials, including dark metal. We reassigned the alternating blocks to the kerb material. In both streets we adjusted the road, puddles, window glass and lighting. The tall window in 146 and the pair above the door use a muted rose fabric effect.
+- [Station walk](../tools/paving.py). Two path surfaces were single sheets facing down, 5.75 and 6.85 cm above the terrain datum. We closed their exposed edges down to the underside of the neighbouring paths at −0.10 m and oriented the face normals outwards. All 24 original vertices, the route and the stair heights stayed put. This depth is a modelling choice.
+- [Canal and station surfaces](../tools/canal.py). Check the water, masonry and railings in 101 and the grass and kerbs in 072. The rocks are still angular. The connection to the gate is still uncertain.
+
+### Check the file
+
+[Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) · 437,086,262 bytes · [File checksum](../v84.2.sha256)
+
+The [geometry check](../tools/geometry_digest.py) covers object transforms, camera settings, visibility flags, material slots, mesh coordinates, edges, face loops and face material indices. Excluding the two new cameras and the three edited meshes, the digest matches v84.1. It does not cover shaders, face shading or object display colours. The full geometry digest after reopening is `bd1df4941e9441afc3feccd32a8a1069ac07eb896c0b122f034417f5053a8627`.
+
+<details>
+<summary>Rebuild v84.2 and verify the cameras</summary>
+
+Use a trusted checkout, Blender 4.3.2 and the [v84.1 asset](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1). Run these commands from the repository root with the v84.1 file there. Keep the output names free. For the published file alone, run `sha256sum -c v84.2.sha256`. Your own Blender save can have a different file checksum.
+
+```sh
+sha256sum -c v84.1.sha256
+blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/rebuild_street.py -- build
+blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/rebuild_street.py -- check
+blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/measure_cameras.py
+```
+
+</details>
+
 ## v84.1 · The ridge behind the bell tower
 
 A ridge built for [179](VIEWS.md#cam-179) cut across the camera at the dam and the water’s edge. In v84 we traced a 25 × 19 grid of rays through each town camera in Blender 4.3.2. The table counts rays that met the ridge first. Each view has 475 samples. These are sample counts, not a measure of likeness to the original game.

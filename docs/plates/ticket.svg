@@ -1,5 +1,5 @@
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1470" height="222" viewBox="0 0 980 148" role="img" aria-labelledby="name">
-  <title id="name">Download the Valadilène Blender scene · v84.1 · 417 MiB</title>
+  <title id="name">Download the Valadilène Blender scene · v84.2 · 417 MiB</title>
   <defs>
     <linearGradient id="stock" x1="0%" y1="0%" x2="95%" y2="100%">
       <stop stop-color="#dfc18d"/><stop offset=".46" stop-color="#f8eaca"/><stop offset="1" stop-color="#dabb83"/>
@@ -43,7 +43,7 @@
     <text x="448" y="96" font-size="34">Download the Blender scene</text>
     <g fill="#803e2c">
       <text x="881" y="43" font-size="16" letter-spacing="3">RELEASE</text>
-      <text x="881" y="87" font-size="42">v84.1</text>
+      <text x="881" y="87" font-size="42">v84.2</text>
       <text x="881" y="116" font-size="19">417 MiB</text>
     </g>
   </g>

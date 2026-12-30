@@ -1,6 +1,6 @@
 # Inside Valadilène
 
-[Download v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
+[Download v84.2](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
 [Earlier renders](#from-the-bakery-to-the-viaduct) · [Two familiar angles](#back-to-the-bridge) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 
@@ -124,6 +124,8 @@ We rendered the public model in Blender 4.3.2. The factory approach and bridge (
 [Help check the steps behind the locomotive](https://github.com/zbrvvk/valadilene-workshop/issues/4). The column and the bench are useful landmarks when you switch sides.
 
 ## From above
+
+**Open the same views in Blender.** In v84.2, scene **06** matches the first picture and **05** matches the last. Both use Solid shading. The clay finish below is for the photographs.
 
 [![The factory on the left, the canal and the glass roof of the station seen from above](plates/town-above.jpg)](plates/town-above.jpg)
 

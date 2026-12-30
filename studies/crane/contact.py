@@ -9,8 +9,8 @@ from bpy_extras.object_utils import world_to_camera_view
 root = Path(__file__).resolve().parents[2]
 with Path(bpy.data.filepath).open('rb') as f:
     if hashlib.file_digest(f, 'sha256').hexdigest() not in {
-            (root / name).read_text().split()[0] for name in ('SHA256SUMS', 'v84.1.sha256')}:
-        raise ValueError('Use a verified v84 or v84.1 asset')
+            (root / name).read_text().split()[0] for name in ('SHA256SUMS', 'v84.1.sha256', 'v84.2.sha256')}:
+        raise ValueError('Use a verified v84, v84.1 or v84.2 asset')
 scene = bpy.context.scene
 crane = scene.objects['Halle • pont roulant | noirH']
 floor = scene.objects['Halle • relief | ardoise']

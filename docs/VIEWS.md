@@ -2,7 +2,7 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Town plan](TOWN.md) · [Find 19 cameras on the model](TOWN.md#where-the-cameras-stand)
 
-Each ID identifies a Blender camera. Select a time to open [Ravenlord’s PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) at the corresponding moment. The times apply only to that recording. The [58 town cameras](TOWN.md) share the same objects. For v84.1 use scene **01** for the town and **04** for **179**, which uses a separate skyline. Street studies **145** and **146** are in scenes **02** and **03**. We still need help placing [145 and 146](https://github.com/zbrvvk/valadilene-workshop/issues/1).
+Each ID identifies a Blender camera. Select a time to open [Ravenlord’s PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia) at the corresponding moment. The times apply only to that recording. The [58 town cameras](TOWN.md) share the same objects. For v84.2 use scene **01** for the town and **04** for **179**, which uses a separate skyline. Street studies **145** and **146** are in scenes **02** and **03**. We still need help placing [145 and 146](https://github.com/zbrvvk/valadilene-workshop/issues/1).
 
 For 57 views, **exact** means the SHA-256 digest of the research image matches a frame in our archive. The match identifies the reference image. The model can still differ from it. **053** and **067** have approximate times. **187** shares the reference for **155** and [needs a second angle](https://github.com/zbrvvk/valadilene-workshop/issues/4). The public model contains no game backgrounds.
 
@@ -73,7 +73,7 @@ For 57 views, **exact** means the SHA-256 digest of the research image matches a
 
 ## Camera data
 
-[Camera settings](cameras.json) come from v84.1 in Blender 4.3.2. Use the three-digit key to join them to the [recording index](views.json). The exact Outliner name is in `object`. The two street studies **145** and **146** have independent origins. Their coordinates do not place them on the town map.
+[Camera settings](cameras.json) match both v84.1 and v84.2 in Blender 4.3.2. The two extra orthographic cameras in scenes 05 and 06 show the map and rooftops. They have no PC reference ID. Use the three-digit key to join them to the [recording index](views.json). The exact Outliner name is in `object`. The two street studies **145** and **146** have independent origins. Their coordinates do not place them on the town map.
 
 - `location_m` gives the camera origin in scene metres. Z is up in the town.
 - `center_ray` points through the centre of the frame, including lens shift. `frame_rays` lists the four corners clockwise from top right. These are unit vectors in the scene. [Locate a camera on the plan](TOWN.md#where-the-cameras-stand). The camera can sit outside a building even when the frame shows its interior.
@@ -82,5 +82,5 @@ For 57 views, **exact** means the SHA-256 digest of the research image matches a
 To compare the data with a fresh download, use a trusted checkout. This only reads the scene.
 
 ```sh
-blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/measure_cameras.py
+blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/measure_cameras.py
 ```

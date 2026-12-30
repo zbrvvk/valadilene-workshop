@@ -25,7 +25,7 @@ def brief(task, views, poses):
                 entry[kind] = path
         cameras.append(entry)
     result = dict(task, views=cameras, issue_url=f"{BASE}/issues/{task['issue']}",
-                  release='v84.1', edition='PC 2002',
+                  release='v84.2', edition='PC 2002',
                   plan=dict(path='docs/plates/town-plan.jpg', width=2496, height=2184,
                             pixels_per_metre=12, origin='top left', axes=['right', 'down']))
     study = {1: 'street/README.md', 2: 'canopy/README.md', 3: 'crane/README.md',
@@ -54,7 +54,7 @@ def main():
         print('Choose a number, e.g. python3 -I tools/start.py 2')
     else:
         t = selected[0]
-        print(t['question'], t['deliverable'], 'PC 2002 / model v84.1', sep='\n')
+        print(t['question'], t['deliverable'], 'PC 2002 / model v84.2', sep='\n')
         if 'study' in t:
             print('Study', t['study'])
         if 'gate' in t:

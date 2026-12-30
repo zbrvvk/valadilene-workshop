@@ -1,4 +1,4 @@
-"""Reproject factory canopy points between Blender cameras in v84.1."""
+"""Reproject factory canopy points between Blender cameras in v84.1 and v84.2."""
 from pathlib import Path
 import hashlib
 
@@ -7,8 +7,9 @@ from bpy_extras.object_utils import world_to_camera_view
 
 root = Path(__file__).resolve().parents[2]
 with Path(bpy.data.filepath).open('rb') as f:
-    if hashlib.file_digest(f, 'sha256').hexdigest() != (root / 'v84.1.sha256').read_text().split()[0]:
-        raise ValueError('Use the published v84.1 asset')
+    if hashlib.file_digest(f, 'sha256').hexdigest() not in {
+            (root / name).read_text().split()[0] for name in ('v84.1.sha256', 'v84.2.sha256')}:
+        raise ValueError('Use the published v84.1 or v84.2 asset')
 
 scene = bpy.context.scene
 assert scene.name.startswith('01 ')

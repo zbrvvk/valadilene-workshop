@@ -6,13 +6,15 @@
 
 [![Plan of v84 showing the forest path, gate and station](town.jpg)](town.jpg)
 
-We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The [v84.1 download](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1) still contains the original paths.
+We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The [v84.2 download](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.2) still contains the original paths.
 
 [![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
 
 *Looking across the street towards the factory and the railway in v84.1. This clay view helps locate buildings. Use the plan above for distances. [Higher view](GALLERY.md#from-above) · [Find a camera](VIEWS.md).*
 
 ## Where the cameras stand
+
+In Blender choose **05 · Town plan** from the scene selector at the top right. **06 · Factory and station** looks across the roofs. Press **Numpad 0** if you have left the camera view. Both scenes share the town meshes with scene 01. Moving a building changes it in every linked scene. The two cameras use the same framing as our clay pictures. The working views use Workbench. They omit the fog volumes and some grass and ground detail.
 
 [![Nineteen camera positions and viewing directions on the town model](plates/camera-map.jpg)](plates/camera-map.jpg)
 
@@ -116,7 +118,7 @@ The base geometry was projected along −Z onto a 10 cm grid in model coordinate
 Run this from the trusted workshop checkout with the release asset in the same directory.
 
 ```sh
-blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/route.py
+blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/route.py
 ```
 
 For each straight segment the script checks a 1.2 m wide box from Z = 0.20 to 2.10 m against camera-visible base mesh triangles in render-enabled collections, excluding atmospheric volumes. On v84, segment 6 runs through two conifers and five mesh objects forming a hedge. A hit calls for inspection. The test does not check ground support, slopes, joints swept during turns, modifiers or gameplay. A clear line is only one part of a walking route.

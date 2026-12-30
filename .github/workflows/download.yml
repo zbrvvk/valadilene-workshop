@@ -2,7 +2,7 @@ name: Test public download
 "on":
   push:
     branches: [main]
-    paths: ['.github/workflows/download.yml', 'SHA256SUMS', 'v84.1.sha256']
+    paths: ['.github/workflows/download.yml', 'SHA256SUMS', 'v84.1.sha256', 'v84.2.sha256']
   workflow_dispatch:
 permissions: {}
 jobs:
@@ -39,5 +39,23 @@ jobs:
           curl -q --proto '=https' -fsSL --retry 2 --max-time 60 "$url/v84.1.sha256" -o sums.txt
           test "$(stat -c %s "$model")" = "436946890"
           printf '%s  %s\n' 'e6a521d279bc2017828610104b661546eede67d4e36686b3f73e025181ddbca7' "$model" > expected.txt
+          cmp sums.txt expected.txt
+          sha256sum -c expected.txt
+
+  public-v84-2:
+    name: Anonymous v84.2 download and SHA-256 verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download public v84.2 with no GitHub credentials
+        shell: bash
+        run: |
+          set -euo pipefail
+          url=https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2
+          model=Valadilene-v84.2.blend
+          curl -q --proto '=https' -fsSL --retry 7 --retry-all-errors --retry-max-time 180 --max-time 420 "$url/$model" -o "$model"
+          curl -q --proto '=https' -fsSL --retry 7 --retry-all-errors --retry-max-time 180 --max-time 60 "$url/v84.2.sha256" -o sums.txt
+          test "$(stat -c %s "$model")" = "437086262"
+          printf '%s  %s\n' '9ca6a63470ebd10ca4c5c17e9c79eb076c5aeb95123f84139102f3bf675ac9df' "$model" > expected.txt
           cmp sums.txt expected.txt
           sha256sum -c expected.txt

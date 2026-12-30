@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 52 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 52 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -62,6 +62,19 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 *Blender 4.3.2 in Solid mode. [Open all 16 screenshots](docs/GALLERY.md#inside-the-blender-scene) or [compare a view with the original game](docs/VIEWS.md).*
 
+## Two windows on a curved wall
+
+From the street, these windows looked fine. From the side we found a gap of nearly half a metre beneath one sill. We fitted the surrounds to the curved wall and checked the result from both directions.
+
+<p align="center">
+<a href="studies/street/before.jpg"><img src="studies/street/before.jpg" width="49%" alt="Before fitting, the window sills hang away from the bowed brick wall"></a>
+<a href="studies/street/after.jpg"><img src="studies/street/after.jpg" width="49%" alt="After fitting, the window surrounds follow the wall"></a>
+</p>
+
+*Left · before. Right · after. [Inspect the repair](studies/street/README.md#why-a-second-angle-matters).*
+
+We still don’t know where this house stands. [Can you recognise it from another street?](https://github.com/zbrvvk/valadilene-workshop/issues/1)
+
 ## Can you find the gate?
 
 In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate. The camera cuts. She’s on a bridge. [vespry spotted](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) a second bridge in the distance. When we [checked our map](studies/forest/CROSSING.md), the path we had tested missed both bridges.
@@ -72,9 +85,9 @@ In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syber
 
 Prefer working in Blender? [Follow the same canopy in three views](studies/canopy/README.md) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
 
-[![Download the editable v84.1 model](docs/plates/ticket.svg)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
+[![Download the editable v84.2 model](docs/plates/ticket.svg)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
-Open **Valadilene-v84.1.blend** in Blender 4.3.2 with auto-run disabled. You’ll start at the covered bridge, camera **067**, in Solid mode. Select a camera in the Outliner and press **Ctrl + Numpad 0** over the viewport to look through it. Use scene **04** for view **179**. Keep collection 99 hidden.
+Open **Valadilene-v84.2.blend** in Blender 4.3.2 with auto-run disabled. You’ll start at the covered bridge, camera **067**, in Solid mode. Choose **05 · Town plan** or **06 · Factory and station** at the top right for an overview. In scene 01, select a camera in the Outliner and press **Ctrl + Numpad 0** over the viewport to look through it. Use scene **04** for view **179**. Keep collection 99 hidden.
 
 [Trace the five paths](studies/fountain/README.md) · [Contribute](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
 

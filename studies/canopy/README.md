@@ -32,10 +32,10 @@ These are projections in the **v84.1 model**. They do not measure the game. Coor
 
 At the hidden sample in 067 the ray reaches `Passerelle • rive ouest | fonteV` about 12.21 m before the target. For the other eleven tests, the first hit was on the canopy within 2 mm of the target. These are geometric samples. Lighting, glass and mist affect what a person can distinguish.
 
-Run the [test](project.py) with the [published model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1) from the root of a trusted checkout. It reads the scene without saving.
+Run the [test](project.py) with the [published model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.2) from the root of a trusted checkout. It reads the scene without saving.
 
 ```sh
-blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P studies/canopy/project.py
+blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P studies/canopy/project.py
 ```
 
 </details>

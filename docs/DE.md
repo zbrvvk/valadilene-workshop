@@ -1,6 +1,6 @@
 # Valadilène
 
-[Galerie](GALLERY.md) · [Kamerapositionen](plates/camera-map.jpg) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
+[Galerie](GALLERY.md) · [Kamerapositionen](plates/camera-map.jpg) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
 Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. **Das Modell ist noch ein grober Entwurf.** Hinter dem Herrenhaus führt der Weg durch eine Hecke und zwei Tannen. Zwei Straßenansichten konnten wir bisher nicht auf dem Stadtplan einordnen.
 
@@ -27,7 +27,9 @@ In der Version v84 führt der Weg hinter dem Herrenhaus durch eine Hecke und zwe
 
 ## Die Stadt in Blender öffnen
 
-1. Lade die **.blend**-Datei (417 MiB) aus [Version v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1) herunter. Die Archive unter „Source code“ enthalten Werkzeuge und Dokumentation.
+Szene **05** zeigt den Stadtplan, Szene **06** den Blick über die Dächer. Die Gebäude sind mit Szene **01** verknüpft.
+
+1. Lade die **.blend**-Datei (417 MiB) aus [Version v84.2](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.2) herunter. Die Archive unter „Source code“ enthalten Werkzeuge und Dokumentation.
 2. Öffne die Datei in Blender 4.3.2 mit deaktivierter automatischer Skriptausführung. Beginne an der gedeckten Brücke mit Kamera **067**. Szene 01 zeigt die Stadt. Verwende Szene 02 für 145, Szene 03 für 146 und Szene 04 für 179 mit dem Bergrücken hinter der Kirche.
 3. Wähle im Outliner eine [nummerierte Kamera](VIEWS.md) aus. Bewege den Mauszeiger über die 3D-Ansicht und drücke **Strg + 0 auf dem Ziffernblock**. Mit **F12** renderst du das Bild.
 

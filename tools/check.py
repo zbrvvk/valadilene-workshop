@@ -8,7 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 VIEWS = json.loads((ROOT / 'docs/views.json').read_text(encoding='utf8'))
 BASE_SHA = 'cb5f4f1be7e0a92f3909eb23f6bc9bd0828d2733e7d0949e733443d7e34635d3'
 
-RELEASES = {'v84': BASE_SHA, 'v84.1': 'e6a521d279bc2017828610104b661546eede67d4e36686b3f73e025181ddbca7'}
+RELEASES = {'v84': BASE_SHA, 'v84.1': 'e6a521d279bc2017828610104b661546eede67d4e36686b3f73e025181ddbca7',
+            'v84.2': '9ca6a63470ebd10ca4c5c17e9c79eb076c5aeb95123f84139102f3bf675ac9df'}
 
 def require(ok, msg):
     if not ok:
@@ -31,7 +32,7 @@ def load_proposal(path):
     return p
 
 if __name__=='__main__':
-    for tag, name in [('v84', 'SHA256SUMS'), ('v84.1', 'v84.1.sha256')]:
+    for tag, name in [('v84', 'SHA256SUMS'), ('v84.1', 'v84.1.sha256'), ('v84.2', 'v84.2.sha256')]:
         require((ROOT / name).read_text(encoding='ascii').split()[0] == RELEASES[tag],
                 'Model checksum mismatch for ' + tag)
     require(len(VIEWS)==60, 'View count changed')
