@@ -4,7 +4,7 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [Open the town plan](studies/rebuild/overview.webp) · [Build CII in Blender](docs/BUILD.md#current-town--cii) · [Recent work](docs/PROGRESS.md)
 
-[![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from XCIV](studies/rebuild/067.webp)](studies/rebuild/067.webp)
+[![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
 ## Grand-Rue
 

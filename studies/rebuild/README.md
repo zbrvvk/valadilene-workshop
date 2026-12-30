@@ -6,6 +6,8 @@
 
 ## CII · The mill wing
 
+[View 067 in the rebuilt town](067.webp) · [Original framing at 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935)
+
 [![Before and after shortening the mill wing. From above, from the covered bridge and from Grand-Rue.](wing.webp)](wing.webp)
 
 The brown roof belongs to the mill wing, the blue panes to the wing and main hall. The two rows use the same workshop geometry at the river end, the same cameras and the same crops. For clarity the [Blender study](window_study.py) isolates these two structures. The wheel, bridges, trees and other buildings are omitted.
@@ -157,7 +159,7 @@ The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies be
 
 - [The bench](seat.py) sits on the pavement. We tested 60 points on its four feet. [The garden](garden.py) uses 184 refitted stones at the fork. The [church lamps](lamps.py), [lamp feet](feet.py) and [trees](roots.py) now follow the local ground.
 
-After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [covered bridge render](067.webp) and first street plan are from XCIV, built from XCIII-Walls. The public build follows the same layout with the earlier model’s details.
+After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The [first covered bridge render](https://github.com/zbrvvk/valadilene-workshop/blob/038e3337fb62eed0ccb2f3695efb24f2b0cbef68/studies/rebuild/067.webp) and first street plan came from XCIV, built from XCIII-Walls. The public build follows the same layout with the earlier model’s details.
 
 ## Build from v84.2
 
