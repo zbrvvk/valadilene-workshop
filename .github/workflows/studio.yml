@@ -17,9 +17,9 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          run-id: 52676802953
+          run-id: 52676120201
           github-token: ${{ github.token }}
-          path: capture/52676802953
+          path: capture/52676120201
       - name: Prepare images without changing any refs
         run: |
           set -euo pipefail
@@ -31,14 +31,7 @@ jobs:
             [[ "$name" =~ ^cycles[0-9]{3}\.jpg$ ]]
             cp "$f" "approved/${name#cycles}"
           done
-          test "$(identify -format %wx%h approved/876.jpg)" = 2496x2184
-          cp approved/876.jpg docs/plates/town-plan.jpg
-          node tools/camera_map.mjs > map.svg
-          rsvg-convert map.svg -o map.png
-          convert map.png -quality 96 -sampling-factor 4:4:4 approved/camera-map.jpg
-          cp approved/camera-map.jpg proofs/directions.jpg
           identify approved/*.jpg
-          rm approved/{876,878}.jpg
           python3 tools/studio/proofs.py
       - name: Store each reviewed image as a Git blob without a branch update
         env:
