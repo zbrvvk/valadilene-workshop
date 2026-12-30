@@ -64,14 +64,14 @@ def _probes():
     return strips, np.asarray(lines)
 
 
-def _trace(coords, lines):
-    upper = np.minimum(3.94, _grade(coords[:, 1])+2.1)
+def trace(coords, lines, upper, low, high, ignore=()):
+    """Trace the evaluated mesh surfaces of the active, visible scene."""
     z = np.full(len(coords), -10.)
     names = np.full(len(coords), None, dtype=object)
     left, right = lines.min(1), lines.max(1)
     deps = bpy.context.evaluated_depsgraph_get()
     for obj in bpy.context.scene.objects:
-        if (obj.type != 'MESH' or obj.hide_render or not obj.visible_get()
+        if (obj.name in ignore or obj.type != 'MESH' or obj.hide_render or not obj.visible_get()
                 or not obj.visible_camera or obj.display_type in ('BOUNDS', 'WIRE')
                 or 'Brume' in obj.name or 'Vapeur' in obj.name):
             continue
@@ -79,7 +79,7 @@ def _trace(coords, lines):
         mat = item.matrix_world
         bounds = np.array([mat @ Vector(p) for p in item.bound_box])
         a, b = bounds.min(0), bounds.max(0)
-        if (a > (-13, -37, 3.95)).any() or (b < (-50, -84, -.15)).any():
+        if (a > high).any() or (b < low).any():
             continue
         vertical = np.flatnonzero(((coords >= a[:2]) & (coords <= b[:2])).all(1)
                                   & (z < b[2]) & (upper > a[2]))
@@ -108,7 +108,7 @@ def _trace(coords, lines):
             step = end - start
             hit = tree.ray_cast(start, step.normalized(), step.length)[0]
             if hit is not None:
-                raise ValueError(('Blocked station walk', obj.name, tuple(mat @ hit)))
+                raise ValueError(('Blocked path', obj.name, tuple(mat @ hit)))
         del tree
     return z, names
 
@@ -150,7 +150,8 @@ def check():
     bpy.context.view_layer.update()
     strips, lines = _probes()
     coords = np.concatenate(strips).reshape(-1, 2)
-    z, names = _trace(coords, lines)
+    upper = np.minimum(3.94, _grade(coords[:, 1])+2.1)
+    z, names = trace(coords, lines, upper, (-50, -84, -.15), (-13, -37, 3.95))
     _report(strips, z, names)
     print('Station', len(coords), 'downward and', len(lines), 'clearance probes.',
           'Walk bands 0.64 m. Portal sampled over 1.20 m from Z 2.17 to 3.95.')

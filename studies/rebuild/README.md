@@ -2,9 +2,23 @@
 
 [Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Earlier map](../../docs/TOWN.md)
 
-![Blender plan of the road, gateway, courtyard the two crossings and the climb to the church](avenue.webp)
+![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)
+
+## C · Through the gate
+
+Start in **08 · Grand-Rue**. The left leaf of the factory gate is open, as in [the return at 1:47:56](https://archive.org/details/PC_Longplay_382_Syberia?t=6476). Look through it towards the fountain, then switch to **From the threshold**. The clearance is offset to one side of the mechanism. In scene **01** the gate remains closed.
+
+The [walk across Grand-Rue](crossing.py) starts on the notary’s steps, passes the bakery and joins the way down from the hotel. We sampled a strip 64 cm wide up to the fountain in the saved scene. The tests check 32,928 surface points and 2,373 clearance rays. On the hotel side, the [projecting gable](hotel_roof.py) now meets the roof over the arch. We repaired the faces of [320 paving blocks](paving.py).
+
+Turn east at the hotel for the [street bridge](through.py). All 46 edge stones now sit on masonry. We checked the floor and overhead clearance at 54,036 points as far as the bend. In **Two crossings** the curved railing is in the foreground, the mill wheel on the left and the covered bridge beyond. We [trimmed a triangular extension of the bank](spillway.py) that cut across the view and removed a second water surface. The [camera check](crossings.py) compares five points on the railing and the two lamp rims with [the opening at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109).
+
+Beyond the fountain, [the manor walk](garden_walk.py) runs from the garden fork past the ivy. We bedded 456 pieces of the forecourt and sampled 50,547 points on this approach. The earlier diagonal guide lines no longer appear on the plan. We still lack a reliable connection to the maze.
 
 ## XCIX · The sacristy and the churchyard
+
+[![Outside and inside the same door. The exterior is from XCIX and the relit interior from C.](sacristy.webp)](sacristy.webp)
+
+*Look for the spokes above the door on the right outside and the left inside. In C we placed [light sources](vestry_light.py) at the existing fixtures.*
 
 Follow the path [past the lift at 1:28:17](https://archive.org/details/PC_Longplay_382_Syberia?t=5297) and [look back along the buttresses at 1:28:31](https://archive.org/details/PC_Longplay_382_Syberia?t=5311). A bare tree faces a door with a radiating fanlight. [Inside at 1:28:43](https://archive.org/details/PC_Longplay_382_Syberia?t=5323), the corresponding fanlight is on the left. The right door has coloured glass. We have no evidence for where that second door leads.
 
@@ -80,7 +94,7 @@ The camera looking back from across the bridge shows the two arched windows agai
 
 [Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The render above is from XCVI. In XCV we set the hotel back 2.75 m, fitted the end pier to the right bank and checked [the approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) again. Both lamps now fit in 173. We kept its lens and shift, and changed the camera position and aim.
 
-The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [ten additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
+The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
 
 ### How the model changed
 
@@ -115,9 +129,9 @@ python3 studies/rebuild/compare.py before.json after.json placement.json -17.4
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_walk.py
 ```
 
-Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church, **07** for the second arch, and **08** for the street-level views. The new working file is separate from the release.
+Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the closed gate, **04** for the climb to the church, **07** for the second arch, and **08** for the open gate and street-level views. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,293 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,260 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Historical placement trial
 

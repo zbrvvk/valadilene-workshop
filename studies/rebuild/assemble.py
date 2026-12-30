@@ -224,6 +224,8 @@ def assemble(output, manifest):
     edits.update(apron.build())
     import gable, station, entrance, turn, rear_turn
     edits.update(gable.build(reserve))
+    import hotel_roof
+    edits.update(hotel_roof.build(reserve))
     edits.update(station.build())
     edits.update(entrance.build(reserve))
     edits.update(turn.build(reserve))
@@ -239,18 +241,28 @@ def assemble(output, manifest):
     import sacristy, rear_grade, bend, canopy, ridge
     edits.update(sacristy.build(town.objects, reserve))
     edits.update(rear_grade.build(reserve))
+    import garden_walk
+    edits.update(garden_walk.build(reserve))
+    import through, spillway, vestry_light
+    edits.update(through.build(reserve))
     edits.update(bend.build(reserve))
+    edits.update(spillway.build(reserve))
+    vestry_light.build(town)
     edits.update(canopy.build(reserve))
+    import paving
+    edits.update(paving.build(reserve))
     edits.update(ridge.build())
     edits.update(clean_links(town))
     for n in edits:
         if n in groups:
             groups[n] = 'T'
     maps()
-    observations.build(town)
+    import crossing
+    street = observations.build(town)
+    crossing.build(street)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'XCIX · Gate south of the road. Church climb east of the bridge. Test layout.'
+    town['street_layout'] = 'C · Gate south of the road. Church climb east of the bridge. Test layout.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
     for s in bpy.data.scenes:

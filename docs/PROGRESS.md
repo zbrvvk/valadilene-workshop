@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · Through the gate
+
+[Scene 08 in C](../studies/rebuild/README.md#c--through-the-gate) opens one leaf towards the garden. The [street walk](../studies/rebuild/crossing.py) now connects the notary, bakery and hotel to the fountain. We fitted the approach stones on the street bridge, cut back the bank between the two bridges and checked the path to the manor. [See the sacristy door from both sides](../studies/rebuild/sacristy.webp).
+
 ## 30 December 2026 · Around the church
 
 [XCIX](../studies/rebuild/README.md#xcix--the-sacristy-and-the-churchyard) joins the sacristy steps to the room behind the fanlight. We repaired the churchyard perimeter, the slope behind the manor and three broken trees by the road. The [two-window comparison](../studies/rebuild/README.md#two-windows-disagree) exposes a remaining error in the factory view from the street.

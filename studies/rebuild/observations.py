@@ -15,6 +15,10 @@ LOOKS = (
     ('The projecting gable', (-14.44,-15.12,1.64), (-3.8,3.96,3.42), 35),
     ('Sacristy steps', (111.51,-20.26,2.55), (107.44,-15.68,1.39), 18.5),
     ('Sacristy doors', (107.26,-10.07,2.43), (108.25,-13.33,2.05), 20.),
+    ('Open gate', (-13.55,-11.74,1.62), (-14.,-16.4,1.32), 35.),
+    ('From the threshold', (-13.67,-15.15,1.63), (-14.,-33.5,.85), 22.),
+    ('Sacristy altar', (110.58,-13.03,2.53), (108.83,-9.36,1.99), 22.),
+    ('Two crossings', (12.676,-6.726,2.559), (18.054,-41.,.773), 48.90625),
 )
 
 
@@ -34,6 +38,6 @@ def build(town):
         scene.collection.objects.link(camera)
         camera.location=eye
         camera.rotation_euler=(Vector(target)-Vector(eye)).to_track_quat('-Z','Y').to_euler()
-        if not i:
+        if name == 'Open gate':
             scene.camera=camera
     return scene

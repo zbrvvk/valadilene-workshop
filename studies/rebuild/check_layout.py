@@ -97,12 +97,24 @@ if __name__ == '__main__':
     import sacristy, rear_grade, bend, canopy, ridge
     sacristy.check()
     rear_grade.check()
+    import garden_walk
+    garden_walk.check()
     bend.check()
+    import through, spillway, vestry_light
+    through.check()
+    spillway.check()
+    vestry_light.check()
     canopy.check()
     ridge.check()
     import gable, gallery, turn, rear_turn, station, entrance, check_station
     gallery.check()
     gable.check()
+    import hotel_roof, paving, crossing
+    hotel_roof.check()
+    paving.check()
+    crossing.check()
+    import crossings
+    crossings.check()
     turn.check()
     rear_turn.check()
     station.check()
