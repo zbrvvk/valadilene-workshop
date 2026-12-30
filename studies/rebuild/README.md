@@ -6,6 +6,8 @@
 
 ## XCVIII · Four blocked or missing connections
 
+[![Station forecourt and the open door in XCVIII, camera 074](074.webp)](074.webp)
+
 - **The station.** The [forecourt at 1:42:43](https://archive.org/details/PC_Longplay_382_Syberia?t=6163) leads to an [open doorway at 1:42:57](https://archive.org/details/PC_Longplay_382_Syberia?t=6177). A piece of kerb projected 36 cm above our path, and the doors were shut. We [refitted the junction](station.py) and [opened the leaves](entrance.py), keeping the original meshes in reserve. The opening is visible in the reference. The 90° swing is our estimate. [The path check](check_station.py) follows two approaches, eight steps and a 1.20 m opening onto the platform.
 - **The manor.** Follow [the right side of the house at 58:43](https://archive.org/details/PC_Longplay_382_Syberia?t=3523). Our boundary wall ran straight across the route. We [shortened one return](turn.py), laid 375 stones and [rejoined the rear walk](rear_turn.py). The maze still needs another common landmark. The manor doors stay closed.
 - **The crypt.** A slab of earth blocked the passage after the stairs. We removed the material below the existing lintel. The [underground check](gallery.py) found at least 2.07 m of headroom along the sampled lines.

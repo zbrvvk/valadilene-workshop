@@ -14,6 +14,12 @@ Walk towards the church, from left to right on the plan. The notary, bakery and 
 
 Take the path between the two lamps on the left of the fountain. The covered bridge leads to the works. In this study the street bridge and the covered bridge span one channel. The connection is still under review.
 
+## The station
+
+[![The open station entrance, seen from the steps in view 074 of XCVIII](studies/rebuild/074.webp)](studies/rebuild/074.webp)
+
+From the fountain, the direct path and the longer walk through the park meet at the foot of these steps. [Follow both approaches](studies/rebuild/check_station.py).
+
 [Build the new layout from v84.2](studies/rebuild/README.md#build-from-v842) · [Compare the street plans](studies/gate/README.md) · [Workshop log](docs/PROGRESS.md)
 
 ## Earlier builds

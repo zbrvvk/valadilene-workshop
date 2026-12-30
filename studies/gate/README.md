@@ -1,8 +1,8 @@
-# The factory gate is on the wrong side of our street
+# Why we moved the Voralberg gate across Grand-Rue
 
 [Revised map](../../docs/TOWN.md) · [Street corners](../street/README.md) · [Courtyard](../fountain/README.md) · [Camera index](../../docs/VIEWS.md)
 
-**Use the bridge towards the church as the direction of travel.** In the 2002 PC views the factory wall is on the right. Our model puts the gate on the same side as the hotel and directly opposite the notary. Mirroring the entire town would keep those two mistakes.
+**Use the bridge towards the church as the direction of travel.** In the 2002 PC views the factory wall is on the right. In v84.2 we placed the gate on the same side as the hotel and directly opposite the notary. Mirroring the entire town would keep those two mistakes. The [new assembly](../rebuild/README.md) turns the estate and moves the hotel and notary separately. The A/B study below records the first test.
 
 ![A compares the model with B, a proposed crossing opposite the hotel area.](street.svg)
 
