@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '243e8a63eb3fe490d87d9e72e38508649f967afc'
+          ref: 'd70575c465fcf960c1a5564be5d192d41be380b3'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -25,7 +25,7 @@ jobs:
       - name: Verify the reviewed commit and model
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "243e8a63eb3fe490d87d9e72e38508649f967afc"
+          test "$(git rev-parse HEAD)" = "d70575c465fcf960c1a5564be5d192d41be380b3"
           python3 -I tools/check.py
           cmp v84.2.sha256 checked/v84.2.sha256
           test "$(cat checked/v84.2-geometry.txt)" = "bd1df4941e9441afc3feccd32a8a1069ac07eb896c0b122f034417f5053a8627"
@@ -39,10 +39,16 @@ jobs:
         run: |
           set -euo pipefail
           repo="$GITHUB_REPOSITORY"
-          test "$(gh api "repos/$repo/commits/main" --jq .sha)" = "23911ac91cd1f62340f36232b8991764e551b99c"
+          for i in {1..32}; do
+            current=$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)
+            if [[ "$current" = "d70575c465fcf960c1a5564be5d192d41be380b3" ]]; then break; fi
+            test "$current" = "23911ac91cd1f62340f36232b8991764e551b99c"
+            sleep 7
+          done
+          test "$(gh api "repos/$repo/commits/main" --jq .sha)" = "d70575c465fcf960c1a5564be5d192d41be380b3"
           test "$(gh api "repos/$repo/git/ref/heads/studio/v84" --jq .object.sha)" = "$GITHUB_SHA"
           test "$(gh api "repos/$repo/git/matching-refs/tags/v84.2" --jq length)" = 0
           gh release create v84.2 checked/Valadilene-v84.2.blend v84.2.sha256 \
-            --repo "$repo" --target "243e8a63eb3fe490d87d9e72e38508649f967afc" --latest \
+            --repo "$repo" --target "d70575c465fcf960c1a5564be5d192d41be380b3" --latest \
             --title "Valadilène · v84.2 · The town from above" --notes-file docs/RELEASE.md
           gh release view v84.2 --repo "$repo" --json tagName,isDraft,url,assets --jq '[.tagName,.isDraft,.url,(.assets[]|[.name,.size,.state])]'
