@@ -66,7 +66,7 @@ In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syber
 
 **[Share a clue in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5)**. Can you see the same landmark before and after the cut? Two timestamps and a short description will help. Any language is welcome.
 
-Prefer working in Blender? [Check the canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
+Prefer working in Blender? [Follow the same canopy in three views](studies/canopy/README.md) or [locate a crane support](studies/crane/README.md). [Contribution guide](CONTRIBUTING.md) · [Five tasks for people and agents](AGENTS.md)
 
 [![Download the editable v84.1 model](docs/plates/ticket.svg)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 

@@ -23,6 +23,10 @@ def brief(task, views, poses):
         cameras.append(entry)
     result = dict(task, views=cameras, issue_url=f"{BASE}/issues/{task['issue']}",
                   release='v84.1', edition='PC 2002')
+    study = {1: 'street/README.md', 2: 'canopy/README.md', 3: 'crane/README.md',
+             5: 'forest/CROSSING.md'}.get(task['issue'])
+    if study:
+        result['study'] = f'studies/{study}'
     if task['issue'] == 5:
         result['gate'] = RECORDING + '4471'
     return result
@@ -46,6 +50,8 @@ def main():
     else:
         t = selected[0]
         print(t['question'], t['deliverable'], 'PC 2002 / model v84.1', sep='\n')
+        if 'study' in t:
+            print('Study', t['study'])
         if 'gate' in t:
             print('Gate   01:14:31', t['gate'])
         for c in t['views']:

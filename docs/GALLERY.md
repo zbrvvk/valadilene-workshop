@@ -50,7 +50,7 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 *[059](VIEWS.md#cam-059) Notary’s office　 ·　[062](VIEWS.md#cam-062) Courtyard fountain*
 
-[Can you place the other two street corners?](https://github.com/zbrvvk/valadilene-workshop/issues/1) · [Follow the five paths around the fountain](../studies/fountain/README.md)
+[Compare the two unplaced street corners](../studies/street/README.md) · [Follow the five paths around the fountain](../studies/fountain/README.md)
 
 <p align="center">
 <a href="plates/065.jpg"><img src="plates/065.jpg" width="49%" alt="The tree and the iron bench on the walk to the factory"></a>
@@ -66,7 +66,7 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 *[067](VIEWS.md#cam-067) Covered bridge　 ·　[063](VIEWS.md#cam-063) Covered gallery*
 
-[Which canopy are we looking at?](https://github.com/zbrvvk/valadilene-workshop/issues/2) Follow the ribs above the **door** in 066. The roof in the foreground of 067 belongs to the **bridge**. The doorway sits across the river.
+[Follow the orange canopy in three views](../studies/canopy/README.md) Follow the ribs above the **door** in 066. The roof in the foreground of 067 belongs to the **bridge**. The doorway sits across the river.
 
 <p align="center">
 <a href="plates/079.jpg"><img src="plates/079.jpg" width="49%" alt="The crane, stairs and rose window inside the factory"></a>
