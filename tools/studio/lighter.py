@@ -86,13 +86,13 @@ def create(town):
         scene.render.filepath = '//renders/'
         scene.render.image_settings.file_format = 'PNG'
         shade = scene.display.shading
-        shade.light = 'STUDIO'
+        shade.light = 'FLAT'
         shade.color_type = 'OBJECT'
         shade.single_color = (0.63, 0.59, 0.52)
         shade.show_cavity = True
-        shade.cavity_type = 'WORLD'
+        shade.cavity_type = 'BOTH'
         shade.cavity_ridge_factor = 1.15
-        shade.cavity_valley_factor = 1.25
+        shade.cavity_valley_factor = 1.7
         scene.display.matcap_ssao_distance = 1.9
         scene.display.matcap_ssao_samples = 12
         shade.show_shadows = False
@@ -100,7 +100,7 @@ def create(town):
         scene.display.render_aa = 'FXAA'
         scene.view_settings.view_transform = 'Standard'
         scene.view_settings.look = 'None'
-        scene.view_settings.exposure = 0.36
+        scene.view_settings.exposure = -0.22
         scene.view_settings.gamma = 1
         scene.view_layers[0].objects.active = camera
     check(town)
