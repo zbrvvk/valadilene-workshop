@@ -8,14 +8,9 @@ permissions:
   actions: read
 jobs:
   plates:
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        batch: ["cycles 1920 56 067","cycles 1920 48 065","cycles 1600 48 109 110","cycles 1440 32 090 149","screen 1920 1 067"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,30 +43,32 @@ jobs:
           name: candidate
           github-token: ${{ github.token }}
       - run: sha256sum --check v84.1.sha256
-      - name: Capture the Blender window or render the camera
-        env:
-          BATCH: ${{ matrix.batch }}
-          LIBGL_ALWAYS_SOFTWARE: "1"
+      - name: Check both supported release files and a mismatch
+        run: |
+          set -euo pipefail
+          python3 -I tools/check.py
+          python3 -I tools/start.py 5
+          jq '.release="v84"' docs/example.json > old.json
+          test_edition() {
+            blender -b --factory-startup --disable-autoexec "$1" --python-exit-code 1 -P tools/preview.py -- "$2" "$3"
+          }
+          test_edition Valadilene-LXXXIV-Community.blend old.json prior.blend
+          test_edition Valadilene-v84.1.blend docs/example.json new.blend
+          if test_edition Valadilene-v84.1.blend old.json wrong.blend > mismatch.log 2>&1; then exit 1; fi
+          grep -F 'The proposal and model versions must match' mismatch.log
+          test ! -f wrong.blend
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/rebuild.py -- check
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/route.py
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P studies/crane/contact.py
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P studies/forest/check_crossing.py
+          sha256sum --check SHA256SUMS
+          sha256sum --check v84.1.sha256
+
+      - name: Check the release link artwork
         run: |
           set -euo pipefail
           sudo apt-get -qq update
-          sudo apt-get -qq install imagemagick
-          read -ra args <<< "$BATCH"
-          if [[ "${args[0]}" = screen ]]; then
-            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
-            mkdir -p "$BLENDER_USER_CONFIG"
-            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/rcshoot.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          else
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/rcshoot.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          fi
-      - name: Proofs for visual review
-        if: always()
-        run: python3 tools/studio/proofs.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: plates-${{ strategy.job-index }}
-          path: proofs/
-          retention-days: 2
-          if-no-files-found: error
+          sudo apt-get -qq install librsvg2-bin imagemagick
+          mkdir -p proofs
+          rsvg-convert docs/plates/ticket.svg -o proofs/ticket.png
+          python3 tools/studio/proofs.py
