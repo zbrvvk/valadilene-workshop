@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Blender screenshots](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 46 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 48 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -45,9 +45,9 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 ## Inside the model
 
-[![The town from above in Blender, from the factory across the canal to the church](docs/plates/viewport-town.jpg)](docs/plates/viewport-town.jpg)
+[![The factory on the left, the canal and the glass roof of the station seen from above](docs/plates/town-above.jpg)](docs/plates/town-above.jpg)
 
-*From above, the railway is on the right and the factory on the left. The canal separates the church from the courtyard. [Open the town map](docs/TOWN.md).*
+*Our v84.1 model in a clay finish. Follow the five paths from the fountain. The factory is on the left and the station is on the right. [Open the town map](docs/TOWN.md) · [See the same area in Blender](docs/plates/viewport-town.jpg).*
 
 [![The factory bridge · cast iron and the rose window in Blender](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
 

@@ -2,7 +2,7 @@
 
 [Download v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
-[Earlier renders](#from-the-bakery-to-the-viaduct) · [New renders](#the-town-in-cycles) · [Blender windows](#inside-the-blender-scene)
+[Earlier renders](#from-the-bakery-to-the-viaduct) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 
 ## From the bakery to the viaduct
 
@@ -110,6 +110,14 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 *[155](VIEWS.md#cam-155) Stairs above the tracks　 ·　[176](VIEWS.md#cam-176) Beneath the footbridge*
 
 [Help check the steps behind the locomotive](https://github.com/zbrvvk/valadilene-workshop/issues/4). The column and the bench are useful landmarks when you switch sides.
+
+## From above
+
+[![The factory on the left, the canal and the glass roof of the station seen from above](plates/town-above.jpg)](plates/town-above.jpg)
+
+[![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
+
+*Two orthographic views of the same town in v84.1. We used clay materials and left out fog, fine grass and overlapping patches of ground so you can follow the paths. The backs of many buildings are still blank. [See the working map](TOWN.md).*
 
 ## Inside the Blender scene
 

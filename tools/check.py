@@ -37,6 +37,26 @@ if __name__=='__main__':
     require(len(VIEWS)==60, 'View count changed')
     for v in VIEWS.values():
         require(re.fullmatch(r'\d\d:[0-5]\d:[0-5]\d',v['time']), 'Invalid time')
+    cameras = json.loads((ROOT/'docs/cameras.json').read_text(encoding='utf8'), object_pairs_hook=unique)
+    require(cameras.keys() == VIEWS.keys(), 'Camera and reference lists differ')
+
+    def vector(v, length):
+        return isinstance(v, list) and len(v) == length and all(
+            type(x) in (float, int) and math.isfinite(x) for x in v)
+
+    for key, cam in cameras.items():
+        scene = {'145': '02', '146': '03', '179': '04'}.get(key, '01')
+        require(cam['scene'] == scene and cam['object'].startswith(key+' '), 'Check scene ' + key)
+        require(cam['object'].split('·', 1)[1].strip() == VIEWS[key]['blender_label'],
+                'Camera label differs from the Blender object ' + key)
+        require(cam['type'] == 'PERSP' and 0 < cam['lens_mm'] < 5000 and
+                vector(cam['shift'], 2) and vector(cam['location_m'], 3) and
+                vector(cam['clip_m'], 2) and 0 < cam['clip_m'][0] < cam['clip_m'][1],
+                'Invalid camera settings ' + key)
+        require(len(cam['frame_rays']) == 4, 'Expected four corner rays ' + key)
+        for ray in [cam['center_ray'], *cam['frame_rays']]:
+            require(vector(ray, 3) and abs(math.hypot(*ray)-1) < 0.00001, 'Invalid ray ' + key)
+
     load_proposal(ROOT/'docs/example.json')
     paths=list((ROOT/'proposals').iterdir())
     for path in paths:

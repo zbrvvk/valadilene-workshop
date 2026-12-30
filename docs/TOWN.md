@@ -8,6 +8,10 @@
 
 We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The [v84.1 download](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1) still contains the original paths.
 
+[![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
+
+*Looking across the street towards the factory and the railway in v84.1. This clay view helps locate buildings. Use the plan above for distances. [Higher view](GALLERY.md#from-above) · [Find a camera](VIEWS.md).*
+
 ## One town, three questions
 
 | Mark | What to follow | What we still need |
