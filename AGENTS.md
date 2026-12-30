@@ -12,7 +12,7 @@ python3 -I tools/start.py 2 --json
 python3 -I tools/check.py
 ```
 
-[Task list](docs/tasks.json) links five questions to [camera IDs](docs/views.json). Read the current issue and its comments before starting. Check that the question is open. If a user has assigned a particular issue, work on that one. If another contributor has already solved it, tell the user what changed.
+[Task list](docs/tasks.json) links five questions to [camera IDs](docs/views.json). Each JSON brief includes the measured [camera settings](docs/VIEWS.md#camera-data) and available pictures. Check `placed` before comparing positions across scenes. Read the current issue and its comments before starting. Check that the question is open. If a user has assigned a particular issue, work on that one. If another contributor has already solved it, tell the user what changed.
 
 - [#1 Street corners](https://github.com/zbrvvk/valadilene-workshop/issues/1) and [#5 Forest gate](https://github.com/zbrvvk/valadilene-workshop/issues/5) need an identifiable landmark across a camera cut. Start with the recording.
 - [#2 Canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) and [#3 Crane](https://github.com/zbrvvk/valadilene-workshop/issues/3) need support positions checked from two angles.

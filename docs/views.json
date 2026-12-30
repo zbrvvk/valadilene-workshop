@@ -45,13 +45,13 @@
     "match": "exact",
     "name": "Street corner",
     "time": "01:14:15",
-    "blender_label": "Поворот улицы 145"
+    "blender_label": "Сверка"
   },
   "146": {
     "match": "exact",
     "name": "Street corner",
     "time": "00:17:21",
-    "blender_label": "Поворот улицы 146"
+    "blender_label": "Сверка"
   },
   "148": {
     "match": "exact",

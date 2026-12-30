@@ -8,13 +8,14 @@ BASE = 'https://github.com/zbrvvk/valadilene-workshop'
 RECORDING = 'https://archive.org/details/PC_Longplay_382_Syberia?t='
 
 
-def brief(task, views):
+def brief(task, views, poses):
     cameras = []
     for key in task['views']:
         camera = views[key]
         h, m, s = map(int, camera['time'].split(':'))
-        scene = {'145': '02', '146': '03', '179': '04'}.get(key, '01')
-        entry = dict(id=key, scene=scene, **camera, source=RECORDING + str(3600*h + 60*m + s))
+        pose = poses[key]
+        scene = pose['scene']
+        entry = dict(id=key, scene=scene, **camera, pose=pose, placed=scene in ('01', '04'), source=RECORDING + str(3600*h + 60*m + s))
         for kind, prefix in [('viewport', 'viewport-'), ('render', '')]:
             path = f'docs/plates/{prefix}{key}.jpg'
             if (ROOT / path).is_file():
@@ -30,11 +31,12 @@ def brief(task, views):
 def main():
     tasks = json.loads((ROOT/'docs/tasks.json').read_text(encoding='utf8'))
     views = json.loads((ROOT/'docs/views.json').read_text(encoding='utf8'))
+    poses = json.loads((ROOT/'docs/cameras.json').read_text(encoding='utf8'))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('issue', type=int, nargs='?', choices=[t['issue'] for t in tasks])
     parser.add_argument('--json', action='store_true', help='include camera times and source URLs')
     args = parser.parse_args()
-    selected = [brief(t, views) for t in tasks if args.issue is None or t['issue'] == args.issue]
+    selected = [brief(t, views, poses) for t in tasks if args.issue is None or t['issue'] == args.issue]
     if args.json:
         print(json.dumps(selected, ensure_ascii=False, indent=2))
     elif args.issue is None:
