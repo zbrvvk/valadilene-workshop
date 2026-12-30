@@ -1,0 +1,33 @@
+name: Survey community scene
+on:
+  push:
+    branches: ['studio/v84']
+    paths: ['tools/studio/**', '.github/workflows/studio.yml']
+permissions:
+  contents: read
+jobs:
+  survey:
+    if: github.repository == 'zbrvvk/valadilene-workshop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch and verify the published community scene
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
+          sha256sum --check SHA256SUMS
+      - name: Verify Blender 4.3.2
+        run: |
+          set -euo pipefail
+          dir=https://download.blender.org/release/Blender4.3
+          f=blender-4.3.2-linux-x64.tar.xz
+          curl -fsSL --retry 2 -O "$dir/$f"
+          curl -fsSL --retry 2 "$dir/blender-4.3.2.sha256" | grep -F "$f" | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/blender"
+          tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
+      - name: Inspect scene
+        run: blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/survey.py
