@@ -2,11 +2,11 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Previous layout](town.jpg)
 
-**Correction · The factory gate is on the wrong side of the street in the model.** Heading towards the church bridge, the bakery and the hotel are on the left. The Voralberg wall and its two lamps are on the right. The position along the wall is provisional.
+## The corrected street in XCIV
 
-[![The old layout and the proposed change of pavement](../studies/gate/street.svg)](../studies/gate/README.md)
+[![Rebuilt street with the hotel opposite the factory wall](../studies/rebuild/road.webp)](../studies/rebuild/README.md)
 
-[Check the 2002 PC frames and both Blender scenes](../studies/gate/README.md) · [Current positions](../studies/gate/A.webp) · [Trial placement](../studies/gate/B.webp)
+The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. We still need a second view to place its ends. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
 
 ## Earlier model layout
 

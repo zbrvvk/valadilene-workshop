@@ -2,21 +2,15 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[![The bridge over the canal, seen from the water in the XCII model](docs/progress/101.webp)](docs/progress/101.webp)
+[![The hotel and bakery face the estate across Grand-Rue. The factory gate opens onto the fountain.](studies/rebuild/road.webp)](studies/rebuild/README.md)
 
-## Rebuilding the main street
+## Grand-Rue
 
-The hotel and the Voralberg gates ended up on the same pavement in our model. When Kate looks down the street towards the church, the factory wall should be across the road, on her right.
+Walk towards the church, from left to right on the plan. The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Walk through it and the path reaches the fountain.
 
-[Compare the two layouts](studies/gate/README.md) · [Read the workshop log](docs/PROGRESS.md) · [Check the PC camera index](docs/VIEWS.md)
+The plan comes from the rebuilt Blender model, **XCIV**. We moved the estate in one piece and reopened the pavement at the new threshold. The street bridge and covered bridge now span one channel. We’re still checking that connection against the original views.
 
-We’re moving the street and courtyard into a shared layout. One question is still open. **Where does the striped wall end near the bakery?** A second view with the gate lamps and a doorway across the road would help. [Share a timestamp in the street discussion](https://github.com/zbrvvk/valadilene-workshop/issues/1).
-
-## Inside the model
-
-[![The station clock and glass roof in the mist, XCII](docs/progress/072.webp)](docs/progress/072.webp)
-
-[Station masonry](studies/walls/SIGHTLINES.md) · [The five paths from the fountain](studies/fountain/README.md) · [Town plan](docs/TOWN.md)
+[Explore the rebuild](studies/rebuild/README.md) · [Compare the street plans](studies/gate/README.md) · [Workshop log](docs/PROGRESS.md)
 
 ## Earlier builds
 

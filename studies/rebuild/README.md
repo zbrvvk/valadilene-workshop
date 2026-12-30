@@ -1,6 +1,28 @@
-# From the gate to the bridge
+# The two bridges of Grand-Rue
 
 [Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Earlier map](../../docs/TOWN.md)
+
+![Blender plan of the road, gateway, courtyard and the two crossings](road.webp)
+
+## XCIV · Crossing the street
+
+The entrance faces the hotel side of Grand-Rue. The gate is 8 m west of the hotel door along the model’s X axis. The fountain is 24 m inside the estate. These are working dimensions. The [street sequence](../gate/README.md) supports the order of the buildings and the side of the road.
+
+The camera looking back from across the bridge shows the two arched windows again. The first assembly had trees in front of the lens and a house cutting through the hotel wing.
+
+![View 102 looking back across the rebuilt bridge](102.webp)
+
+[Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). In the opposite direction, the near lamp still falls outside the frame of 173. The corner of the hotel, the wall end and the width of the approach need a second pass.
+
+### How the model changed
+
+- [Layout](layout.py) and [assembly](assemble.py) turn the estate and notary through 180° and move the hotel. The streets in 145 and 146 stay in their original study scenes. View 101 and the second arch move to scene 07.
+- [The channel and pavement](bank.py) use 19 ground sections. The sidewalk opening now meets the gate. The two water levels differ by about 42 cm. A short spill joins them. Their connection is a model test.
+- [The bend at the bridge](bridge.py) keeps the glass and ironwork together as the two windows move. [The wall](frontage.py) extends towards the bridge. The linked overview no longer draws retired parts and multiple gate poses at once.
+
+After reopening XCIV, [the surface check](check_bank.py) sampled 7,563 points on the road, 1,640 on the sidewalks, 4,134 across the channel and 666 on the spill. The three longitudinal road traces had continuous support. The visible water stayed above its bed along six transects. The full workshop recipe uses XCIII-Walls, a later input than the public release.
+
+## Earlier trial
 
 The first full assembly puts the notary, bakery and hotel on the same side of the street. Across the road the gates open into the courtyard. The station, gardens, covered bridge and factory move with the fountain. View 101 with the second arch has its own study scene until a fixed landmark places it.
 
