@@ -7,9 +7,10 @@ def audit(s):
     if s.camera.name[:3]!='146':return
     bpy.context.window.scene=s
     bpy.context.view_layer.update()
+    s.camera.matrix_world=s.camera.matrix_basis.copy()
     o=next(a for a in s.objects if a.name.startswith('146.04 '))
     d=o.data
-    world=o.matrix_world
+    world=o.matrix_basis.copy()
     vs=[world@v.co for v in d.vertices]
     wall=BVHTree.FromPolygons(vs,[p.vertices[:] for p in d.polygons if p.material_index==0 and p.index<144])
     eye=s.camera.matrix_world.translation
@@ -29,7 +30,7 @@ def audit(s):
         print('BOUND',i,d.materials[p.material_index].name,len(a),(min(u),min(v)),(max(u),max(v)),(min(t),max(t)),(min(dif),max(dif)) if dif else '-')
     tag=None
     for p in d.polygons:
-        if p.material_index!=tag or p.index in [232,233,238,245,275,343,514,563,564,565,895,896,897,898]:
+        if p.material_index!=tag or p.index in [232,233,238,245,275,343,514,563,564,565,895,896,897,898] or 477<=p.index<=518 or 809<=p.index<=850:
             pr(p.index)
         tag=p.material_index
     for i in [232,233,564,565,896,897]:

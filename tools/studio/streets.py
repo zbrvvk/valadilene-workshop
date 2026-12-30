@@ -108,7 +108,7 @@ def finish_street(scene):
             stretch.location=(-815,660)
             folds.location=(-600,660)
             r.location=(-375,660)
-            for stop,color in zip(r.color_ramp.elements,[(0.045,0.008,0.011,1),(0.52,0.19,0.24,1)]):
+            for stop,color in zip(r.color_ramp.elements,[(0.028,0.012,0.014,1),(0.217,0.101,0.12,1)]):
                 stop.color=color
             r.color_ramp.elements[0].position=0.3
             r.color_ramp.elements[1].position=0.70
@@ -117,11 +117,11 @@ def finish_street(scene):
             tree.links.new(folds.outputs[0],r.inputs[0])
             tree.links.new(r.outputs[0],col)
             tree.links.new(r.outputs[0],shader.inputs['Emission Color'])
-            shader.inputs['Emission Strength'].default_value=0.085
+            shader.inputs['Emission Strength'].default_value=0.028
             shader.inputs['Roughness'].default_value=0.21
         if label=='lamp':
             for link in list(col.links): tree.links.remove(link)
-            col.default_value=(0.16,0.145,0.094,1)
+            col.default_value=(0.136,0.14,0.115,1)
             shader.inputs['Roughness'].default_value=0.25
             shader.inputs['Metallic'].default_value=0.21
         if label=='glass':
