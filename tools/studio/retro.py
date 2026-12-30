@@ -123,6 +123,59 @@ pose('841','067',(3,31,2),(-0.67,1,-1.07),50,142)
 pose('842','067',(-7,26,3),(-0.43,1,-0.80),50,106)
 pose('843','067',(-10,26,4),(-0.73,1,-0.69),50,80)
 pose('844','067',(3,26,3),(0.15,1,-1.36),50,160)
+# Angle studies based on the earlier main street and station plates.
+pose('831','058',(-50.3,-6.12,1.53),(pi/2+0.032,0,-pi/2+0.072),30.7)
+pose('832','058',(-48.3,-5.6,1.58),(pi/2+0.042,0,-pi/2+0.088),32)
+pose('833','058',(-49.3,-5.86,1.38),(pi/2+0.066,0,-pi/2+0.078),28.3)
+pose('834','072',(44.51,25.44,2.77),(pi/2+0.064,0,0.733),39)
+for m in bpy.data.materials:
+    if m.name.startswith(('Retour • pavé ', 'street • 4 pave')):
+        nt=m.node_tree
+        for n in list(nt.nodes):
+            if n.type=='BSDF_PRINCIPLED':
+                roughness=n.inputs['Roughness']
+                if roughness.is_linked:
+                    orig=roughness.links[0].from_socket
+                    adjust=nt.nodes.new("ShaderNodeMath")
+                    adjust.operation='ADD'
+                    adjust.inputs[1].default_value=0.135
+                    nt.links.new(orig,adjust.inputs[0])
+                    nt.links.new(adjust.outputs[0],roughness)
+sun.rotation_euler=Vector((-1,0.4,-0.46)).to_track_quat('-Z','Y').to_euler()
+sun.data.energy=1.86
+sun.data.angle=0.12
+sun.data.color=(1,0.77,0.59)
+s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=0.81
+s.view_settings.exposure=0.21
+s.render.use_compositing=True
+s.use_nodes=True
+s.view_layers[0].use_pass_mist=True
+mist=s.world.mist_settings
+mist.start=4
+mist.depth=97
+mist.falloff='LINEAR'
+nt=s.node_tree
+nt.nodes.clear()
+def node(typ):
+    return nt.nodes.new('CompositorNode'+typ)
+src=node('RLayers')
+src.scene=s
+factor=node('Math')
+factor.operation='MULTIPLY'
+factor.inputs[1].default_value=0.61
+nt.links.new(src.outputs['Mist'],factor.inputs[0])
+mix=node('MixRGB')
+mix.inputs[2].default_value=(0.45,0.46,0.528,1)
+nt.links.new(src.outputs['Image'],mix.inputs[1])
+nt.links.new(factor.outputs[0],mix.inputs[0])
+glow=node('Glare')
+glow.glare_type='FOG_GLOW'
+glow.quality='HIGH'
+glow.size=7
+glow.threshold=2.2
+glow.mix=-0.67
+nt.links.new(mix.outputs[0],glow.inputs[0])
+nt.links.new(glow.outputs[0],node("Composite").inputs[0])
 for k in views:
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
