@@ -200,3 +200,58 @@ def apply(scene):
     n, changed = faces(scene, True)
     assert n > 0 and faces(scene, False) == (n, 0)
     road_surface(scene)
+
+BANK = ('schiste', 'roche humide', 'lit de rivière', 'pin 1', 'gneiss', 'granit',
+        'tourbe', 'pâturages', 'bruyère', 'pierre de taille')
+
+
+def tuck(scene):
+    """Keep the original terrain behind the visible wall. The wall is not moved."""
+    wall = scene.objects['Pont • rive nord | bordPont']
+    lip = np.array([wall.matrix_world @ v.co for v in wall.data.vertices])
+    row = lip[(lip[:, 0] > 27.65) & (lip[:, 2] < -1)]
+    print('WALL', row.shape, row.min(0), row.max(0))
+    assert len(row) and abs(row[:, 0].max() - 27.686) < 0.002
+    # In 102, the old rocky bank projects through the dressed masonry at the
+    # waterline. Fade to zero before the end of the wall and below the water.
+    def weight(value, lo, hi):
+        t = min(1.0, max(0.0, (value-lo)/(hi-lo)))
+        return t*t*(3-2*t)
+
+    total = 0
+    for label in BANK:
+        obj = scene.objects['Relief • pont et berges | ' + label]
+        assert obj.data.users == 1
+        verts = obj.data.vertices
+        inv = obj.matrix_world.to_3x3().inverted()
+        changed = []
+        previous = {}
+        for v in verts:
+            x, y, z = obj.matrix_world @ v.co
+            if not (27.18 < x < 29.5 and -5.3 < y < 10.36 and -3.70 < z < -0.02):
+                continue
+            along = weight(y, -5.3, -4.65) * weight(y, 10.36, 9.55)
+            falloff = weight(z, -3.70, -3.40) * weight(z, -0.02, -0.70)
+            run = max(0.0, x - 27.57)
+            inset = 0.90 * run * weight(x, 29.5, 28.30)
+            if inset * along * falloff > 0.00005:
+                previous[v.index] = v.co.copy()
+                changed.append(inset * along * falloff)
+                v.co += inv @ Vector((-changed[-1], 0, 0))
+        if not changed:
+            continue
+        def normal(a,b,c):
+            return (b-a).cross(c-a)
+        dots = []
+        for f in obj.data.polygons:
+            if not any(i in previous for i in f.vertices):
+                continue
+            old = normal(*(previous.get(i,verts[i].co) for i in f.vertices))
+            after = normal(*(verts[i].co for i in f.vertices))
+            if old.length > 1e-10:
+                assert after.length > 1e-10
+                dots.append(old.normalized().dot(after.normalized()))
+        print('TUCK', label, len(changed), max(changed), min(dots, default=1), sum(d<0 for d in dots))
+        obj.data.update()
+        total += len(changed)
+    print('ADJUSTED', total)
