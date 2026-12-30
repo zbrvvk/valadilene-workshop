@@ -1,8 +1,9 @@
-"""Isolate the 179 skyline on a linked scene in a fresh v84.1 file.
+"""Repair the covered bridge, dam finishes and view layers in a fresh v84.1 file.
 
 Run in Blender 4.3.2 with --disable-autoexec. No animation or handlers.
 """
 import hashlib
+import runpy
 from pathlib import Path
 import sys
 import bpy
@@ -14,7 +15,7 @@ OUT = Path('Valadilene-v84.1.blend')
 CHECK = Path('v84-geometry.txt')
 
 
-def fingerprint():
+def fingerprint(exclude=None):
     digest = hashlib.sha256()
     def add(*fields):
         digest.update((repr(fields) + '\n').encode())
@@ -27,6 +28,8 @@ def fingerprint():
             add(d.lens, d.shift_x, d.shift_y, d.clip_start, d.clip_end,
                 d.sensor_width, d.sensor_height, d.sensor_fit)
     for mesh in sorted(bpy.data.meshes, key=lambda x: x.name):
+        if mesh == exclude:
+            continue
         add(mesh.name, [m.name if m else None for m in mesh.materials])
         for attr, prop, width, dtype in (
             ('vertices', 'co', 3, np.float32), ('edges', 'vertices', 2, np.int32),
@@ -125,6 +128,8 @@ def validate(town):
     assert not any(c.background_images for c in bpy.data.cameras)
     assert not any(bpy.utils.blend_paths(absolute=False))
     assert len(bpy.data.cameras) == 60 and len(bpy.data.meshes) == 3775
+    mesh = bpy.data.objects['Rivière • relief | cuivre'].data
+    assert (len(mesh.vertices), len(mesh.polygons)) == (5444, 7632)
     assert CHECK.read_text().strip() == fingerprint()
     print('VERIFIED', town.name, sky.name, CHECK.read_text().strip())
 
@@ -136,8 +141,15 @@ if mode == 'build':
     with open(bpy.data.filepath, 'rb') as src:
         assert hashlib.file_digest(src, 'sha256').hexdigest() == BASE
     assert not OUT.exists() and not OUT.is_symlink()
-    CHECK.write_text(fingerprint() + '\n')
+    assert fingerprint() == 'e752740ca97bb38b8a2679cf7dbfd56f356fa886deb386cd8ab94a32fb44e7c9'
+    copper = bpy.data.objects['Rivière • relief | cuivre'].data
+    before = fingerprint(exclude=copper)
     setup(main)
+    runpy.run_path(str(Path(__file__).with_name('bridge_copper.py')))['clean']()
+    runpy.run_path(str(Path(__file__).with_name('dam_finish.py')))
+    assert before == fingerprint(exclude=copper)
+    print('UNCHANGED', before)
+    CHECK.write_text(fingerprint() + '\n')
     validate(main)
     assert 'FINISHED' in bpy.ops.wm.save_as_mainfile(filepath=str(OUT.resolve()), compress=True, copy=True)
 elif mode == 'check':
