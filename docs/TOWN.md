@@ -34,13 +34,17 @@ The game’s camera cuts leave the distances between these scenes uncertain. Com
 
 ### The forest gate and the bridge
 
+**Line A misses both bridges and the stairs.** [The question from vespry](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) led us to measure the three objects against the test route. The route starts beyond them. [Read the measurements and run the test](../studies/forest/CROSSING.md).
+
+[![The route in red clears the three hatched bounds in the model](../studies/forest/crossing.svg)](../studies/forest/CROSSING.md)
+
 | PC recording | What to look for |
 |---|---|
 | [01:14:31.5](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) | Find the gate up the steps beside the brick building with the curved roof. |
 | [01:14:49–01:14:51](https://archive.org/details/PC_Longplay_382_Syberia?t=4489) | The camera changes. Kate is already on the bridge. Look beyond its railing for a second bridge. |
 | [01:14:58–01:15:01](https://archive.org/details/PC_Longplay_382_Syberia?t=4498) | Kate crosses from right to left, reaches the steps and appears at the lookout after another cut. |
 
-The recording skips the link between gate and bridge. [A contributor spotted the second bridge](https://github.com/zbrvvk/valadilene-workshop/issues/5). Can you match the roofline, railings or direction of the stairs across the cut? Share two timestamps and what agrees or conflicts. If the view gives no way to tell, that helps too.
+The recording skips the link between gate and bridge. Can you match the roofline, railings or direction of the stairs across the cut? Share two timestamps and what agrees or conflicts. If the view gives no way to tell, that helps too.
 
 ### The manor garden and the maze
 

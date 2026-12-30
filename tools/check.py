@@ -62,7 +62,8 @@ if __name__=='__main__':
     # Local links only. Never request a remote resource from a contribution.
     for page in ('README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
                  'docs/TOWN.md', 'docs/VIEWS.md',
-                 'studies/forest/README.md', 'studies/fountain/README.md',
+                 'studies/forest/README.md', 'studies/forest/CROSSING.md', 'studies/crane/README.md',
+                 'studies/fountain/README.md',
                  'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md'):
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)

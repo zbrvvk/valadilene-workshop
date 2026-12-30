@@ -2,7 +2,7 @@
 
 [Compare the paths](Passage-EN.jpg) · [Town plan](../../docs/TOWN.md) · [Help locate the gate](https://github.com/zbrvvk/valadilene-workshop/issues/5)
 
-The [game skips the approach to the bridge](../../docs/TOWN.md#the-forest-gate-and-the-bridge). Can you spot the same landmark on both sides of that cut? We need help deciding whether to keep this route at all.
+The [game skips the approach to the bridge](../../docs/TOWN.md#the-forest-gate-and-the-bridge). [Our test misses the crossing and the stairs](CROSSING.md). Can you spot the same landmark on both sides of that cut? We need help deciding whether to keep this route at all.
 
 ![Measured sections through the garden and two test paths](Passage-EN.jpg)
 
