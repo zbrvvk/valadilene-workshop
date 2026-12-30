@@ -54,7 +54,17 @@ After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on 
 
 ## Build from v84.2
 
-Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to a trusted checkout. In Blender 4.3.2, run these commands from the repository root. The original file stays intact. Choose unused names for the output files.
+Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to a trusted checkout. From the repository root, use Python 3.11 or newer and Blender 4.3.2.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend crossing.blend
+```
+
+[The builder](build.py) checks the input checksum, builds a temporary model, opens it again and runs the placement and surface checks. It writes the result to a new file. Allow about 1 GB of additional disk space. If Blender is outside your PATH, append `--blender "/path/to/blender"`.
+
+### Run the checks individually
+
+Use fresh output names when running the stages separately.
 
 ```sh
 sha256sum -c v84.2.sha256
@@ -65,9 +75,9 @@ python3 studies/rebuild/compare.py before.json after.json placement.json -17.4
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_walk.py
 ```
 
-Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch. The new working file is separate from the release.
+Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch and **08** for the street-level views. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. Reopening the output gave 4,386 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,386 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Historical placement trial
 
