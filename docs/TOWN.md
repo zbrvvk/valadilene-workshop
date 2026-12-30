@@ -2,11 +2,11 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Camera positions](#where-the-cameras-stand) · [Previous layout](town.jpg)
 
-## The church road in XCVII
+## Grand-Rue, the estate and the church in C
 
-[![Plan from the notary and hotel to the gate, the two bridges and the churchyard](../studies/rebuild/avenue.webp)](../studies/rebuild/README.md)
+[![Plan of Grand-Rue, the estate, the two bridges, station and churchyard](../studies/rebuild/overview.webp)](../studies/rebuild/overview.webp)
 
-The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. At the bridge, the street narrows. It now meets the climb to the church. The direction of the climb and the western extent of the wall are estimates. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
+The gate is now across the street from the hotel area. Heading towards the church, the wall is on the right. From the gate, follow the path to the fountain. The factory is across the water on the left. The station lies beyond the garden. At the street bridge, the road narrows. It now meets the climb to the church. The direction of the climb and the western extent of the wall are estimates. [Inspect the new Blender assembly](../studies/rebuild/README.md) · [Compare the earlier layouts](../studies/gate/README.md)
 
 From the iron rail of the street bridge, [look towards the mill wheel and covered bridge](../studies/rebuild/README.md#one-waterway-two-crossings). Both bridges appear in the opening sequence. The [spacing of the two factory windows](../studies/rebuild/README.md#two-windows-disagree) still conflicts with our street view.
 

@@ -1,8 +1,8 @@
 # From Grand-Rue to the churchyard
 
-[Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Earlier map](../../docs/TOWN.md)
+[Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Full town plan](overview.webp) · [Earlier map](../../docs/TOWN.md#earlier-model-layout)
 
-![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)
+[![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
 ## CI · At the water’s edge
 
