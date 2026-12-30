@@ -34,7 +34,7 @@ Eleven views from our earlier XXVI Blender scene, at 1440 × 810. The public tow
 
 ## The town in Cycles
 
-These are new renders of the public v84 model in Blender 4.3.2. The camera numbers lead to the source times in the PC game. Lighting and fog vary between studies. Open any picture at full size to check a detail.
+We rendered the public model in Blender 4.3.2. The factory approach and bridge (065 and 067) use v84.1. The other views in this section use v84. The camera numbers lead to the source times in the PC game. Lighting and fog vary between studies. Open any picture at full size to check a detail.
 
 <p align="center">
 <a href="plates/053.jpg"><img src="plates/053.jpg" width="49%" alt="Grand Hôtel beneath the two lamps"></a>
@@ -130,7 +130,7 @@ These are new renders of the public v84 model in Blender 4.3.2. The camera numbe
 
 *The factory and the town centre in v84.1. The streets are still an early draft. [Trace the roads on the plan](TOWN.md).*
 
-The 13 views below were captured in Blender 4.3.2 in Solid mode with v84. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
+The 13 views below show Blender 4.3.2 in Solid mode. The covered bridge (067) is the startup window in v84.1. The others show v84. Select an image for the full 1920 × 1080 window. The lighter rectangle is the camera frame. Select a camera number for the corresponding moment in the PC game.
 
 ### The hotel and the bakery
 

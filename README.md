@@ -41,7 +41,7 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 <a href="docs/plates/074.jpg"><img src="docs/plates/074.jpg" width="49%" alt="The glazed entrance of the station"></a>
 </p>
 
-*New Cycles renders from [v84](docs/BUILD.md#community-build-v84). [See the station, manor, factory and more](docs/GALLERY.md#the-town-in-cycles).*
+*Cycles renders from our [public builds](docs/BUILD.md). [See the station, manor, factory and more](docs/GALLERY.md#the-town-in-cycles).*
 
 ## Inside the model
 

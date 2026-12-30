@@ -8,11 +8,16 @@ def vec(v):
 
 def describe(scene, obj):
     d=obj.data
-    basis=obj.matrix_world.to_quaternion()
+    assert obj.parent is None and not obj.constraints and not obj.animation_data
+    # In background mode an inactive scene may still have the identity world matrix.
+    # These are static unparented objects. The basis includes delta transforms.
+    transform = obj.matrix_basis.copy()
+    basis = transform.to_quaternion()
+    assert (transform.translation-obj.location).length < 0.00001
     frame=d.view_frame(scene=scene)
     target=sum(frame,Vector())/4.0
     return dict(scene=scene.name[:2],object=obj.name,
-                location_m=vec(obj.matrix_world.translation),
+                location_m=vec(transform.translation),
                 center_ray=vec((basis@target).normalized()),
                 lens_mm=round(d.lens,6),type=d.type,
                 clip_m=[round(d.clip_start,5),round(d.clip_end,5)],
@@ -23,6 +28,7 @@ def measure():
     views={}
     for scene in sorted(bpy.data.scenes,key=lambda x:x.name):
         bpy.context.window.scene=scene
+        scene.frame_set(scene.frame_current)
         bpy.context.view_layer.update()
         for obj in scene.objects:
             if obj.type!='CAMERA' or (obj.name.startswith('179 ') != scene.name.startswith('04 ')):

@@ -57,6 +57,11 @@ if __name__=='__main__':
         for ray in [cam['center_ray'], *cam['frame_rays']]:
             require(vector(ray, 3) and abs(math.hypot(*ray)-1) < 0.00001, 'Invalid ray ' + key)
 
+    # Catch identity matrices from cameras in inactive background scenes.
+    for view, z in [('145', 3.35), ('146', 2.60)]:
+        camera = cameras[view]
+        require(camera['location_m'] == [0, 0, z] and camera['center_ray'][1] > 0.99,
+                'Street camera was not evaluated in its own coordinate system: ' + view)
     load_proposal(ROOT/'docs/example.json')
     paths=list((ROOT/'proposals').iterdir())
     for path in paths:

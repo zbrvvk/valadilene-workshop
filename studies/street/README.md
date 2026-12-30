@@ -18,4 +18,4 @@
 
 [Tell us which details match or rule out a match](https://github.com/zbrvvk/valadilene-workshop/issues/1). A useful reply names two fixed details, the order they appear in and a timestamp.
 
-In v84.1, **058** is in scene 01. **145** and **146** are separate studies in scenes 02 and 03. Their camera origins are both (0, 0, 0) in independent coordinate systems. Do not use that coincidence to place a street on the map.
+In v84.1, **058** is in scene 01. **145** and **146** are separate studies in scenes 02 and 03. The two cameras sit at (0, 0, 3.35) and (0, 0, 2.60) m in their respective scenes. Those heights are local to the studies. Neither camera has a position on the town plan.
