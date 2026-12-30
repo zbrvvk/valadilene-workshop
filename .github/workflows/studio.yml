@@ -1,117 +1,65 @@
-name: Size the gallery for GitHub
+name: Survey community scene
 on:
   push:
     branches: ['studio/v84']
-    paths: ['.github/workflows/studio.yml']
+    paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
-  contents: write
+  contents: read
+  actions: read
 jobs:
-  preview:
-    if: github.repository == 'zbrvvk/valadilene-workshop' && github.ref == 'refs/heads/studio/v84'
+  plates:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        batch: ["cycles 900 1 101"]
+    if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 11
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 'b75c2e47d33bb74e3118b1a57c375cbdbfd48cf8'
           persist-credentials: false
-      - name: Produce smaller copies, preserving the original files
+      - name: Restore Blender archive and the unmodified model
+        uses: actions/cache@v4
+        with:
+          path: |
+            blender-4.3.2-linux-x64.tar.xz
+            Valadilene-LXXXIV-Community.blend
+          key: linux-blender432-v84-cb5f4f1b
+      - name: Fetch and verify the published community scene
         run: |
           set -euo pipefail
-          sudo apt-get -qq update
-          sudo apt-get -qq install imagemagick webp
-          mkdir sized
-          while read -r file width; do
-            name="$(basename "$file" .jpg)"
-            test -s "$file"
-            test ! -f "sized/$name.webp"
-            convert "$file" -strip -resize "${width}x>" "$RUNNER_TEMP/preview.png"
-            cwebp -quiet -q 88 -m 5 -sharp_yuv "$RUNNER_TEMP/preview.png" -o "sized/$name.webp"
-            old=$(stat -c %s "$file")
-            new=$(stat -c %s "sized/$name.webp")
-            echo "SIZE $name $old $new"
-            if (( new * 100 >= old * 80 )); then mv "sized/$name.webp" "$name.skipped"; fi
-          done <<'FILES'
-          docs/plates/street.jpg 1400
-          docs/plates/hotel.jpg 800
-          docs/plates/lobby.jpg 1400
-          docs/plates/bakery.jpg 800
-          docs/plates/canal.jpg 1400
-          docs/plates/station.jpg 1400
-          docs/plates/locomotive.jpg 1400
-          docs/plates/mechanism.jpg 800
-          docs/plates/compartment.jpg 1400
-          docs/plates/viaduct.jpg 1400
-          docs/plates/bridge-lanterns.jpg 1400
-          docs/plates/hotel-lanterns.jpg 1400
-          docs/plates/station-clock.jpg 1400
-          docs/plates/065.jpg 800
-          docs/plates/066.jpg 800
-          docs/plates/103.jpg 800
-          docs/plates/074.jpg 800
-          docs/plates/town-above.jpg 1400
-          docs/plates/viewport-rooftop.jpg 1400
-          docs/plates/viewport-067.jpg 1400
-          docs/plates/viewport-058.jpg 1400
-          docs/plates/viewport-176.jpg 1400
-          studies/street/before.jpg 800
-          studies/street/after.jpg 800
-          docs/plates/101.jpg 1400
-          docs/plates/platform.jpg 800
-          docs/plates/street-morning.jpg 1400
-          docs/plates/145.jpg 800
-          docs/plates/146.jpg 800
-          docs/plates/053.jpg 800
-          docs/plates/058.jpg 800
-          docs/plates/059.jpg 800
-          docs/plates/062.jpg 800
-          docs/plates/067.jpg 800
-          docs/plates/063.jpg 800
-          docs/plates/079.jpg 800
-          docs/plates/169.jpg 800
-          docs/plates/104.jpg 800
-          docs/plates/068.jpg 800
-          docs/plates/069.jpg 800
-          docs/plates/075.jpg 800
-          docs/plates/locomotive-side.jpg 1400
-          docs/plates/155.jpg 800
-          docs/plates/176.jpg 800
-          docs/plates/town-south.jpg 1400
-          docs/plates/courtyard.jpg 1400
-          docs/plates/town-plan.jpg 1400
-          docs/plates/viewport-plan.jpg 1400
-          docs/plates/viewport-bend.jpg 800
-          docs/plates/viewport-street.jpg 800
-          docs/plates/viewport-town.jpg 1400
-          docs/plates/viewport-factory.jpg 800
-          docs/plates/viewport-birds.jpg 800
-          docs/plates/viewport-053.jpg 1400
-          docs/plates/viewport-062.jpg 1400
-          docs/plates/viewport-065.jpg 1400
-          docs/plates/viewport-079.jpg 1400
-          docs/plates/viewport-103.jpg 1400
-          docs/plates/viewport-169.jpg 1400
-          docs/plates/viewport-101.jpg 1400
-          docs/plates/viewport-072.jpg 1400
-          docs/plates/viewport-074.jpg 1400
-          docs/plates/viewport-155.jpg 1400
-          docs/plates/camera-map.jpg 1400
-          FILES
-          for name in street hotel town-above viewport-rooftop; do
-            if [[ -s "sized/$name.webp" ]]; then
-              echo "PROOF $name $(convert "sized/$name.webp" -resize 660x660 -quality 91 jpg:- | base64 -w0)"
-            fi
-          done
-      - name: Save lightweight variants as unreferenced blobs
+          test -s Valadilene-LXXXIV-Community.blend || curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
+          sha256sum --check SHA256SUMS
+      - name: Verify Blender 4.3.2
+        run: |
+          set -euo pipefail
+          dir=https://download.blender.org/release/Blender4.3
+          f=blender-4.3.2-linux-x64.tar.xz
+          test -s "$f" || curl -fsSL --retry 2 -O "$dir/$f"
+          printf '%s  %s\n' 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6 "$f" | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/blender"
+          tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52682025052
+          name: city
+          github-token: ${{ github.token }}
+      - run: sha256sum --check v84.2.sha256
+      - name: Capture the Blender window or render the camera
         env:
-          GH_TOKEN: ${{ github.token }}
+          BATCH: ${{ matrix.batch }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
         run: |
           set -euo pipefail
-          for img in sized/*.webp; do
-            name="$(basename "$img")"
-            [[ "$name" =~ ^[a-z0-9-]+\.webp$ ]]
-            asset=$(base64 -w0 "$img" | jq -Rs '{encoding:"base64",content:.}' | gh api "repos/$GITHUB_REPOSITORY/git/blobs" --input - --jq .sha)
-            test "$asset" = "$(git hash-object "$img")"
-            echo "THUMB $name $asset $(stat -c %s "$img")"
-            sleep 1
-          done
+          read -ra args <<< "$BATCH"
+          if [[ "${args[0]}" = screen ]]; then
+            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
+            mkdir -p "$BLENDER_USER_CONFIG"
+            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/banks.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          else
+            blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/banks.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          fi
