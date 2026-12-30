@@ -27,8 +27,8 @@ def describe(scene, obj):
 def measure():
     views={}
     for scene in sorted(bpy.data.scenes,key=lambda x:x.name):
-        if scene.name in ('05 · Town plan', '06 · Factory and station'):
-            continue  # Linked inspection views have their own orthographic cameras.
+        if scene.name[:2] in ('05', '06', '07', '08', '09', '10'):
+            continue  # Keep the map and gallery cameras separate.
         bpy.context.window.scene=scene
         scene.frame_set(scene.frame_current)
         bpy.context.view_layer.update()
@@ -62,4 +62,4 @@ if __name__ == '__main__':
     poses = measure()
     expected = Path(__file__).resolve().parents[1] / 'docs' / 'cameras.json'
     compare(poses, json.loads(expected.read_text(encoding='utf8')), 'cameras')
-    print('All 60 reference camera poses match the v84.1 and v84.2 catalogue.')
+    print('All 60 reference camera poses match the v84.1–v84.3 catalogue.')

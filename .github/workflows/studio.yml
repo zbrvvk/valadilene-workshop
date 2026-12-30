@@ -15,7 +15,7 @@ jobs:
         batch: ["cycles 900 1 101"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 11
+    timeout-minutes: 21
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,18 +48,21 @@ jobs:
           name: city
           github-token: ${{ github.token }}
       - run: sha256sum --check v84.2.sha256
-      - name: Capture the Blender window or render the camera
-        env:
-          BATCH: ${{ matrix.batch }}
-          LIBGL_ALWAYS_SOFTWARE: "1"
+      - name: Generate the candidate and check the reopened file
         run: |
           set -euo pipefail
-          read -ra args <<< "$BATCH"
-          if [[ "${args[0]}" = screen ]]; then
-            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
-            mkdir -p "$BLENDER_USER_CONFIG"
-            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/slope.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          else
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/slope.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          fi
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/rebuild_gallery.py -- build
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.3.blend --python-exit-code 1 -P tools/rebuild_gallery.py -- check
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.3.blend --python-exit-code 1 -P tools/measure_cameras.py
+          sha256sum Valadilene-v84.3.blend | tee v84.3.sha256
+          stat -c "BYTES %s" Valadilene-v84.3.blend
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gallery
+          path: |
+            Valadilene-v84.3.blend
+            v84.3.sha256
+            v84.3-geometry.txt
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 0
