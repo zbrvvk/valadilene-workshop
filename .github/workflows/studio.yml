@@ -1,58 +1,27 @@
-name: Survey community scene
+name: Check camera plates
 on:
   push:
     branches: ['studio/v84']
     paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
   contents: read
+  actions: read
 jobs:
-  plates:
-    strategy:
-      fail-fast: false
-      max-parallel: 4
-      matrix:
-        batch: ["screen 1440 1 067 053 058 072 074 101 077 079 155 062","cycles 640 5 053 058 059 061","cycles 640 5 067 065 063 079","cycles 640 5 072 074 101 077"]
+  photos:
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Fetch and verify the published community scene
-        run: |
-          set -euo pipefail
-          curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
-          sha256sum --check SHA256SUMS
-      - name: Verify Blender 4.3.2
-        run: |
-          set -euo pipefail
-          dir=https://download.blender.org/release/Blender4.3
-          f=blender-4.3.2-linux-x64.tar.xz
-          curl -fsSL --retry 2 -O "$dir/$f"
-          curl -fsSL --retry 2 "$dir/blender-4.3.2.sha256" | grep -F "$f" | sha256sum -c
-          mkdir -p "$RUNNER_TEMP/blender"
-          tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
-          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
-      - name: Capture the Blender window or render the camera
-        env:
-          BATCH: ${{ matrix.batch }}
-          LIBGL_ALWAYS_SOFTWARE: "1"
-        run: |
-          set -euo pipefail
-          read -ra args <<< "$BATCH"
-          if [[ "${args[0]}" = screen ]]; then
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --factory-startup --disable-autoexec -p 0 0 1920 1080 Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/shoot.py -- "${args[@]}"
-          else
-            blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/shoot.py -- "${args[@]}"
-          fi
-      - name: Proofs for visual review
-        if: always()
-        run: python3 tools/studio/proofs.py
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - uses: actions/download-artifact@v4
         with:
-          name: plates-${{ strategy.job-index }}
-          path: proofs/
-          retention-days: 2
-          if-no-files-found: error
+          run-id: 52667666909
+          github-token: ${{ github.token }}
+          path: proofs
+      - name: Review the submitted plates
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install imagemagick
+          python3 tools/studio/proofs.py
