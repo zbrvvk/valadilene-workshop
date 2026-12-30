@@ -12,7 +12,13 @@ Walk towards the church, from left to right on the [full town plan](studies/rebu
 
 [![The view through the open gate and the same fountain seen from above](studies/rebuild/entry.webp)](studies/rebuild/README.md#inside-the-gate)
 
-Take [the path between the two lamps](studies/rebuild/064.webp) on the left of the fountain. The covered bridge leads to the works. In [the opening scene at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109), you can see this bridge from the street bridge. The mill wheel is on the left bank in that view. We are still checking the angle of the factory.
+Take [the path between the two lamps](studies/rebuild/064.webp) on the left of the fountain. The covered bridge leads to the works.
+
+## Two crossings
+
+[![From the street bridge, looking past the mill wheel towards the covered bridge in CI](studies/rebuild/crossings.webp)](studies/rebuild/crossings.webp)
+
+Look over the iron railing of the street bridge. The mill wheel stands on the left and the covered bridge crosses the water beyond it. [Both bridges appear together at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109). We are still checking the [factory windows as seen from Grand-Rue](studies/rebuild/README.md#two-windows-disagree).
 
 ## The station
 
