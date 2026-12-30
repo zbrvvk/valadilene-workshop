@@ -18,7 +18,7 @@ We use English for issue titles, documentation and review. Comments in any langu
 
 ## Suggest a change in Blender
 
-Start from [v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). Give the exact object name and the views affected. Describe the change in local coordinates and mention any AI assistance.
+Start from [v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1). Check the [download](docs/BUILD.md#verify-your-download). Use scene 01 for the town, 02 and 03 for the two street studies and 04 for camera 179. Give the exact object name and the views affected. Describe the change in local coordinates and mention any AI assistance.
 
 For a small move, select the object and check **Item → Transform → Location** before and after the edit. Record the difference along X, Y and Z in millimetres, relative to the object’s parent. At least one value must be nonzero. The limit is 500 mm in either direction per axis.
 
@@ -32,7 +32,7 @@ Use Python 3.11+ for the data checks. From the repository root, with the release
 
 ```sh
 python3 -I tools/check.py
-blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/preview.py -- proposals/my-fix.json trial.blend
+blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/preview.py -- proposals/my-fix.json trial.blend
 ```
 
 Run only reviewed tools from the trusted base branch. Never run a contributor’s script from a fork. The preview command writes a separate trial file and refuses to overwrite an existing one. It leaves the base model untouched and downloads nothing.

@@ -1,45 +1,67 @@
-name: Publish the verified Blender scene
+name: Survey community scene
 on:
   push:
     branches: ['studio/v84']
-    paths: ['.github/workflows/studio.yml']
+    paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
-  contents: write
+  contents: read
   actions: read
 jobs:
-  publish:
-    if: github.repository == 'zbrvvk/valadilene-workshop' && github.ref == 'refs/heads/studio/v84'
+  plates:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        batch: ["cycles 720 1 821"]
+    if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 50ef6d3ae4ff049e92489fb0aa7e080dd6cdb4ef
           persist-credentials: false
+      - name: Restore Blender archive and the unmodified model
+        uses: actions/cache@v4
+        with:
+          path: |
+            blender-4.3.2-linux-x64.tar.xz
+            Valadilene-LXXXIV-Community.blend
+          key: linux-blender432-v84-cb5f4f1b
+      - name: Fetch and verify the published community scene
+        run: |
+          set -euo pipefail
+          test -s Valadilene-LXXXIV-Community.blend || curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
+          sha256sum --check SHA256SUMS
+      - name: Verify Blender 4.3.2
+        run: |
+          set -euo pipefail
+          dir=https://download.blender.org/release/Blender4.3
+          f=blender-4.3.2-linux-x64.tar.xz
+          test -s "$f" || curl -fsSL --retry 2 -O "$dir/$f"
+          printf '%s  %s\n' 4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6 "$f" | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/blender"
+          tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
+          echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
       - uses: actions/download-artifact@v4
         with:
           run-id: 52674840151
           name: candidate
-          path: candidate
           github-token: ${{ github.token }}
-      - name: Verify the build against the main commit
-        run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "50ef6d3ae4ff049e92489fb0aa7e080dd6cdb4ef"
-          cmp candidate/v84.1.sha256 v84.1.sha256
-          cd candidate
-          test "$(stat -c %s Valadilene-v84.1.blend)" = "436946890"
-          sha256sum --check v84.1.sha256
-          echo 'e6a521d279bc2017828610104b661546eede67d4e36686b3f73e025181ddbca7  Valadilene-v84.1.blend' | sha256sum -c
-          test "$(cat v84-geometry.txt)" = "2df589ea9a448a7c4c97fc1897be167e3ba6ad7b3ec2ab7d58a15c5669a1c73b"
-      - name: Publish one new version with its checksum
+      - run: sha256sum --check v84.1.sha256
+      - name: Capture the Blender window or render the camera
         env:
-          GH_TOKEN: ${{ github.token }}
+          BATCH: ${{ matrix.batch }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
         run: |
           set -euo pipefail
-          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "50ef6d3ae4ff049e92489fb0aa7e080dd6cdb4ef"
-          test "$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v84.1" --jq 'map(select(.ref=="refs/tags/v84.1")) | length')" -eq 0
-          gh release create v84.1 candidate/Valadilene-v84.1.blend candidate/v84.1.sha256 \
-            --target 50ef6d3ae4ff049e92489fb0aa7e080dd6cdb4ef --repo "$GITHUB_REPOSITORY" \
-            --title 'Valadilène v84.1 · The covered bridge and the dam' --notes-file docs/RELEASE.md
-          gh release view v84.1 --repo "$GITHUB_REPOSITORY" --json url,tagName,isDraft,assets --jq '[.url, .tagName, .isDraft, (.assets[] | [.name, .size])] '
+          sudo apt-get -qq update
+          sudo apt-get -qq install imagemagick
+          read -ra args <<< "$BATCH"
+          if [[ "${args[0]}" = screen ]]; then
+            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
+            mkdir -p "$BLENDER_USER_CONFIG"
+            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/camera_data.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          else
+            blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/camera_data.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          fi

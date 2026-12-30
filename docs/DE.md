@@ -1,6 +1,6 @@
 # Valadilène
 
-[Galerie](GALLERY.md) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
+[Galerie](GALLERY.md) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 
 Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. **Das Modell ist noch ein grober Entwurf.** Hinter dem Herrenhaus führt der Weg durch eine Hecke und zwei Tannen. Zwei Straßenansichten konnten wir bisher nicht auf dem Stadtplan einordnen.
 
@@ -25,8 +25,8 @@ In der Version v84 führt der Weg hinter dem Herrenhaus durch eine Hecke und zwe
 
 ## Die Stadt in Blender öffnen
 
-1. Lade die **.blend**-Datei (377 MiB) aus [Version v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84) herunter. Die Archive unter „Source code“ enthalten Werkzeuge und Dokumentation.
-2. Öffne die Datei in Blender 4.3.2 mit deaktivierter automatischer Skriptausführung. Beginne an der gedeckten Brücke mit Kamera **067**.
+1. Lade die **.blend**-Datei (417 MiB) aus [Version v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1) herunter. Die Archive unter „Source code“ enthalten Werkzeuge und Dokumentation.
+2. Öffne die Datei in Blender 4.3.2 mit deaktivierter automatischer Skriptausführung. Beginne an der gedeckten Brücke mit Kamera **067**. Szene 01 zeigt die Stadt. Verwende Szene 02 für 145, Szene 03 für 146 und Szene 04 für 179 mit dem Bergrücken hinter der Kirche.
 3. Wähle im Outliner eine [nummerierte Kamera](VIEWS.md) aus. Bewege den Mauszeiger über die 3D-Ansicht und drücke **Strg + 0 auf dem Ziffernblock**. Mit **F12** renderst du das Bild.
 
 Die Hauptszene enthält 58 Kameras. Für [zwei Straßenansichten](https://github.com/zbrvvk/valadilene-workshop/issues/1) suchen wir noch den richtigen Platz. Lass die Sammlung 99 ausgeblendet und zeige jeweils nur eine Stellung des Tors an. Das Modell ist noch in Arbeit und hat keine spielbare Figur.

@@ -1,6 +1,6 @@
 # Valadilène
 
-[Galerie](GALLERY.md) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
+[Galerie](GALLERY.md) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.1/Valadilene-v84.1.blend)
 
 Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (2002). **La maquette est encore très sommaire.** Derrière le manoir, le sentier traverse une haie et deux sapins. Nous cherchons toujours où placer deux vues de la rue sur le plan.
 
@@ -25,8 +25,8 @@ Dans la maquette v84, le sentier derrière le manoir traverse une haie et deux s
 
 ## Ouvrir la maquette dans Blender
 
-1. Téléchargez le fichier **.blend** (377 Mio) de la [version v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). Les archives « Source code » contiennent les outils et la documentation.
-2. Ouvrez-le dans Blender 4.3.2 en désactivant l’exécution automatique des scripts. Commencez par le pont couvert, caméra **067**.
+1. Téléchargez le fichier **.blend** (417 Mio) de la [version v84.1](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1). Les archives « Source code » contiennent les outils et la documentation.
+2. Ouvrez-le dans Blender 4.3.2 en désactivant l’exécution automatique des scripts. Commencez par le pont couvert, caméra **067**. La scène 01 contient la ville. Ouvrez la scène 02 pour la vue 145, la scène 03 pour la vue 146 et la scène 04 pour la vue 179 avec la crête derrière l’église.
 3. Sélectionnez une [caméra numérotée](VIEWS.md) dans l’Outliner. Placez le pointeur dans la vue 3D et appuyez sur **Ctrl + 0 du pavé numérique**, puis sur **F12** pour lancer le rendu.
 
 La scène principale compte 58 caméras. [Deux vues de rue](https://github.com/zbrvvk/valadilene-workshop/issues/1) restent à situer. Gardez la collection 99 masquée et n’affichez qu’une position du portail à la fois. La maquette est en chantier et ne comporte pas de personnage jouable.

@@ -6,7 +6,7 @@
 
 [![Plan of v84 showing the forest path, gate and station](town.jpg)](town.jpg)
 
-We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The download still contains the original paths.
+We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The [v84.1 download](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.1) still contains the original paths.
 
 ## One town, three questions
 
@@ -84,9 +84,9 @@ The base geometry was projected along −Z onto a 10 cm grid in model coordinate
 Run this from the trusted workshop checkout with the release asset in the same directory.
 
 ```sh
-blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/route.py
+blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/route.py
 ```
 
 For each straight segment the script checks a 1.2 m wide box from Z = 0.20 to 2.10 m against camera-visible base mesh triangles in render-enabled collections, excluding atmospheric volumes. On v84, segment 6 runs through two conifers and five mesh objects forming a hedge. A hit calls for inspection. The test does not check ground support, slopes, joints swept during turns, modifiers or gameplay. A clear line is only one part of a walking route.
 
-[See how the trial detour clears the hedge](../studies/forest/README.md). The released scene remains unchanged.
+[See how the trial detour clears the hedge](../studies/forest/README.md). The trial detour is separate from the download.
