@@ -56,6 +56,15 @@ def create(town):
     assert len(members) > 2500
     for ob in sorted(members, key=lambda x: x.name):
         surfaces.objects.link(ob)
+        # Interpolating a shared normal across the edges of a rectangular
+        # ground slab creates artificial ridges, most visible from above.
+        if (ob.type == 'MESH' and ob.name.startswith(('Sol.', 'Canal • assise de prairie', 'Plateforme'))
+                and len(ob.data.vertices) == 8 and len(ob.data.polygons) == 12
+                and all(max(abs(n) for n in p.normal) > 0.99999 for p in ob.data.polygons)):
+            for p in ob.data.polygons:
+                p.use_smooth = False
+            ob.data.update()
+            print('LEVEL', ob.name)
         if all(not slot.material or not slot.material.node_tree or
                not any(n.type == 'OBJECT_INFO' and n.outputs['Color'].is_linked
                        for n in slot.material.node_tree.nodes) for slot in ob.material_slots):
@@ -86,13 +95,15 @@ def create(town):
         scene.render.filepath = '//renders/'
         scene.render.image_settings.file_format = 'PNG'
         shade = scene.display.shading
-        shade.light = 'FLAT'
+        shade.light = 'FLAT' if name.startswith('05') else 'STUDIO'
         shade.color_type = 'OBJECT'
         shade.single_color = (0.63, 0.59, 0.52)
         shade.show_cavity = True
         shade.cavity_type = 'BOTH'
         shade.cavity_ridge_factor = 1.15
-        shade.cavity_valley_factor = 1.7
+        shade.cavity_valley_factor = 1.45
+        shade.curvature_ridge_factor = 0.6
+        shade.curvature_valley_factor = 1.25
         scene.display.matcap_ssao_distance = 1.9
         scene.display.matcap_ssao_samples = 12
         shade.show_shadows = False
@@ -100,7 +111,7 @@ def create(town):
         scene.display.render_aa = 'FXAA'
         scene.view_settings.view_transform = 'Standard'
         scene.view_settings.look = 'None'
-        scene.view_settings.exposure = -0.22
+        scene.view_settings.exposure = -0.46 if name.startswith('05') else 0.37
         scene.view_settings.gamma = 1
         scene.view_layers[0].objects.active = camera
     check(town)
