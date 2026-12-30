@@ -1,54 +1,67 @@
-name: Release the verified Blender scene
+name: Prepare reviewed images
 on:
   push:
     branches: ['studio/v84']
-    paths: ['.github/workflows/studio.yml']
+    paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
   contents: write
   actions: read
 jobs:
-  publish:
-    runs-on: ubuntu-latest
-    timeout-minutes: 14
+  prepare:
     if: github.repository == 'zbrvvk/valadilene-workshop' && github.ref == 'refs/heads/studio/v84'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 'd70575c465fcf960c1a5564be5d192d41be380b3'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          run-id: 52682025052
-          name: city
+          run-id: 52681094835
           github-token: ${{ github.token }}
-          path: checked
-      - name: Verify the reviewed commit and model
+          path: capture/52681094835
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52681637609
+          github-token: ${{ github.token }}
+          path: capture/52681637609
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52682351432
+          github-token: ${{ github.token }}
+          path: capture/52682351432
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52682333379
+          github-token: ${{ github.token }}
+          path: capture/52682333379
+      - name: Prepare images without changing any refs
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "d70575c465fcf960c1a5564be5d192d41be380b3"
-          python3 -I tools/check.py
-          cmp v84.2.sha256 checked/v84.2.sha256
-          test "$(cat checked/v84.2-geometry.txt)" = "bd1df4941e9441afc3feccd32a8a1069ac07eb896c0b122f034417f5053a8627"
-          cd checked
-          test "$(stat -c %s Valadilene-v84.2.blend)" = "437086262"
-          printf '%s  %s\n' '9ca6a63470ebd10ca4c5c17e9c79eb076c5aeb95123f84139102f3bf675ac9df' 'Valadilene-v84.2.blend' | sha256sum -c
-          sha256sum --check v84.2.sha256
-      - name: Publish new immutable version files
+          sudo apt-get -qq update
+          sudo apt-get -qq install imagemagick librsvg2-bin
+          mkdir -p approved proofs
+          for f in capture/*/*/cycles*.jpg; do
+            name="$(basename "$f")"
+            [[ "$name" =~ ^cycles[0-9]{3}\.jpg$ ]]
+            cp "$f" "approved/${name#cycles}"
+          done
+          for k in rooftop plan street bend; do
+            f=(capture/*/*/"$k".png)
+            test -s "$f"
+            test "$(identify -format %wx%h "$f")" = 1920x1080
+            convert "$f" -strip -sampling-factor 4:4:4 -quality 94 "approved/viewport-$k.jpg"
+          done
+          identify approved/*.jpg
+          python3 tools/studio/proofs.py
+      - name: Store each reviewed image as a Git blob without a branch update
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          repo="$GITHUB_REPOSITORY"
-          for i in {1..32}; do
-            current=$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)
-            if [[ "$current" = "d70575c465fcf960c1a5564be5d192d41be380b3" ]]; then break; fi
-            test "$current" = "23911ac91cd1f62340f36232b8991764e551b99c"
-            sleep 7
+          for f in approved/*.jpg; do
+            [[ "$f" =~ ^approved/[a-z0-9-]+\.jpg$ ]]
+            actual=$(base64 -w0 "$f" | jq -Rs '{encoding:"base64",content:.}' | gh api "repos/$GITHUB_REPOSITORY/git/blobs" --input - --jq .sha)
+            test "$actual" = "$(git hash-object "$f")"
+            echo "ASSET $(basename "$f") $actual $(stat -c %s "$f")"
           done
-          test "$(gh api "repos/$repo/commits/main" --jq .sha)" = "d70575c465fcf960c1a5564be5d192d41be380b3"
-          test "$(gh api "repos/$repo/git/ref/heads/studio/v84" --jq .object.sha)" = "$GITHUB_SHA"
-          test "$(gh api "repos/$repo/git/matching-refs/tags/v84.2" --jq length)" = 0
-          gh release create v84.2 checked/Valadilene-v84.2.blend v84.2.sha256 \
-            --repo "$repo" --target "d70575c465fcf960c1a5564be5d192d41be380b3" --latest \
-            --title "Valadilène · v84.2 · The town from above" --notes-file docs/RELEASE.md
-          gh release view v84.2 --repo "$repo" --json tagName,isDraft,url,assets --jq '[.tagName,.isDraft,.url,(.assets[]|[.name,.size,.state])]'
