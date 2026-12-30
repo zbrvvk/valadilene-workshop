@@ -8,6 +8,26 @@ We’re piecing together Valadilène from Benoît Sokal’s *Syberia* (PC, 2002)
 
 **[Check the factory canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2)** · [Measure the crane footing](https://github.com/zbrvvk/valadilene-workshop/issues/3) · [Start with an agent](AGENTS.md)
 
+## Inside the model
+
+[![The factory bridge · cast iron and the rose window](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
+
+*[067](docs/VIEWS.md#cam-067) · The factory bridge · cast iron and the rose window*
+
+[![Main street · bakery and lamp posts](docs/plates/viewport-058.jpg)](docs/plates/viewport-058.jpg)
+
+*[058](docs/VIEWS.md#cam-058) · Main street · bakery and lamp posts*
+
+[![Canal · two bridges and the far stairs](docs/plates/viewport-101.jpg)](docs/plates/viewport-101.jpg)
+
+*[101](docs/VIEWS.md#cam-101) · Canal · two bridges and the far stairs*
+
+[![The locomotive under the footbridge](docs/plates/viewport-176.jpg)](docs/plates/viewport-176.jpg)
+
+*[176](docs/VIEWS.md#cam-176) · The locomotive under the footbridge*
+
+[See all 13 Blender views](docs/GALLERY.md) · [Compare the town with the map](docs/TOWN.md)
+
 ### Can you find the gate?
 
 In [this half-minute of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate beside a brick building. The view changes. She’s already on a bridge. A second bridge is just visible in the distance.
