@@ -1,0 +1,56 @@
+[
+  {
+    "issue": 1,
+    "place": "Street corners",
+    "views": [
+      "058",
+      "145",
+      "146"
+    ],
+    "question": "Which two fixed features, if any, put the street corners on the main street?",
+    "deliverable": "Name both details and their relative order. Keep the two separate scenes unplaced if the evidence is inconclusive."
+  },
+  {
+    "issue": 2,
+    "place": "Factory canopy",
+    "views": [
+      "065",
+      "066",
+      "067"
+    ],
+    "question": "Where does the canopy stop lining up with its supports?",
+    "deliverable": "Identify the edge and post, the clearest mismatch and a second view that would constrain a correction."
+  },
+  {
+    "issue": 3,
+    "place": "Crane footing",
+    "views": [
+      "079",
+      "169"
+    ],
+    "question": "Does the crane support touch the floor?",
+    "deliverable": "Compare both angles. Distinguish the shadow from the bottom edge. If measured in v84, give object names and the signed gap in millimetres."
+  },
+  {
+    "issue": 4,
+    "place": "Locomotive steps",
+    "views": [
+      "155",
+      "176",
+      "187"
+    ],
+    "question": "Is there an independent view of the rear steps?",
+    "deliverable": "Give a time and name a newly visible edge, or explain what hides it. Camera 187 shares 155's source. Check 176 for context only."
+  },
+  {
+    "issue": 5,
+    "place": "Forest gate",
+    "views": [
+      "101",
+      "087",
+      "179"
+    ],
+    "question": "What can we follow from the gate to the bridge when the view changes?",
+    "deliverable": "Check 01:14:31–01:15:01. Record a fixed landmark before and after the cut, a contradiction, or what remains hidden. Use 179 only to compare the church approach."
+  }
+]

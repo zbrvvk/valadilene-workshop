@@ -1,42 +1,73 @@
 # How does Valadilène fit together?
 
-[Full-size plan](town.jpg) · [Camera index](VIEWS.md) · [Back to the workshop](../README.md)
+[Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Full map](town.jpg)
 
-[Film](film/README.md) · [Gallery](GALLERY.md)
+**This is an early draft. We need help with two missing connections.** How does the forest gate lead to the bridge? Where does the manor garden meet the maze? The 2002 PC game cuts away at both places. A fixed landmark on either side of a cut could change where we put an entire street.
 
 [![Plan of v84 showing the forest path, gate and station](town.jpg)](town.jpg)
 
-The town plan comes from the public v84 Blender meshes. It shows how this model fits together today. Paths around a corner or beyond a camera cut can still be wrong. The 2002 PC game is our reference. No official plan is implied.
+We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The download still contains the original paths.
 
 ## One town, three questions
 
 | Mark | What to follow | What we still need |
 |---|---|---|
-| **A** | Street → bridge → forest steps | Where does the gate belong? Is there evidence for the proposed path behind the manor? [Compare the transitions](https://github.com/zbrvvk/valadilene-workshop/issues/5). |
-| **B** | Street → gate → fountain | Which exits are visible together? Check the gate in one state at a time. Avoid connecting paths through closed doors. |
-| **C** | Fountain → raised station forecourt → platform | Check the start and end of each flight of steps, including the turn at the top. A connected line in plan can hide a height difference. |
+| **A** | Street → forest gate → bridge → forest steps | Can you match a landmark across the cut? The route behind the manor is a guess. [Compare the transitions](https://github.com/zbrvvk/valadilene-workshop/issues/5). |
+| **B** | Street → factory gate → fountain | Which exits are visible together? Check one gate position at a time. |
+| **C** | Fountain → raised station forecourt → platform | Where does each flight of steps start and end? A continuous line on the map can hide a change in height. |
 
 ### Five ways out of the courtyard
 
-[See all five measured paths](../studies/fountain/README.md) · [План с размерами](../studies/fountain/fountain-ru.jpg)
+Start at [00:30:31 in Ravenlord’s PC Longplay 382](https://archive.org/details/PC_Longplay_382_Syberia?t=1831). We checked the order of the scenes against the walkthroughs by [MaGtRo](https://www.justadventure.com/walkthrough/syberia-1/) and [Jennifer Miller](https://www.justadventure.com/walkthrough/syberia-walkthrough-2/). Directions below are relative to the courtyard view. The camera changes when Kate leaves it.
 
-Start with the fountain at 00:30:31 in [Ravenlord’s PC longplay](https://archive.org/details/PC_Longplay_382_Syberia). Walkthroughs by [MaGtRo](https://www.justadventure.com/walkthrough/syberia-1/) and [Jennifer Miller](https://www.justadventure.com/walkthrough/syberia-walkthrough-2/) help identify the destinations. Treat directions relative to the screen carefully when the camera changes.
-
-| Destination | Nearby views | Follow the route |
+| Destination | Nearby views | What we can follow in the game |
 |---|---|---|
-| Main street | 061, 185, 186, 062 | Start outside the gate, go through the opening and check the central path. |
-| Factory | 065, 067, 066, 079 | Find the covered bridge and the entrance on the far bank. |
-| Loading area | 064, 063 | Locate the approach to the cylinder loading platform. Keep this branch separate from the factory entrance. |
-| Station | 072, 074, 098 | Locate the stairs, forecourt, hall and track level. |
-| Manor | 068, 069, 183, 184 | Check the approach and garden against the hedge maze and water. |
+| Main street | 061, 185, 186, 062 | The gate connects the courtyard and the street. The forest gate is a separate question. |
+| Factory | 065, 067, 066, 079 | The path leads to a covered bridge and the entrance on the far bank. |
+| Loading area | 064, 063 | The cylinder loading platform has its own approach, separate from the factory entrance. |
+| Station | 072, 074, 098 | Take the upper right branch to the steps and forecourt, then through the hall to the platform. |
+| Manor | 068, 069, 183, 184, 157 | The lower right branch leads to the manor. Kate goes around the building before entering the hedge maze. |
 
-These are groups of views to inspect. Number order does not imply a continuous take or a confirmed walkable connection. Street studies 145 and 146 live in separate Blender scenes and are omitted from the plan. [Help place them](https://github.com/zbrvvk/valadilene-workshop/issues/1).
+The game’s camera cuts leave the distances between these scenes uncertain. Compare [the five measured paths](../studies/fountain/README.md) with the sequence above. Views **145** and **146** still occupy separate Blender scenes. We have left them off the map. [Help place these street corners](https://github.com/zbrvvk/valadilene-workshop/issues/1).
 
-## What a useful contribution looks like
+## Two places to check without Blender
 
-Pick two places. State the edition, recording and time. Describe the last fixed feature seen before the camera changes and the first one seen after. If the camera only pans, say so. One observation can rule out an entire layout.
+### The forest gate and the bridge
 
-For example, in PC Longplay 382 the bakery, lamp, bench and roof all shift about 186 pixels to the right between 00:17:55 and 01:14:01 on the 800 × 600 recording. These frames extend the panorama. They provide no independent depth measurement. Players [reported a different street sequence on Switch](https://www.reddit.com/r/syberia/comments/107p2fs/). Please identify the version when reporting a missing area.
+| PC recording | What to look for |
+|---|---|
+| [01:14:31.5](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) | Find the gate up the steps beside the brick building with the curved roof. |
+| [01:14:49–01:14:51](https://archive.org/details/PC_Longplay_382_Syberia?t=4489) | The camera changes. Kate is already on the bridge. Look beyond its railing for a second bridge. |
+| [01:14:58–01:15:01](https://archive.org/details/PC_Longplay_382_Syberia?t=4498) | Kate crosses from right to left, reaches the steps and appears at the lookout after another cut. |
+
+The recording skips the link between gate and bridge. [A contributor spotted the second bridge](https://github.com/zbrvvk/valadilene-workshop/issues/5). Can you match the roofline, railings or direction of the stairs across the cut? Share two timestamps and what agrees or conflicts. If the view gives no way to tell, that helps too.
+
+### The manor garden and the maze
+
+Compare the garden at [00:58:37–00:58:47](https://archive.org/details/PC_Longplay_382_Syberia?t=3517) with the maze entrance at [00:58:59](https://archive.org/details/PC_Longplay_382_Syberia?t=3539). Can you find the same wall corner, lamp or end of a hedge in both views? We have yet to find a shared landmark. [Send an observation](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) with the edition, source and timestamps.
+
+### How to tell a pan from a second angle
+
+In the same 800 × 600 recording, the bakery, lamp, bench and roof all shift about 186 pixels to the right between [00:17:55](https://archive.org/details/PC_Longplay_382_Syberia?t=1075) and [01:14:01](https://archive.org/details/PC_Longplay_382_Syberia?t=4441). Together these frames extend the panorama. They give us no independent depth measurement. Players [reported a different street sequence on Switch](https://www.reddit.com/r/syberia/comments/107p2fs/), so please identify the edition.
+
+## Measurements from later trials
+
+We checked the geometry of the **v85 working copy** and a separate copy with measurement guides in Blender 4.3.2. These figures describe the model. The game gives us no scale for the missing connections.
+
+| Place | What we measured | What remains open |
+|---|---|---|
+| Forest path near the cemetery | The bounding boxes of two path meshes overlap by **0.365 m** along the X axis. | The actual space to walk through, and whether the gate belongs here at all. |
+| Manor garden to maze | About **34 m** separate these areas in the working scene. | The game establishes their order. We still need a shared landmark before moving either area. This is separate from the [13.95 m gap between paving ends on the way to the manor](../studies/fountain/README.md#the-missing-link). |
+| Station approach | Where `Allée.021` meets the station steps, the two bounding boxes overlap by **2.115 × 0.548 m** in plan. A stair mesh spans the local rise of roughly **0.77 m**. | To check the turn at the top, compare [072](VIEWS.md#cam-072) with [074](VIEWS.md#cam-074). Overlapping boxes alone cannot show whether someone could walk this route. |
+
+<details>
+<summary>Check the 0.365 m calculation</summary>
+
+In world coordinates, the X limits of `Allée.005` were 51.740–54.260 m. Those of `Cimetière • allées | Gres` were 53.895–87.006 m. The common interval runs from 53.895 to 54.260 m. Subtracting gives **0.365 m**.
+
+To compare your own copy, record the version and the minimum and maximum world X coordinates of the vertices of each mesh. Subtract the larger minimum from the smaller maximum. The result describes only the projected bounding boxes. To check the surface itself, inspect the path edges and heights where they meet. No path was widened in this trial.
+
+</details>
 
 ## How the map was made
 
@@ -55,20 +86,3 @@ blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blen
 For each straight segment the script checks a 1.2 m wide box from Z = 0.20 to 2.10 m against camera-visible base mesh triangles in render-enabled collections, excluding atmospheric volumes. On v84, segment 6 runs through two conifers and five mesh objects forming a hedge. A hit calls for inspection. The test does not check ground support, slopes, joints swept during turns, modifiers or gameplay. A clear line is only one part of a walking route.
 
 [See how the trial detour clears the hedge](../studies/forest/README.md). The released scene remains unchanged.
-
-<details>
-<summary>Other languages</summary>
-
-[Français](FR.md) · [Русский](RU.md)
-
-## По-русски
-
-[Откройте план города](town-ru.jpg). Буква **A** отмечает тропу за усадьбой. В модели кусты и две ели мешают пройти к лесной лестнице. Остаётся выяснить, где именно в игре находится калитка. **B** отмечает путь от ворот к фонтану, а **C** — подъём к вокзалу.
-
-От фонтана можно вернуться на улицу, пойти на фабрику, к погрузочной площадке, на вокзал или к усадьбе. Нам важно, чтобы эти пять путей сходились в одной сцене. Для начала достаточно указать время в прохождении и один ориентир до и после смены камеры. [Обсудить путь в лес](https://github.com/zbrvvk/valadilene-workshop/issues/5).
-
-## En français
-
-Depuis la fontaine, on peut rejoindre la rue, l’usine, le poste de chargement, la gare ou le manoir. Nous cherchons à situer ces cinq chemins dans une seule maquette. **A** indique le sentier derrière le manoir, **B** le passage du portail à la fontaine et **C** la montée vers la gare. La position de la grille du bois reste à vérifier. [Indiquez un repère et le moment où il apparaît](https://github.com/zbrvvk/valadilene-workshop/issues/5). Une observation en français suffit.
-
-</details>

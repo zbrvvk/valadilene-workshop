@@ -1,6 +1,8 @@
 # Can we leave the trees where they are?
 
-[Показать до и после по-русски](Passage-RU.jpg) · [Town plan](../../docs/TOWN.md) · [Help locate the gate](https://github.com/zbrvvk/valadilene-workshop/issues/5)
+[Compare the paths](Passage-EN.jpg) · [Town plan](../../docs/TOWN.md) · [Help locate the gate](https://github.com/zbrvvk/valadilene-workshop/issues/5)
+
+The [game skips the approach to the bridge](../../docs/TOWN.md#the-forest-gate-and-the-bridge). Can you spot the same landmark on both sides of that cut? We need help deciding whether to keep this route at all.
 
 ![Measured sections through the garden and two test paths](Passage-EN.jpg)
 
@@ -25,11 +27,3 @@ blender -b --factory-startup --disable-autoexec trial.blend --python-exit-code 1
 ```
 
 On v84 the first test reports seven hits on segment 6. On the trial, the last test reports zero hits over ten segments. The [baseline](../../routes/forest.json) and [detour](detour.json) are separate lines matched to their respective models.
-
-## Как устроен обход
-
-В исходной модели дорожка пересекала посадки. Когда мы передвинули деревья, вид на сад изменился. Во втором варианте мы оставили их на месте, провели дорожку за кустами и укоротили нижние ветки одной ели со стороны тропы. Проход проверен до нижней ступени. По какому берегу идёт Кейт в игре и где находится калитка, пока выясняем.
-
-## À vérifier
-
-Le détour derrière le manoir laisse un passage libre jusqu’au pied des marches dans la maquette. Reste à vérifier si la grille mène bien à cet endroit dans le jeu de 2002. Un repère de chaque côté du pont nous aiderait à situer le sentier.

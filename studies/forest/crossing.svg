@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="738" viewBox="0 0 1040 738" role="img" aria-labelledby="title desc">
+<title id="title">Where line A begins in Valadilène</title>
+<desc id="desc">Coordinates in Blender metres. The near bridge deck spans x 27.22 to 40.78, the stair mesh lies below y minus 10.87 and the far rail below minus 24.89. The test begins at 53, minus 7 and runs towards positive Y. No gate location is inferred.</desc>
+<defs>
+  <pattern id="grid" patternUnits="userSpaceOnUse" x="38" y="232" width="75" height="75">
+    <path d="M75 0H0V75" fill="none" stroke="#a5a491" stroke-width="1.3"/>
+  </pattern>
+  <pattern id="hatch" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(32)">
+    <path d="M0 0V7" stroke="#46625d" stroke-width="2"/>
+  </pattern>
+</defs>
+<rect width="1040" height="738" fill="#ede9d9"/>
+<g fill="#203d3d" font-family="Georgia,serif">
+  <path d="M20 20H1020V718H20Z M25 25H1015V713H25Z" fill="none" stroke="#646858"/>
+  <rect x="70" y="82" width="520" height="596" fill="url(#grid)" stroke="#a09c86"/>
+  <text x="70" y="61" font-size="21" letter-spacing="3">VALADILÈNE  /  THE TWO BRIDGES</text>
+  <g font-family="monospace" font-size="14">
+    <text x="112" y="699" text-anchor="middle">25</text><text x="263" y="699" text-anchor="middle">35</text><text x="413" y="699" text-anchor="middle">45</text><text x="563" y="699" text-anchor="middle">55</text>
+    <text x="59" y="237" text-anchor="end">0</text><text x="62" y="387" text-anchor="end">−10</text><text x="62" y="537" text-anchor="end">−20</text>
+    <text x="46" y="112">+Y</text>
+  </g>
+  <path d="M70 232H590" stroke="#646858" stroke-width="1.2"/>
+  <g fill="#b9cbbf" stroke="#264b49" stroke-width="2">
+    <rect x="146.3" y="324.4" width="203.4" height="60.9"/>
+    <rect x="394.84" y="395.10" width="89.90" height="38.24"/>
+    <rect x="144.92" y="605.50" width="206.10" height="36.36"/>
+  </g>
+  <path d="M146.3 324.4h203.4v60.9H146.3Z M394.84 395.1h89.90v38.24h-89.90Z M144.92 605.5h206.1v36.36h-206.1Z" fill="url(#hatch)"/>
+  <g font-size="20">
+    <text x="146" y="312">1  ·  Bridge deck</text>
+    <text x="390" y="462">2  ·  Stairs</text>
+    <text x="145" y="593">3  ·  Far railing</text>
+    <text x="103" y="130">Camera 101</text>
+  </g>
+  <circle cx="166" cy="156.5" r="6"/>
+  <path d="M166 156.5L224 264" stroke="#203d3d" stroke-width="2" stroke-dasharray="4 5"/>
+  <path d="M224 264l-12-10 11-6Z"/>
+  <path d="M533 337V94" stroke="#98452b" stroke-width="5" stroke-dasharray="10 6"/>
+  <path d="M524 104l9-18 9 18Z" fill="#98452b"/>
+  <circle cx="533" cy="337" r="8" fill="#98452b"/>
+  <g fill="#873922">
+    <text x="510" y="161" text-anchor="end" font-size="21">Line A</text>
+    <text x="548" y="365" text-anchor="end" font-size="18">(53, −7)</text>
+  </g>
+  <path d="M405 632H555M405 624v16m75-16v16m75-16v16" fill="none" stroke="#203d3d" stroke-width="2"/>
+  <text x="480" y="620" text-anchor="middle" font-size="17">10 m</text>
+  <rect x="615" y="42" width="383" height="654" fill="#193739"/>
+  <g fill="#f1e7cc">
+    <text x="645" y="88" font-family="monospace" font-size="16" letter-spacing="2" fill="#e1bf80">SURVEY  05    /    v84</text>
+    <path d="M645 108H966M645 575H966" stroke="#ad9464"/>
+    <text x="645" y="157" font-size="33">Where the test</text>
+    <text x="645" y="196" font-size="33">actually starts</text>
+    <g font-size="21">
+      <text x="645" y="250">The path behind the manor</text>
+      <text x="645" y="280">starts beyond the crossing.</text>
+      <text x="645" y="310">It misses all three outlines.</text>
+      <text x="645" y="368">The stairs in view 101 and</text>
+      <text x="645" y="398">the forest steps at the end</text>
+      <text x="645" y="428">of line A are different locations.</text>
+      <text x="645" y="486" fill="#e1bf80">The gate is still unplaced.</text>
+      <text x="645" y="516">Look for a shared landmark</text>
+      <text x="645" y="546">at the cut near 01:14:49.</text>
+    </g>
+    <g font-size="16" font-family="monospace">
+      <text x="645" y="618">Hatching = mesh bounds</text>
+      <text x="645" y="644">Dashed red = test line</text>
+      <text x="645" y="670">5 m grid · +Y up · +X right</text>
+    </g>
+  </g>
+</g>
+</svg>

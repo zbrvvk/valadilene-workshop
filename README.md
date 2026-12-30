@@ -1,41 +1,30 @@
-[![Valadilène. A clockwork train crosses the viaduct at dusk. Open the film.](docs/film/cover.jpg)](docs/film/README.md)
+# Valadilène in Blender
 
-<p align="center"><b><a href="https://github.com/zbrvvk/valadilene-workshop/raw/refs/heads/main/docs/film/Valadilene.mp4">Download film · 1:26</a></b>　 · 　<a href="docs/GALLERY.md">Gallery</a>　 · 　<a href="docs/TOWN.md">Town plan</a>　 · 　<a href="https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend">Blender file</a></p>
+[![The iron canopy of the Voralberg bridge, looking towards the rose window](docs/plates/067.jpg)](docs/GALLERY.md)
 
-*Someone has left a cup of coffee on the train.*
+**[Download the Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**　·　[Town map](docs/TOWN.md)　·　[Gallery](docs/GALLERY.md)　·　[60 cameras](docs/VIEWS.md)
 
-The street is still wet. A coat hangs by the empty hotel desk. Beyond the trees, you can just make out the name on the iron bridge.
+We’re piecing together Valadilène from Benoît Sokal’s *Syberia* (PC, 2002) in one editable Blender scene. **The town is still very rough, and we need help.** One path runs into a hedge. Two street corners still live in separate scenes. When the game cuts to a new angle, a familiar window or a bend in a railing can tell us where two streets belong.
 
-[![Moving view through the iron arches of the Voralberg factory bridge. Open the film and its notes.](docs/film/tour.webp)](docs/film/README.md)
+**[Check the factory canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2)** · [Measure the crane footing](https://github.com/zbrvvk/valadilene-workshop/issues/3) · [Start with an agent](AGENTS.md)
 
-We’re rebuilding Valadilène from Benoît Sokal’s *Syberia* (2002) in Blender. In the game the camera cuts away just as you turn a corner. Here you can look back.
+### Can you find the gate?
 
-### A question at the water’s edge
+In [this half-minute of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate beside a brick building. The view changes. She’s already on a bridge. A second bridge is just visible in the distance.
 
-Where was the gate to the woods? In the [PC playthrough](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), watch the railings between **1:14:31 and 1:15:01**. Can you spot the same landmark on both sides of the cut?
+Can you spot something that stays in view on both sides of the cut? [Leave the two times and the detail in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5). Any language is welcome. You can help without opening Blender.
 
-[Leave a timestamp and a landmark in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5). Any language is welcome. [Our first path](studies/forest/README.md) went through a hedge. A detour just 88 cm longer clears the trees in our model. The gate is still a mystery.
+[![Download the editable v84 model](docs/plates/ticket.png)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
 
-[![Workshop ticket. Download the editable Blender scene, v84, 377 MiB.](docs/film/ticket.png)](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
+Open **Valadilene-LXXXIV-Community.blend** in Blender 4.3.2 with auto-run disabled. Start at the covered bridge, camera **067**. Select a camera in the Outliner and press **Ctrl + Numpad 0** over the viewport to look through it. Keep collection 99 hidden.
 
-Open [release v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84) in **Blender 4.3.2** with automatic script execution disabled. Start at the covered bridge, camera **067**, or [follow the five paths from the fountain](studies/fountain/README.md).
-
-<details>
-<summary>How to change the view</summary>
-
-Choose a [numbered camera](docs/VIEWS.md) in the Outliner. With the pointer over the 3D view, press **Ctrl + Numpad 0**, then **F12** to render. Keep collection 99 hidden and use one gate state at a time.
-
-The main scene has 58 cameras. [Two street views](https://github.com/zbrvvk/valadilene-workshop/issues/1) still need a place in town. The scene has no playable character. The source archives contain tools and notes. Download the **.blend** asset for the model.
-
-</details>
-
-[Contribute](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
+[Trace the five paths](studies/fountain/README.md) · [Contribute](CONTRIBUTING.md) · [Report a detail](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) · [Build checks](docs/BUILD.md) · [Rights and credits](RIGHTS.md)
 
 <details>
 <summary>Other languages</summary>
 
-[Français](docs/FR.md) · [Русский](docs/RU.md)
+[Deutsch](docs/DE.md) · [Français](docs/FR.md) · [Русский](docs/RU.md)
 
 </details>
 
-Independent, non-commercial fan project with AI-assisted modelling and review. No permission or endorsement from Microids. No open licence is granted for the designs or reconstruction. Please share links and timestamps only, without game assets or personal data.
+Independent, non-commercial fan study made with AI assistance. No endorsement from Microids. Please share links and timestamps only, without game assets or personal data.
