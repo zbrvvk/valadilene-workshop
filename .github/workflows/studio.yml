@@ -11,7 +11,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        batch: ["screen 1440 1 067 053 058 072 074 101 077 079 155 062 065 063","cycles 736 12 103 104 169 176 155 156","cycles 736 12 179 075 078 087 089 091","cycles 736 12 068 069 062 168 109 105"]
+        batch: ["cycles 736 12 103 104 169 176 155 156"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -19,18 +19,25 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Restore Blender archive and the unmodified model
+        uses: actions/cache@v4
+        with:
+          path: |
+            blender-4.3.2-linux-x64.tar.xz
+            Valadilene-LXXXIV-Community.blend
+          key: linux-blender432-v84-cb5f4f1b
       - name: Fetch and verify the published community scene
         run: |
           set -euo pipefail
-          curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
+          test -s Valadilene-LXXXIV-Community.blend || curl -fsSL --retry 2 -O https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend
           sha256sum --check SHA256SUMS
       - name: Verify Blender 4.3.2
         run: |
           set -euo pipefail
           dir=https://download.blender.org/release/Blender4.3
           f=blender-4.3.2-linux-x64.tar.xz
-          curl -fsSL --retry 2 -O "$dir/$f"
-          curl -fsSL --retry 2 "$dir/blender-4.3.2.sha256" | grep -F "$f" | sha256sum -c
+          test -s "$f" || curl -fsSL --retry 2 -O "$dir/$f"
+          curl -fsSL --retry 2 "$dir/blender-4.3.2.sha256" | grep -F "$f" | tee /dev/stderr | sha256sum -c
           mkdir -p "$RUNNER_TEMP/blender"
           tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
