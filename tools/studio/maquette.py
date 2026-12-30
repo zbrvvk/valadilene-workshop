@@ -141,7 +141,7 @@ def clay(name,color,rough=0.88,metal=0.0):
 bone=clay('Ivory',(0.75,0.68,0.54))
 woods=clay('Forest',(0.23,0.29,0.27))
 canal=clay('Water',(0.085,0.17,0.2),0.32,0.11)
-earth=clay('Land',(0.46,0.44,0.34))
+earth=clay('Land',(0.41,0.445,0.38))
 rail=clay('Metal',(0.35,0.27,0.18),0.53,0.24)
 for o in s.objects:
     if o.type=='LIGHT' and o!=sun:
@@ -160,7 +160,7 @@ for o in s.objects:
             mat=canal
         if any(t in orig for t in ('toled','tôle','zinc','plomb','bronze','acier','cuivre','черепица','кровл','крыша','fonte')):
             mat=rail
-        if int(views[0])>=860:
+        if 860<=int(views[0])<870:
             mat=bone if mat!=canal else canal
         m.link='OBJECT'
         m.material=mat
@@ -196,6 +196,18 @@ pose('855','067',(3,24,2),(-0.67,1,-1.07),50,199)
 pose('856','067',(0,28,2),(-0.48,1,-1.04),50,185)
 pose('857','067',(0,28,2),(-0.96,1,-0.65),50,149)
 pose('858','067',(2,28,2),(0.06,1,-2.62),50,208)
+for a in s.objects:
+    if a.type!='MESH' or a.hide_render: continue
+    pts=[a.matrix_world@Vector(v) for v in a.bound_box]
+    lo,hi=[Vector(fn(row) for row in zip(*pts)) for fn in (min,max)]
+    if (-0.12 < hi.z < 1 and (hi.x-lo.x)*(hi.y-lo.y)>20 and hi.x>-25 and lo.x<30 and hi.y>14 and lo.y<50):
+        print('PLANE',a.name,tuple(round(q,2) for q in lo),tuple(round(q,2) for q in hi),[m.name for m in a.material_slots][:3])
+        if hi.z<0.015 and not any(m.material==canal for m in a.material_slots):
+            for m in a.material_slots:
+                m.link='OBJECT'
+                m.material=earth
+pose('871','067',(3,24,2),(-0.67,1,-1.07),50,199)
+pose('872','067',(2,28,2),(0.06,1,-2.62),50,208)
 for k in views:
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
