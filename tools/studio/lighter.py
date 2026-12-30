@@ -9,11 +9,26 @@ PLATES = (
 )
 
 
+def visible_geometry(town):
+    # Workbench draws the Cycles fog volumes as opaque prisms in F12 renders.
+    # Link just the visible surface objects into the inspection scenes.
+    return {obj for obj in town.view_layers[0].objects
+            if obj.type in ('MESH', 'CURVE', 'FONT', 'SURFACE')
+            and obj.display_type not in ('WIRE', 'BOUNDS')
+            and not obj.hide_render and not obj.hide_viewport and obj.visible_camera}
+
+
 def create(town):
     assert town.name.startswith('01 ') and len(bpy.data.scenes) == 4
+    surfaces = bpy.data.collections.new('Map · Shared town surfaces')
+    members = visible_geometry(town)
+    assert len(members) > 2500
+    for ob in sorted(members, key=lambda x: x.name):
+        surfaces.objects.link(ob)
+    print('LINKED', len(members))
     for name, title, focus, direction, width, x, y in PLATES:
-        scene = town.copy()
-        scene.name = name
+        scene = bpy.data.scenes.new(name)
+        scene.collection.children.link(surfaces)
         assert scene.name == name and title not in bpy.data.objects
         camera = bpy.data.objects.new(title, bpy.data.cameras.new(title))
         scene.collection.objects.link(camera)
@@ -69,8 +84,8 @@ def check(town):
         assert camera.data.ortho_scale == width and camera.data.sensor_fit == 'HORIZONTAL'
         assert (camera.matrix_basis.translation + Vector(direction).normalized()*190 - Vector(focus)).length < 0.00005
         assert camera.name not in town.objects
-        assert set(scene.objects) == set(town.objects) | {camera}
-        assert set(scene.view_layers[0].objects) == set(town.view_layers[0].objects) | {camera}
+        assert set(scene.objects) == visible_geometry(town) | {camera}
+        assert set(scene.view_layers[0].objects) == visible_geometry(town) | {camera}
         assert (scene.render.resolution_x, scene.render.resolution_y) == (x, y)
         assert scene.render.engine == 'BLENDER_WORKBENCH' and not scene.render.use_compositing
         if name.startswith('05'):

@@ -12,10 +12,10 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        batch: ["cycles 2304 64 903","cycles 2208 68 906","cycles 1792 64 907"]
+        batch: ["cycles 1088 15 146"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,10 +44,10 @@ jobs:
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
       - uses: actions/download-artifact@v4
         with:
-          run-id: 52680720881
-          name: city
+          run-id: 52674840151
+          name: candidate
           github-token: ${{ github.token }}
-      - run: sha256sum --check v84.2.sha256
+      - run: sha256sum --check v84.1.sha256
       - name: Capture the Blender window or render the camera
         env:
           BATCH: ${{ matrix.batch }}
@@ -59,9 +59,9 @@ jobs:
             export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
             mkdir -p "$BLENDER_USER_CONFIG"
             blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/matched.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/mapmini.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
           else
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/matched.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/mapmini.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
           fi
       - name: Proofs for visual review
         if: always()
