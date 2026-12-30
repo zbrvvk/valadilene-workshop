@@ -4,10 +4,12 @@ from pathlib import Path
 out=Path('proofs').resolve()
 out.mkdir(exist_ok=True)
 mode, side, quality, *views = sys.argv[sys.argv.index('--')+1:]
-prefix={'145':'02 ', '146':'03 '}.get(views[0],'01 ')
+prefix={'145':'02 ', '146':'03 '}[views[0]]
 s=next(x for x in bpy.data.scenes if x.name.startswith(prefix))
-print('SETTINGS',s.render.engine,s.camera,s.view_settings.view_transform,s.use_nodes,s.render.resolution_x,s.render.resolution_y,s.camera.data.type)
 s.render.engine='CYCLES'
+s.frame_set(s.frame_current)
+import runpy
+runpy.run_path(str(Path(__file__).with_name('streets.py')))['finish_street'](s)
 bpy.context.window.scene=s
 cams={o.name[:3]:o for o in s.objects if o.type=='CAMERA'}
 s.render.resolution_percentage=100
