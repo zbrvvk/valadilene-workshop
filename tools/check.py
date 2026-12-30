@@ -99,7 +99,7 @@ if __name__=='__main__':
                  'docs/TOWN.md', 'docs/VIEWS.md',
                  'studies/forest/README.md', 'studies/forest/CROSSING.md', 'studies/crane/README.md',
                  'studies/fountain/README.md', 'studies/rail/README.md',
-                 'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md',
+                 'docs/BUILD.md', 'docs/ANGLES.md', 'docs/RELEASE.md', 'RIGHTS.md',
                  'studies/canopy/README.md', 'studies/street/README.md'):
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)

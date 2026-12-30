@@ -18,6 +18,8 @@ python3 -I tools/check.py
 - [#2 Canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) and [#3 Crane](https://github.com/zbrvvk/valadilene-workshop/issues/3) need support positions checked from two angles.
 - [#4 Rear steps](https://github.com/zbrvvk/valadilene-workshop/issues/4) needs an independent timestamp for camera 187. The [platform stairs](studies/rail/README.md) belong to the footbridge. A camera with `time: null` has no verified source link. Never copy a timestamp from its context view.
 
+[Five gallery views](docs/ANGLES.md) have reproducible lighting and lens settings. Four use temporary camera positions. Only the numbered views belong in a placement check.
+
 ## Keep the evidence traceable
 
 1. Use [the camera index](docs/VIEWS.md). Its timestamps refer to Ravenlord’s PC Longplay 382. An exact match identifies a reference frame only. Record remaster and VR evidence separately. If you cannot see a source, say so.

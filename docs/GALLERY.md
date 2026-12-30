@@ -1,6 +1,6 @@
 # Inside Valadilène
 
-[Download v84.2](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
+[Download v84.2](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) · [Town plan](TOWN.md) · [Workshop](../README.md) · [Render five of these views](ANGLES.md)
 
 [Earlier renders](#from-the-bakery-to-the-viaduct) · [Familiar angles](#back-to-the-bridge) · [Station and hotel](#the-station-clock) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 

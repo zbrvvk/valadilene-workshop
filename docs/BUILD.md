@@ -1,6 +1,6 @@
 # Checking the Blender scene
 
-[Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md)
+[Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
 ## v84.2 · The town from above
 
