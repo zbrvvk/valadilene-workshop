@@ -80,6 +80,49 @@ pose('811','067',(3,31,2),(-0.67,1,-1.07),50,142)
 pose('812','067',(-7,26,3),(-0.43,1,-0.80),50,106)
 pose('813','067',(-10,26,4),(-0.73,1,-0.69),50,80)
 pose('814','067',(3,26,3),(0.15,1,-1.36),50,160)
+s.render.use_compositing=False
+for o in s.objects:
+    if o.type=='MESH' and o.display_type=='WIRE':
+        if int(views[0])>=840:
+            o.hide_render=True
+        else:
+            for m in o.data.materials:
+                if not m or not m.node_tree: continue
+                nt=m.node_tree
+                for n in list(nt.nodes):
+                    if n.type=='PRINCIPLED_VOLUME':
+                        density=n.inputs['Density']
+                        factor=0.28
+                        if density.is_linked:
+                            src=density.links[0].from_socket
+                            scale=nt.nodes.new('ShaderNodeMath')
+                            scale.operation='MULTIPLY'
+                            scale.inputs[1].default_value=factor
+                            nt.links.new(src,scale.inputs[0])
+                            nt.links.new(scale.outputs[0],density)
+                        else:
+                            density.default_value*=factor
+if int(views[0])>=840:
+    sun.rotation_euler=Vector((0.6,0.82,-0.83)).to_track_quat('-Z','Y').to_euler()
+    sun.data.energy=3
+    sun.data.angle=0.09
+    s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=1.02
+else:
+    sun.rotation_euler=Vector((-1,0.43,-0.62)).to_track_quat('-Z','Y').to_euler()
+    sun.data.energy=3.5
+    sun.data.angle=0.075
+    s.world.node_tree.nodes['Background'].inputs['Strength'].default_value=0.96
+pose('821','058',(-50.3,-6.12,1.53),(pi/2+0.032,0,-pi/2+0.072),30.7)
+pose('822','058',(-46.4,-5.27,1.54),(pi/2+0.035,0,-pi/2+0.073),27)
+pose('823','058',(-48.3,-5.6,1.58),(pi/2+0.042,0,-pi/2+0.088),32)
+pose('824','067',(-20.5,20.75,1.58),(pi/2+0.046,0,1.173),32)
+pose('825','072',(44.51,25.44,2.77),(pi/2+0.064,0,0.733),39)
+pose('826','101',(28.45,5.25,4.14),(1.282,0,-2.62),28)
+pose('827','067',(-20.35,20.55,1.62),(pi/2+0.051,0,1.191),38)
+pose('841','067',(3,31,2),(-0.67,1,-1.07),50,142)
+pose('842','067',(-7,26,3),(-0.43,1,-0.80),50,106)
+pose('843','067',(-10,26,4),(-0.73,1,-0.69),50,80)
+pose('844','067',(3,26,3),(0.15,1,-1.36),50,160)
 for k in views:
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
