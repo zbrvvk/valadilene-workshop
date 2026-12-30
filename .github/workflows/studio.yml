@@ -12,10 +12,10 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        batch: ["cycles 1088 12 873 874 875"]
+        batch: ["cycles 1920 56 067","cycles 1920 48 065","cycles 1600 48 109 110","cycles 1440 32 090 149","screen 1920 1 067"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 28
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,7 +44,7 @@ jobs:
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
       - uses: actions/download-artifact@v4
         with:
-          run-id: 52672053384
+          run-id: 52674840151
           name: candidate
           github-token: ${{ github.token }}
       - run: sha256sum --check v84.1.sha256
@@ -61,9 +61,9 @@ jobs:
             export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
             mkdir -p "$BLENDER_USER_CONFIG"
             blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/maquette.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/rcshoot.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
           else
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/maquette.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+            blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/rcshoot.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
           fi
       - name: Proofs for visual review
         if: always()
