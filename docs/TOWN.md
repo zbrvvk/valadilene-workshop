@@ -8,11 +8,11 @@
 
 We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). The measurements from later trials appear separately below. The [v84.2 download](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84.2) still contains the original paths.
 
-[![Across the roofs towards the rose window and the station](plates/town-south.jpg)](plates/town-south.jpg)
+[![Across the roofs towards the rose window and the station](previews/town-south.webp)](plates/town-south.jpg)
 
 *Looking across the street towards the factory and the railway in v84.1. This clay view helps locate buildings. Use the plan above for distances. [Higher view](GALLERY.md#from-above) · [Find a camera](VIEWS.md).*
 
-[![The entire town seen from directly above in scene 05 of Blender](plates/viewport-plan.jpg)](plates/viewport-plan.jpg)
+[![The entire town seen from directly above in scene 05 of Blender](previews/viewport-plan.webp)](plates/viewport-plan.jpg)
 
 *Select **05 · Town plan** in the [Blender file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to inspect the buildings. Scene [06](plates/viewport-rooftop.jpg) looks across the same roofs.*
 
@@ -20,7 +20,7 @@ We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene
 
 In Blender choose **05 · Town plan** from the scene selector at the top right. **06 · Factory and station** looks across the roofs. Press **Numpad 0** if you have left the camera view. Both scenes share the town meshes with scene 01. Moving a building changes it in every linked scene. The two cameras use the same framing as our clay pictures. The working views use Workbench. They omit the fog volumes and some grass and ground detail.
 
-[![Nineteen camera positions and viewing directions on the town model](plates/camera-map.jpg)](plates/camera-map.jpg)
+[![Nineteen camera positions and viewing directions on the town model](previews/camera-map.webp)](plates/camera-map.jpg)
 
 The dots mark the cameras. The gold arrows point towards the centre of each frame. A marker on a roof can represent a camera inside the building below. The station is at the top, the hotel at the lower left. **Choose a number** to see the matching time in the PC recording.
 
