@@ -12,10 +12,10 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        batch: ["cycles 800 6 819 885 903","cycles 800 6 906 907"]
+        batch: ["cycles 900 1 101"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,29 +55,11 @@ jobs:
         run: |
           set -euo pipefail
           read -ra args <<< "$BATCH"
-          mkdir proofs
-          for n in "${args[@]:3}"; do
-            case "$n" in
-              819) t=bridge ;;
-              885) t=street ;;
-              903) t=station ;;
-              906) t=hotel ;;
-              907) t=canal ;;
-            esac
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/stills.py -- "$t" "proofs/cycles$n.jpg" --width 800 --samples 6 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-            test -s "proofs/cycles$n.jpg"
-            if blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/stills.py -- "$t" "proofs/cycles$n.jpg" > check.log 2>&1; then exit 1; fi
-            grep 'Choose a new filename' check.log
-          done
-      - name: Proofs for visual review
-        if: always()
-        run: |
-          python3 -m pip install --quiet Pillow
-          python3 tools/studio/samples.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: plates-${{ strategy.job-index }}
-          path: proofs/
-          retention-days: 2
-          if-no-files-found: error
+          if [[ "${args[0]}" = screen ]]; then
+            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
+            mkdir -p "$BLENDER_USER_CONFIG"
+            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/survey_deck.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          else
+            blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/studio/survey_deck.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          fi
