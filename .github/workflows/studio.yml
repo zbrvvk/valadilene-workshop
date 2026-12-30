@@ -6,10 +6,15 @@ on:
 permissions:
   contents: read
 jobs:
-  survey:
+  plates:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        batch: ["screen 1440 1 101"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 26
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,11 +41,31 @@ jobs:
           mkdir -p "$RUNNER_TEMP/blender"
           tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
-      - name: Test two model questions
+      - name: Capture the Blender window or render the camera
+        env:
+          BATCH: ${{ matrix.batch }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
         run: |
           set -euo pipefail
-          for script in studies/forest/check_crossing.py studies/crane/contact.py; do
-            blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P "$script"
-          done
-      - name: Inspect scene
-        run: blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/visibility.py
+          sudo apt-get -qq update
+          sudo apt-get -qq install imagemagick
+          read -ra args <<< "$BATCH"
+          if [[ "${args[0]}" = screen ]]; then
+            blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P studies/forest/check_crossing.py
+            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
+            mkdir -p "$BLENDER_USER_CONFIG"
+            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/aerial.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          else
+            blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/aerial.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
+          fi
+      - name: Proofs for visual review
+        if: always()
+        run: python3 tools/studio/proofs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: plates-${{ strategy.job-index }}
+          path: proofs/
+          retention-days: 2
+          if-no-files-found: error

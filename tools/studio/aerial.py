@@ -14,12 +14,12 @@ space.shading.light='STUDIO'
 space.shading.color_type='SINGLE'
 space.shading.single_color=(0.68,0.64,0.56)
 space.shading.show_cavity=True
-space.shading.cavity_type='BOTH'
+space.shading.cavity_type='CURVATURE'
 space.shading.curvature_ridge_factor=1.1
 space.shading.curvature_valley_factor=1.45
-space.shading.show_shadows=True
+space.shading.show_shadows=False
 space.shading.shadow_intensity=0.36
-space.shading.show_object_outline=False
+space.shading.show_object_outline=True
 space.overlay.show_overlays=False
 space.show_region_ui=False
 space.show_region_toolbar=True
@@ -29,7 +29,7 @@ space.lens=50
 for o in bpy.context.selected_objects:
     o.select_set(False)
 for c in s.objects:
-    if 'Brume' in c.name and c.type=='MESH':
+    if ('Brume' in c.name or 'Гребень за колокольней' in c.name) and c.type=='MESH':
         c.hide_set(True)
 def shoot():
     for k,target,direction,distance in [
@@ -44,6 +44,8 @@ def shoot():
         ('station',(23,62,4),(0.5,1,-0.80),46),
         ('church',(61,8,2),(-0.42,1,-1),55)
     ]:
+        if k not in ('plain','town','high','factory','square','canal'):
+            continue
         rv.view_perspective='ORTHO'
         rv.view_rotation=Vector(direction).to_track_quat('-Z','Y')
         rv.view_location=Vector(target)
