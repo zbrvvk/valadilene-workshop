@@ -6,10 +6,15 @@ on:
 permissions:
   contents: read
 jobs:
-  survey:
+  plates:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        batch: ["screen 1440 1 067 053 058 072 074 101 077 079 155 062","cycles 640 5 053 058 059 061","cycles 640 5 067 065 063 079","cycles 640 5 072 074 101 077"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,5 +34,25 @@ jobs:
           mkdir -p "$RUNNER_TEMP/blender"
           tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
-      - name: Inspect scene
-        run: blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/survey.py
+      - name: Capture the Blender window or render the camera
+        env:
+          BATCH: ${{ matrix.batch }}
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        run: |
+          set -euo pipefail
+          read -ra args <<< "$BATCH"
+          if [[ "${args[0]}" = screen ]]; then
+            xvfb-run -a -s "-screen 0 1920x1080x24" blender --factory-startup --disable-autoexec -p 0 0 1920 1080 Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/shoot.py -- "${args[@]}"
+          else
+            blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/shoot.py -- "${args[@]}"
+          fi
+      - name: Proofs for visual review
+        if: always()
+        run: python3 tools/studio/proofs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: plates-${{ strategy.job-index }}
+          path: proofs/
+          retention-days: 2
+          if-no-files-found: error
