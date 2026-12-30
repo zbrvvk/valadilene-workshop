@@ -2,21 +2,38 @@
 
 [Download v84](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
-## From the bakery to the waiting train
+[Earlier renders](#from-the-bakery-to-the-viaduct) · [Blender windows](#inside-the-blender-scene)
 
-Six earlier Blender renders from our XXVI scene. Lighting, framing and some objects differ from the current download.
+## From the bakery to the viaduct
+
+Twelve views from our earlier XXVI Blender scene, at 1440 × 810. The public town has changed since then. These images show lighting and framing we want to keep. They include separate studies such as the train on the viaduct.
 
 [![The wet cobbles of the main street looking past the bakery](plates/street.jpg)](plates/street.jpg)
 
-[![Bakery windows and shutters in the morning light](plates/bakery.jpg)](plates/bakery.jpg)
-
-[![Twin lamps and the mechanical porter above the Grand Hôtel entrance](plates/hotel.jpg)](plates/hotel.jpg)
+<p align="center">
+<a href="plates/bakery.jpg"><img src="plates/bakery.jpg" width="49%" alt="Bakery windows and shutters in the morning light"></a>
+<a href="plates/hotel.jpg"><img src="plates/hotel.jpg" width="49%" alt="Twin lamps and the mechanical porter above the Grand Hôtel entrance"></a>
+</p>
 
 [![The bell, letter rack and staircase at the Grand Hôtel](plates/lobby.jpg)](plates/lobby.jpg)
 
+<p align="center">
+<a href="plates/canal.jpg"><img src="plates/canal.jpg" width="49%" alt="Iron bridges over the canal"></a>
+<a href="plates/bridge.jpg"><img src="plates/bridge.jpg" width="49%" alt="The covered bridge into the factory"></a>
+</p>
+
+[![The glass station facade behind the tree](plates/station.jpg)](plates/station.jpg)
+
 [![The clockwork locomotive under the station roof](plates/locomotive.jpg)](plates/locomotive.jpg)
 
+<p align="center">
+<a href="plates/platform.jpg"><img src="plates/platform.jpg" width="49%" alt="The opposite platform"></a>
+<a href="plates/mechanism.jpg"><img src="plates/mechanism.jpg" width="49%" alt="The winding wheel and lever"></a>
+</p>
+
 [![A cup of coffee by the blue chair in the carriage](plates/compartment.jpg)](plates/compartment.jpg)
+
+[![The train crossing the viaduct](plates/viaduct.jpg)](plates/viaduct.jpg)
 
 ## Inside the Blender scene
 

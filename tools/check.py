@@ -68,7 +68,10 @@ if __name__=='__main__':
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)
                 and doc.stat().st_size < 256000, f'Check page {page}')
-        for ref in re.findall(r'\]\(([^\s)]+)\)', doc.read_text(encoding='utf8')):
+        source = doc.read_text(encoding='utf8')
+        links = re.findall(r'\]\(([^\s)]+)\)', source)
+        links.extend(re.findall(r'(?:href|src)="([^"]+)"', source))
+        for ref in links:
             path = ref.split('#', 1)[0]
             if not path or path.startswith(('https://', 'http://')):
                 continue

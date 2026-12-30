@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**　·　[Town map](docs/TOWN.md)　·　[Gallery](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 377 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**　·　[Town map](docs/TOWN.md)　·　[All 25 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -11,14 +11,23 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 <a href="docs/plates/lobby.jpg"><img src="docs/plates/lobby.jpg" width="49%" alt="The bell, letter rack and staircase at the Grand Hôtel"></a>
 </p>
 
+<p align="center">
+<a href="docs/plates/canal.jpg"><img src="docs/plates/canal.jpg" width="49%" alt="Iron bridges over the canal"></a>
+<a href="docs/plates/bridge.jpg"><img src="docs/plates/bridge.jpg" width="49%" alt="The covered bridge into the factory"></a>
+</p>
+
+[![The glass station facade behind the tree](docs/plates/station.jpg)](docs/plates/station.jpg)
+
 [![The clockwork locomotive under the station roof](docs/plates/locomotive.jpg)](docs/plates/locomotive.jpg)
 
 <p align="center">
-<a href="docs/plates/bakery.jpg"><img src="docs/plates/bakery.jpg" width="49%" alt="Bakery windows and shutters in the morning light"></a>
+<a href="docs/plates/mechanism.jpg"><img src="docs/plates/mechanism.jpg" width="49%" alt="The winding wheel and lever"></a>
 <a href="docs/plates/compartment.jpg"><img src="docs/plates/compartment.jpg" width="49%" alt="A cup of coffee by the blue chair in the carriage"></a>
 </p>
 
-*The main street, Grand Hôtel and railway. These are earlier lighting studies of our model. The public scene has changed since then.*
+[![The train crossing the viaduct](docs/plates/viaduct.jpg)](docs/plates/viaduct.jpg)
+
+*Earlier Blender renders from our XXVI scene. Some shots, including the viaduct, belong to the earlier study. [See the full set](docs/GALLERY.md).*
 
 ## Inside the model
 
