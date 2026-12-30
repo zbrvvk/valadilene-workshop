@@ -94,6 +94,14 @@ if __name__ == '__main__':
     approach.check()
     import verge
     verge.check()
+    import gable, gallery, turn, rear_turn, station, entrance, check_station
+    gallery.check()
+    gable.check()
+    turn.check()
+    rear_turn.check()
+    station.check()
+    entrance.check()
+    check_station.check()
     lampside.check()
     shop_clean.check()
     junction.check()

@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · From the fountain to the platform
+
+In [XCVIII](../studies/rebuild/README.md), the station path now passes the last kerb, climbs eight steps and goes through the open doors. Reopening the workshop file and the public rebuild gave the same 22,977 surface checks and 6,462 clearance checks. We also reopened the side path at the manor and the underground crypt passage. A new street camera looks back at the projecting gable of the hotel wing.
+
 ## 30 December 2026 · The road to the church
 
 In [XCVII](../studies/rebuild/README.md) the road beyond the bridge meets the hillside path. The church, graveyard, outer gate and crypt moved together with twelve cameras. Back at the hotel, 988 sandstone setts fill the transition to the narrower road. The checks found 4,398 rigid placements in the workshop copy and 4,386 in the public rebuild. The underground passage still needs work.

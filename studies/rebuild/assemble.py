@@ -222,6 +222,12 @@ def assemble(output, manifest):
     edits.update(junction.build())
     import apron
     edits.update(apron.build())
+    import gable, station, entrance, turn, rear_turn
+    edits.update(gable.build(reserve))
+    edits.update(station.build())
+    edits.update(entrance.build(reserve))
+    edits.update(turn.build(reserve))
+    edits.update(rear_turn.build(reserve))
     end_pier()
     extend()
     bpy.context.view_layer.update()
@@ -237,7 +243,7 @@ def assemble(output, manifest):
     observations.build(town)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'XCVII · Gate south of the road. Church climb east of the bridge. Test layout.'
+    town['street_layout'] = 'XCVIII · Gate south of the road. Church climb east of the bridge. Test layout.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
     for s in bpy.data.scenes:

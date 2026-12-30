@@ -4,13 +4,20 @@
 
 ![Blender plan of the road, gateway, courtyard the two crossings and the climb to the church](avenue.webp)
 
+## XCVIII · Four blocked or missing connections
+
+- **The station.** The [forecourt at 1:42:43](https://archive.org/details/PC_Longplay_382_Syberia?t=6163) leads to an [open doorway at 1:42:57](https://archive.org/details/PC_Longplay_382_Syberia?t=6177). A piece of kerb projected 36 cm above our path, and the doors were shut. We [refitted the junction](station.py) and [opened the leaves](entrance.py), keeping the original meshes in reserve. The opening is visible in the reference. The 90° swing is our estimate. [The path check](check_station.py) follows two approaches, eight steps and a 1.20 m opening onto the platform.
+- **The manor.** Follow [the right side of the house at 58:43](https://archive.org/details/PC_Longplay_382_Syberia?t=3523). Our boundary wall ran straight across the route. We [shortened one return](turn.py), laid 375 stones and [rejoined the rear walk](rear_turn.py). The maze still needs another common landmark. The manor doors stay closed.
+- **The crypt.** A slab of earth blocked the passage after the stairs. We removed the material below the existing lintel. The [underground check](gallery.py) found at least 2.07 m of headroom along the sampled lines.
+- **The hotel wing.** [At 1:55](https://archive.org/details/PC_Longplay_382_Syberia?t=115) and [17:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1041) the end wall curves out above a narrow arch. Two high windows and a pitched roof give this corner a distinctive outline. We replaced the missing [gable](gable.py) on the existing footprint. Its roof pitch and hidden faces remain provisional.
+
 ## XCVII · The climb beyond the bridge
 
 Our earlier road took a shortcut to the church while the foot of the climb ended in a field. Follow [the far end of the bridge](https://archive.org/details/PC_Longplay_382_Syberia?t=5209), [the climb](https://archive.org/details/PC_Longplay_382_Syberia?t=5227), [the church gate](https://archive.org/details/PC_Longplay_382_Syberia?t=5237) and [the steps inside](https://archive.org/details/PC_Longplay_382_Syberia?t=5249). The views establish an order. We cannot measure the turns between them.
 
 In [this layout](approach.py), the church, crypt, cemetery and twelve cameras turn together through a quarter turn. The bridge stays put. The road now meets the curved ascent in 179. The model rises about 3 m before dropping to the gate. The compass bearing and this change in height are working assumptions.
 
-After reopening both builds we sampled five tracks from the bridge to the gate, up the front steps and through the cemetery to the crypt entrance. The check covers 12,555 surface points. It ends at the entrance. In the underground gallery a ground slab still crosses the stairs.
+After reopening both builds we sampled five tracks from the bridge to the gate, up the front steps and through the cemetery to the crypt entrance. The check covers 12,555 surface points. It ends at the entrance. The gallery beyond has its own test in XCVIII.
 
 On the town side, the [north kerb and street](junction.py) and [south pavement](apron.py) now narrow together. A lamp opposite the bakery had only a crown. We [recovered its post](lampside.py) and [removed two unused uprights](shop_clean.py) from the hotel forecourt. The original fragments remain in the model studies.
 
@@ -40,7 +47,7 @@ The camera looking back from across the bridge shows the two arched windows agai
 
 [Compare the PC view at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The render above is from XCVI. In XCV we set the hotel back 2.75 m, fitted the end pier to the right bank and checked [the approach at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) again. Both lamps now fit in 173. We kept its lens and shift, and changed the camera position and aim.
 
-The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [nine additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
+The long bakery shot 058 has a 24.15 m near clip. It cannot tell us what lies between the camera and the shop. For an unobstructed check, use **08 · Grand-Rue**. Its [ten additional cameras](observations.py) stand in the actual street with near clips of 25 mm. They have no PC view numbers.
 
 ### How the model changed
 
@@ -77,7 +84,7 @@ blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/reb
 
 Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch and **08** for the street-level views. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,386 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,355 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Historical placement trial
 

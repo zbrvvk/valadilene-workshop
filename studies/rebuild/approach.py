@@ -17,7 +17,7 @@ TURN = Matrix(((0, 1, 0, ORIGIN[0]), (-1, 0, 0, ORIGIN[1]),
                (0, 0, 1, 0), (0, 0, 0, 1)))
 CAMERAS = ('060', '075', '076', '077', '078', '105',
            '152', '153', '163', '164', '175', '179')
-SLOTS = ((106.76, 112.86, -1.916, .204), (114.04, 122.87, -5.18, 3.47))
+SLOTS = ((106.76, 114.04, -1.914, .206), (114.04, 122.87, -5.18, 3.47))
 RANGE = 44.
 GRADE = -.0505
 RAMP = 'East approach · sill'
@@ -103,8 +103,10 @@ def _ground(objs):
         changed.add(obj.name)
     a, b, c, d = SLOTS[0]
     e, f, g, h = SLOTS[1]
+    # The gallery continues beneath Couverture galerie up to the rotunda.
+    assert b == e
     rectangles = [(23.37, a, -21.4, 16), (a, b, -21.4, c), (a, b, d, 16),
-                  (b, e, -21.4, 16), (e, f, -21.4, g), (e, f, h, 16),
+                  (e, f, -21.4, g), (e, f, h, 16),
                   (f, 101+RANGE, -21.4, 16)]
     assert abs(sum((b-a)*(d-c) for a,b,c,d in rectangles+list(SLOTS))
                - (101+RANGE-23.37)*37.4) < 1e-6

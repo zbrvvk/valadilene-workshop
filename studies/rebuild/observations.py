@@ -12,6 +12,7 @@ LOOKS = (
     ('Between the bridge and the climb', (24.6,-8.19,1.8), (55,-9,3.8), 34),
     ('Back towards the gate', (-14,-37.68,1.72), (-14,-16.4,1.83), 32),
     ('Factory path from the fountain', (-11.84,-40.4,1.68), (7,-38.25,2.49), 26),
+    ('The projecting gable', (-14.44,-15.12,1.64), (-3.8,3.96,3.42), 35),
 )
 
 
