@@ -169,6 +169,16 @@ python3 studies/rebuild/build.py Valadilene-v84.2.blend crossing.blend
 
 [The builder](build.py) checks the input checksum, builds a temporary model, opens it again and runs the placement and surface checks. It writes the result to a new file. Allow about 1 GB of additional disk space. If Blender is outside your PATH, append `--blender "/path/to/blender"`.
 
+### Label the plan
+
+In scene **05 · Town plan**, render the active camera at 100% and save the full 2600 × 2880 image as `plan.png`. Keep the original camera and frame. Run the following from the repository root.
+
+```sh
+python3 studies/rebuild/plan.py plan.png Valadilene.svg
+```
+
+The [14 landmarks](plan.py) are specified in model metres. The script places their labels over the rendered town and embeds the unchanged PNG in the SVG. The view crops the outer margin at the same scale as the [published plan](overview.webp). The numbers describe this Blender layout. Actual street lengths are estimates.
+
 ### Run the checks individually
 
 Use fresh output names when running the stages separately.
