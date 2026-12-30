@@ -1,6 +1,6 @@
 # Attribution and rights enquiries
 
-[Workshop](README.md) · [Film and rendering notes](docs/film/README.md) · [Gallery](docs/GALLERY.md)
+[Workshop](README.md) · [Gallery](docs/GALLERY.md)
 
 Syberia (2002) · Benoît Sokal · Microids. This is an independent fan study. The 2002 game is the primary visual reference. The 2025 remaster and VR edition are separate interpretations.
 

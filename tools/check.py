@@ -60,9 +60,10 @@ if __name__=='__main__':
     print('Route checks passed. Visual review is separate.')
 
     # Local links only. Never request a remote resource from a contribution.
-    for page in ('README.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
-                 'docs/film/README.md', 'docs/TOWN.md', 'docs/VIEWS.md',
-                 'studies/fountain/README.md'):
+    for page in ('README.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
+                 'docs/TOWN.md', 'docs/VIEWS.md',
+                 'studies/forest/README.md', 'studies/fountain/README.md',
+                 'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md'):
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)
                 and doc.stat().st_size < 256000, f'Check page {page}')
@@ -73,13 +74,18 @@ if __name__=='__main__':
             asset = (doc.parent / path).resolve()
             require(asset.is_relative_to(ROOT) and asset.is_file() and asset.stat().st_size,
                     f'Missing local link in {page}: {ref}')
+    # Each camera entry must identify its source time and be reachable by its ID.
+    index = (ROOT / 'docs/VIEWS.md').read_text(encoding='utf8')
+    for view, data in VIEWS.items():
+        anchor = f'<a name="cam-{view}"></a>'
+        require(index.count(anchor) == 1, f'Check camera anchor {view}')
+        row = index.split(anchor, 1)[1].split('\n', 1)[0]
+        stamp = data['time']
+        h, m, s = map(int, stamp.split(':'))
+        seconds = h * 3600 + m * 60 + s
+        require(f'[{stamp}](https://archive.org/details/PC_Longplay_382_Syberia?t={seconds})' in row,
+                f'Check recording time for camera {view}')
     gallery = (ROOT / 'docs/GALLERY.md').read_text(encoding='utf8')
-    for view in re.findall(r'\(film/(\d{3})\.jpg\)', gallery):
+    for view in re.findall(r'\(plates/(\d{3})\.jpg\)', gallery):
         require(view in VIEWS, f'Unknown gallery view {view}')
-    for name, offset, signature in [('Valadilene.mp4', 4, b'ftyp'), ('tour.webp', 8, b'WEBP')]:
-        asset = ROOT / 'docs/film' / name
-        require(asset.resolve().is_relative_to(ROOT) and asset.is_file(), f'Missing {name}')
-        with asset.open('rb') as stream:
-            stream.seek(offset)
-            require(stream.read(4) == signature, f'Check media format for {name}')
-    print('Workshop links and media headers passed.')
+    print('Workshop links and camera references passed.')

@@ -1,37 +1,120 @@
-[![Валадилена. Посмотреть короткий фильм о городе](film/cover.jpg)](film/README.md)
-
-**[Фильм · 1:26](film/README.md) · [Галерея](GALLERY.md) · [Карта](town-ru.jpg) · [Скачать](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
-
-[English](../README.md) · [Français](FR.md)
-
 # Валадилена
 
-У скамейки уже видно водяное колесо. Ещё несколько шагов, и на арке моста можно прочесть фамилию Форальбергов.
+[Галерея](GALLERY.md) · [Карта города](town-ru.jpg) · [Модель для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
 
-Мы собираем город из первой «Сибири» Бенуа Сокаля (2002) в единую трёхмерную сцену. В игре при смене ракурса часть пути остаётся за кадром. В модели можно повернуть камеру и проверить, сходятся ли дорожки у фонтана и куда ведёт лестница.
+Мы собираем город из первой «Сибири» Бенуа Сокаля (2002) в Blender. **Пока это ранний, сырой макет.** На тропе за усадьбой мешают пройти кусты и две ели. Два поворота улицы мы до сих пор не смогли разместить на карте.
 
-[![Аллея от фонтана к фабрике](film/065-sm.jpg)](film/065.jpg)
+Нам нужна помощь. Если помните дорогу к лесу, попробуйте найти деталь, которую видно и до, и после смены камеры. Для этого хватит полминуты прохождения.
 
-*065 · Аллея к фабрике. [Все пять направлений от фонтана](../studies/fountain/fountain-ru.jpg).*
+## Где калитка в лес?
 
-## Где стояла калитка?
+[Посмотрите полминуты прохождения на ПК](https://archive.org/details/PC_Longplay_382_Syberia?t=4471). В **01:14:31** видна калитка у кирпичного дома. Около **01:14:49** камера меняется, и в **01:14:51** Кейт уже на мосту. Вдали виден ещё один мост.
 
-Сначала наша тропа за усадьбой упиралась в живую изгородь. В пробной версии хватило [лишних 88 сантиметров пути](../studies/forest/Passage-RU.jpg), чтобы обогнуть деревья. Где в игре стоит калитка, мы ещё выясняем.
+Можно ли разглядеть один и тот же ориентир с улицы и с моста? [Расскажите, что заметили](https://github.com/zbrvvk/valadilene-workshop/issues/5). Достаточно времени и одной детали. В мастерской мы общаемся по-английски. Писать можно на любом языке, а короткая строка по-английски поможет другим найти ваше наблюдение.
 
-Посмотрите [полминуты прохождения](https://archive.org/details/PC_Longplay_382_Syberia?t=4471) с **01:14:31 до 01:15:01**. С какой стороны моста калитка? [Напишите, что заметили](https://github.com/zbrvvk/valadilene-workshop/issues/5). Хватит отметки времени и одного ориентира. Blender для этого не нужен.
+<details>
+<summary>Как читать карту города и планы дорожек</summary>
 
-[![Арка у входа на вокзал](film/074-sm.jpg)](film/074.jpg)
+На [карте города](town-ru.jpg) буква **A** отмечает пробный путь за усадьбой, **B** — проход от ворот к фонтану, **C** — подъём к вокзалу. На виде сверху перепад высоты легко пропустить.
 
-*074 · Вокзал. [В галерее есть и вид с перрона](GALLERY.md#the-station).*
+[Как обойти изгородь](../studies/forest/Passage-RU.jpg). В модели v84 дорожка пересекала кусты и две ели. Когда мы сдвинули деревья, изменился вид из сада. В следующем опыте оставили стволы на месте, провели дорожку за кустами и укоротили нижние ветки одной ели со стороны тропы. Путь до нижней ступени стал длиннее на 88 см. Где в игре расположена калитка, мы ещё выясняем.
 
-## Как открыть город
+[Пять дорог от фонтана](../studies/fountain/fountain-ru.jpg) ведут на улицу, к фабрике, к погрузочной площадке, на вокзал и к усадьбе. В пробной модели между концами мощения на пути к усадьбе 13,95 м. Земля под ними есть, но прямая задевает изгородь. К механизму погрузки проходит полоса шириной 80 см. К дверям фабрики ведёт другой мост. Точки съёмки и пути на плане отмечены отдельно.
+
+[Разбор карты](TOWN.md) · [Опыт с дорожкой](../studies/forest/README.md) · [Замеры у фонтана](../studies/fountain/README.md)
+
+</details>
+
+## Открыть город в Blender
 
 1. В [релизе v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84) скачайте файл **.blend** (377 МиБ). В архивах Source code лежат инструменты и документация.
-2. Откройте файл в Blender 4.3.2 с выключенным автозапуском скриптов. Начните с камеры **067** у крытого моста.
-3. Выберите [номер камеры](VIEWS.md) в Outliner, наведите курсор на область 3D-вида и нажмите **Ctrl + Numpad 0**. Для рендера нажмите **F12**.
+2. Откройте файл в Blender 4.3.2 с выключенным автозапуском скриптов. Начните с камеры **067** на крытом мосту.
+3. Выберите камеру в Outliner, наведите курсор на область 3D-вида и нажмите **Ctrl + Numpad 0**. Для рендера нажмите **F12**.
 
-В общей сцене 58 камер. Два вида улицы пока вынесены отдельно. Оставьте коллекцию 99 скрытой и включайте только одно положение ворот за раз. Город ещё строится, игрового управления нет.
+В основной сцене 58 камер. [Два поворота улицы](https://github.com/zbrvvk/valadilene-workshop/issues/1) пока вынесены в отдельные сцены. Оставьте коллекцию 99 скрытой и включайте только одно положение ворот за раз. Город ещё строится, игрового управления нет.
 
-[Как предложить правку](../CONTRIBUTING.md#по-русски) · [Проверки сборки](BUILD.md) · [Авторы и права](../RIGHTS.md)
+<details>
+<summary>Указатель всех 60 камер и время в прохождении</summary>
 
-Независимый некоммерческий фанатский проект. В моделировании и проверках участвует ИИ. Разрешение Microids не получено. Открытой лицензии на облик города и модель нет. В обсуждениях оставляйте ссылки и время без игровых материалов и личных данных.
+Номер ведёт в [общий указатель](VIEWS.md), время — к нужному моменту в [прохождении Ravenlord](https://archive.org/details/PC_Longplay_382_Syberia). Для 57 видов контрольные суммы исходных изображений совпали с архивом прохождения. Это подтверждает выбор кадра. Точность самой модели проверяем отдельно. Для 053 и 067 время примерное, у 187 и 155 один исходный кадр. Подложек в файле модели нет.
+
+| Камера | Вид | Время | Привязка |
+|---|---|---|---|
+| [053](VIEWS.md#cam-053) | Гостиница | [00:17:09](https://archive.org/details/PC_Longplay_382_Syberia?t=1029) | примерно |
+| [058](VIEWS.md#cam-058) | Главная улица | [00:17:55](https://archive.org/details/PC_Longplay_382_Syberia?t=1075) | точно |
+| [059](VIEWS.md#cam-059) | Нотариус | [00:18:57](https://archive.org/details/PC_Longplay_382_Syberia?t=1137) | точно |
+| [060](VIEWS.md#cam-060) | Церковная ограда | [01:27:25](https://archive.org/details/PC_Longplay_382_Syberia?t=5245) | точно |
+| [061](VIEWS.md#cam-061) | Ворота фабрики | [00:29:33](https://archive.org/details/PC_Longplay_382_Syberia?t=1773) | точно |
+| [062](VIEWS.md#cam-062) | Фонтан во дворе | [00:30:31](https://archive.org/details/PC_Longplay_382_Syberia?t=1831) | точно |
+| [063](VIEWS.md#cam-063) | Крытая галерея | [00:31:13](https://archive.org/details/PC_Longplay_382_Syberia?t=1873) | точно |
+| [064](VIEWS.md#cam-064) | Дорожка от фонтана | [00:30:45](https://archive.org/details/PC_Longplay_382_Syberia?t=1845) | точно |
+| [065](VIEWS.md#cam-065) | Подход к фабрике | [00:32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=1927) | точно |
+| [066](VIEWS.md#cam-066) | Дверь фабрики | [00:32:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1941) | точно |
+| [067](VIEWS.md#cam-067) | Мост | [00:58:07](https://archive.org/details/PC_Longplay_382_Syberia?t=3487) | примерно |
+| [068](VIEWS.md#cam-068) | Усадьба | [00:58:25](https://archive.org/details/PC_Longplay_382_Syberia?t=3505) | точно |
+| [069](VIEWS.md#cam-069) | Крыльцо усадьбы | [00:58:37](https://archive.org/details/PC_Longplay_382_Syberia?t=3517) | точно |
+| [070](VIEWS.md#cam-070) | Зелёный лабиринт | [01:00:15](https://archive.org/details/PC_Longplay_382_Syberia?t=3615) | точно |
+| [072](VIEWS.md#cam-072) | Вокзал | [01:42:43](https://archive.org/details/PC_Longplay_382_Syberia?t=6163) | точно |
+| [074](VIEWS.md#cam-074) | Вход на вокзал | [01:42:57](https://archive.org/details/PC_Longplay_382_Syberia?t=6177) | точно |
+| [075](VIEWS.md#cam-075) | Церковные ступени | [01:27:29](https://archive.org/details/PC_Longplay_382_Syberia?t=5249) | точно |
+| [076](VIEWS.md#cam-076) | Кладбище | [01:34:41](https://archive.org/details/PC_Longplay_382_Syberia?t=5681) | точно |
+| [077](VIEWS.md#cam-077) | Склеп | [01:33:35](https://archive.org/details/PC_Longplay_382_Syberia?t=5615) | точно |
+| [078](VIEWS.md#cam-078) | Склеп сбоку | [01:35:09](https://archive.org/details/PC_Longplay_382_Syberia?t=5709) | точно |
+| [079](VIEWS.md#cam-079) | Вход в цех | [00:32:31](https://archive.org/details/PC_Longplay_382_Syberia?t=1951) | точно |
+| [087](VIEWS.md#cam-087) | Лесная площадка | [01:15:01](https://archive.org/details/PC_Longplay_382_Syberia?t=4501) | точно |
+| [088](VIEWS.md#cam-088) | Подъём в лес | [01:15:09](https://archive.org/details/PC_Longplay_382_Syberia?t=4509) | точно |
+| [089](VIEWS.md#cam-089) | Мостки | [01:15:33](https://archive.org/details/PC_Longplay_382_Syberia?t=4533) | точно |
+| [090](VIEWS.md#cam-090) | Лодка у берега | [01:15:47](https://archive.org/details/PC_Longplay_382_Syberia?t=4547) | точно |
+| [091](VIEWS.md#cam-091) | Вход в пещеру | [01:22:09](https://archive.org/details/PC_Longplay_382_Syberia?t=4929) | точно |
+| [098](VIEWS.md#cam-098) | Перрон | [01:43:05](https://archive.org/details/PC_Longplay_382_Syberia?t=6185) | точно |
+| [101](VIEWS.md#cam-101) | Уличный мост | [01:14:51](https://archive.org/details/PC_Longplay_382_Syberia?t=4491) | точно |
+| [102](VIEWS.md#cam-102) | Дорога у моста | [01:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209) | точно |
+| [103](VIEWS.md#cam-103) | Мастерская | [00:40:01](https://archive.org/details/PC_Longplay_382_Syberia?t=2401) | точно |
+| [104](VIEWS.md#cam-104) | Мастерская сверху | [00:38:21](https://archive.org/details/PC_Longplay_382_Syberia?t=2301) | точно |
+| [105](VIEWS.md#cam-105) | Дверь лифта | [01:32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=5527) | точно |
+| [109](VIEWS.md#cam-109) | Плотина | [01:16:53](https://archive.org/details/PC_Longplay_382_Syberia?t=4613) | точно |
+| [110](VIEWS.md#cam-110) | Подъём к плотине | [01:16:49](https://archive.org/details/PC_Longplay_382_Syberia?t=4609) | точно |
+| [145](VIEWS.md#cam-145) | Поворот улицы 145 | [01:14:15](https://archive.org/details/PC_Longplay_382_Syberia?t=4455) | точно |
+| [146](VIEWS.md#cam-146) | Поворот улицы 146 | [00:17:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1041) | точно |
+| [148](VIEWS.md#cam-148) | На лесном склоне | [01:15:15](https://archive.org/details/PC_Longplay_382_Syberia?t=4515) | точно |
+| [149](VIEWS.md#cam-149) | Дальний берег | [01:16:05](https://archive.org/details/PC_Longplay_382_Syberia?t=4565) | точно |
+| [150](VIEWS.md#cam-150) | Тропа к гроту | [01:21:55](https://archive.org/details/PC_Longplay_382_Syberia?t=4915) | точно |
+| [152](VIEWS.md#cam-152) | Аллея кладбища | [01:33:29](https://archive.org/details/PC_Longplay_382_Syberia?t=5609) | точно |
+| [153](VIEWS.md#cam-153) | Боковая стена церкви | [01:28:17](https://archive.org/details/PC_Longplay_382_Syberia?t=5297) | точно |
+| [155](VIEWS.md#cam-155) | Лестница над путями | [01:51:55](https://archive.org/details/PC_Longplay_382_Syberia?t=6715) | точно |
+| [157](VIEWS.md#cam-157) | Вход в лабиринт | [00:58:59](https://archive.org/details/PC_Longplay_382_Syberia?t=3539) | точно |
+| [158](VIEWS.md#cam-158) | Развилка живых изгородей | [01:00:11](https://archive.org/details/PC_Longplay_382_Syberia?t=3611) | точно |
+| [163](VIEWS.md#cam-163) | С дороги к церкви | [01:27:17](https://archive.org/details/PC_Longplay_382_Syberia?t=5237) | точно |
+| [164](VIEWS.md#cam-164) | Верх колокольни | [01:33:19](https://archive.org/details/PC_Longplay_382_Syberia?t=5599) | точно |
+| [168](VIEWS.md#cam-168) | Мансардное окно | [01:01:59](https://archive.org/details/PC_Longplay_382_Syberia?t=3719) | точно |
+| [169](VIEWS.md#cam-169) | Верхняя галерея | [00:33:49](https://archive.org/details/PC_Longplay_382_Syberia?t=2029) | точно |
+| [173](VIEWS.md#cam-173) | Подход к мосту | [01:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) | точно |
+| [175](VIEWS.md#cam-175) | Над колокольней | [01:32:39](https://archive.org/details/PC_Longplay_382_Syberia?t=5559) | точно |
+| [176](VIEWS.md#cam-176) | Под переходом | [01:51:33](https://archive.org/details/PC_Longplay_382_Syberia?t=6693) | точно |
+| [179](VIEWS.md#cam-179) | Подъём к церкви | [01:27:07](https://archive.org/details/PC_Longplay_382_Syberia?t=5227) | точно |
+| [180](VIEWS.md#cam-180) | У стены сада | [00:58:43](https://archive.org/details/PC_Longplay_382_Syberia?t=3523) | точно |
+| [181](VIEWS.md#cam-181) | Ветвь лабиринта | [00:59:13](https://archive.org/details/PC_Longplay_382_Syberia?t=3553) | точно |
+| [182](VIEWS.md#cam-182) | У скульптуры | [01:00:55](https://archive.org/details/PC_Longplay_382_Syberia?t=3655) | точно |
+| [183](VIEWS.md#cam-183) | Боковой сад усадьбы | [00:58:47](https://archive.org/details/PC_Longplay_382_Syberia?t=3527) | точно |
+| [184](VIEWS.md#cam-184) | Лестница у стены | [01:01:27](https://archive.org/details/PC_Longplay_382_Syberia?t=3687) | точно |
+| [185](VIEWS.md#cam-185) | Ворота приоткрыты | [00:30:17](https://archive.org/details/PC_Longplay_382_Syberia?t=1817) | точно |
+| [186](VIEWS.md#cam-186) | За воротами | [00:30:21](https://archive.org/details/PC_Longplay_382_Syberia?t=1821) | точно |
+| [187](VIEWS.md#cam-187) | У задних ступеней локомотива | [01:51:55](https://archive.org/details/PC_Longplay_382_Syberia?t=6715) | как у 155 |
+
+</details>
+
+<details>
+<summary>Как предложить правку</summary>
+
+1. В [Issues](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose) укажите камеру, деталь, версию игры, ссылку и время. Отделите наблюдение от догадки.
+2. Для правок в Blender возьмите v84. Укажите точное имя объекта и соседние ракурсы, которые вы проверили. Для нового элемента подойдёт ссылка на собственную отдельную геометрию с указанием происхождения, единиц, авторства и условий использования.
+3. Для небольшого перемещения можно отправить [JSON по образцу](example.json). Задайте разницу по осям Location относительно родителя в миллиметрах, до 500 мм в каждую сторону по каждой оси. Предложения проверяют на отдельной копии. Другие изменения опишите в Issue.
+4. Не прикладывайте весь город, кадры игры, извлечённые ресурсы, скрипты, драйверы и личные данные. Укажите, где использовали ИИ. Ваш вклад может проверяться с помощью ИИ.
+
+</details>
+
+[Участие](../CONTRIBUTING.md) · [Проверки сборки](BUILD.md) · [Авторы и права](../RIGHTS.md)
+
+Независимый некоммерческий фанатский проект. В моделировании и проверках участвует ИИ. Разрешение Microids не получено. Открытой лицензии на облик города и модель нет.
+
+[English](../README.md) · [Deutsch](DE.md) · [Français](FR.md)

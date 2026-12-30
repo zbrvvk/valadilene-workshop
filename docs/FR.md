@@ -1,37 +1,38 @@
-[![Valadilène dans Blender. Voir le court métrage](film/cover.jpg)](film/README.md)
+# Valadilène
 
-**[Film · 1:26](film/README.md) · [Galerie](GALLERY.md) · [Plan](TOWN.md#en-français) · [Télécharger](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)**
+[Galerie](GALLERY.md) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend)
 
-[English](../README.md) · [Русский](RU.md)
+Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (2002). **La maquette est encore très sommaire.** Derrière le manoir, le sentier traverse une haie et deux sapins. Nous cherchons toujours où placer deux vues de la rue sur le plan.
 
-# Valadilène dans Blender
+Nous avons besoin de votre aide. Vous souvenez-vous du chemin qui mène au bois ? Un détail que vous reconnaissez avant et après le changement de plan pourrait nous aider à situer la grille. Pas besoin de connaître Blender.
 
-Depuis le banc, on aperçoit la roue à aubes. Quelques pas encore et le nom de Voralberg se dessine sur l’arche du pont couvert.
+## Où se trouve la grille du bois ?
 
-Nous reconstituons la ville du premier *Syberia* de Benoît Sokal (2002) dans une même scène 3D. Que se passe-t-il entre deux plans du jeu ? Dans Blender, on peut déplacer la caméra et vérifier où débouchent les cinq allées de la fontaine.
+Regardez [ces trente secondes de la version PC](https://archive.org/details/PC_Longplay_382_Syberia?t=4471). À **01:14:31**, on aperçoit la grille près de la maison en briques. Le plan change vers **01:14:49**. À **01:14:51**, Kate est déjà sur le pont. On en distingue un second à l’arrière-plan.
 
-[![L’allée qui mène vers la roue de l’usine](film/065-sm.jpg)](film/065.jpg)
+Voyez-vous un même repère depuis la rue et depuis le pont ? [Indiquez le détail et le moment où il apparaît](https://github.com/zbrvvk/valadilene-workshop/issues/5). Nous travaillons en anglais, mais vous pouvez écrire dans la langue de votre choix. Une courte phrase en anglais aidera les autres à retrouver votre observation.
 
-*065 · L’allée de l’usine. [Les cinq chemins](../studies/fountain/README.md) · [Découvrir les dix vues](GALLERY.md).*
+<details>
+<summary>Lire le plan et suivre les cinq chemins de la fontaine</summary>
 
-## De quel côté du pont se trouve la grille ?
+Sur le [plan de la ville](TOWN.md), **A** indique le tracé proposé derrière le manoir, **B** le passage du portail à la fontaine et **C** la montée vers la gare. Vue de haut, une volée de marches peut passer inaperçue.
 
-Derrière le manoir, notre premier tracé traversait une haie. Un [détour de 88 cm](../studies/forest/README.md) a permis de contourner les arbres dans une version d’essai. Il reste à situer la grille du bois.
+Dans la maquette v84, le sentier derrière le manoir traverse une haie et deux sapins. Un [détour de 88 cm](../studies/forest/README.md) a permis de dégager le passage jusqu’au pied des marches dans une version d’essai. Reste à vérifier si la grille mène bien à cet endroit dans le jeu.
 
-Regardez [ces trente secondes de la version PC](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), de **01:14:31 à 01:15:01**. [Indiquez un repère et le moment où il apparaît](https://github.com/zbrvvk/valadilene-workshop/issues/5). Vous pouvez répondre en français, sans utiliser Blender.
+[Les cinq chemins de la fontaine](../studies/fountain/README.md) mènent à la rue, à l’usine, au poste de chargement, à la gare et au manoir. Les deux tronçons pavés du chemin du manoir sont séparés de 13,95 m dans la maquette d’essai. En reliant les deux extrémités en ligne droite, on traverse la haie.
 
-[![La verrière au-dessus du portail de la gare](film/074-sm.jpg)](film/074.jpg)
+</details>
 
-*074 · L’entrée de la gare. [Voir le quai](GALLERY.md#the-station).*
+## Ouvrir la maquette dans Blender
 
-## Ouvrir la maquette
-
-1. Téléchargez le fichier **.blend** (377 Mio) de la [version v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). Les archives du code source contiennent les outils et la documentation.
+1. Téléchargez le fichier **.blend** (377 Mio) de la [version v84](https://github.com/zbrvvk/valadilene-workshop/releases/tag/v84). Les archives « Source code » contiennent les outils et la documentation.
 2. Ouvrez-le dans Blender 4.3.2 en désactivant l’exécution automatique des scripts. Commencez par le pont couvert, caméra **067**.
 3. Sélectionnez une [caméra numérotée](VIEWS.md) dans l’Outliner. Placez le pointeur dans la vue 3D et appuyez sur **Ctrl + 0 du pavé numérique**, puis sur **F12** pour lancer le rendu.
 
-La ville compte 58 caméras. Deux vues de rue restent à situer dans la scène principale. Gardez la collection 99 masquée et n’affichez qu’une position du portail à la fois. La maquette est en chantier et ne comporte pas de personnage jouable.
+La scène principale compte 58 caméras. [Deux vues de rue](https://github.com/zbrvvk/valadilene-workshop/issues/1) restent à situer. Gardez la collection 99 masquée et n’affichez qu’une position du portail à la fois. La maquette est en chantier et ne comporte pas de personnage jouable.
 
 [Participer](../CONTRIBUTING.md) · [Vérifications](BUILD.md) · [Crédits et droits](../RIGHTS.md)
 
-Projet amateur indépendant et non commercial, avec l’aide de l’IA pour la modélisation et les vérifications. Microids n’a pas autorisé le projet. Aucune licence libre ne couvre les décors ni la maquette. Merci de partager uniquement des liens et des repères temporels, sans fichiers du jeu ni données personnelles.
+Projet amateur indépendant et non commercial, avec l’aide de l’IA pour la modélisation et les vérifications. Le projet ne bénéficie d’aucune autorisation de Microids. Aucune licence libre ne couvre les décors ni la maquette. Merci de partager uniquement des liens et des repères temporels, sans fichiers du jeu ni données personnelles.
+
+[English](../README.md) · [Deutsch](DE.md) · [Русский](RU.md)
