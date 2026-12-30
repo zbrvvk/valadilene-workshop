@@ -208,6 +208,20 @@ for a in s.objects:
                 m.material=earth
 pose('871','067',(3,24,2),(-0.67,1,-1.07),50,199)
 pose('872','067',(2,28,2),(0.06,1,-2.62),50,208)
+# Show the continuous site base instead of overlapping lawn panels.
+for a in s.objects:
+    if a.type!='MESH': continue
+    if a.name.startswith(('Labyrinthe • prairie | mousseM','Labyrinthe • croisements | mousseM','Passerelle • rive ouest | cobble','Labyrinthe • allée | mousseM')):
+        a.hide_render=True
+    if a.name.startswith(('Plateforme','Cour • Bassin octogonal | pavage','Cour • Parterres | marbre','Jardin ouest | marbre','Jardin ouest | dalleV','Jardin ouest | pavage')):
+        for m in a.material_slots:
+            m.link='OBJECT'
+            m.material=bone
+p=next(n for n in earth.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
+for l in list(p.inputs['Base Color'].links):earth.node_tree.links.remove(l)
+pose('873','067',(3,24,2),(-0.67,1,-1.07),50,199)
+pose('874','067',(2,28,2),(0.06,1,-2.62),50,208)
+pose('875','067',(3,24,2),(-0.96,1,-0.80),50,184)
 for k in views:
     s.camera=cams[k]
     s.render.filepath=str(out/(mode+k+'.jpg'))
