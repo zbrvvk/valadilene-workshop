@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 VIEWS = json.loads((ROOT / 'docs/views.json').read_text(encoding='utf8'))
 BASE_SHA = 'cb5f4f1be7e0a92f3909eb23f6bc9bd0828d2733e7d0949e733443d7e34635d3'
 
+RELEASES = {'v84': BASE_SHA, 'v84.1': 'e6a521d279bc2017828610104b661546eede67d4e36686b3f73e025181ddbca7'}
+
 def require(ok, msg):
     if not ok:
         raise ValueError(msg)
@@ -20,7 +22,7 @@ def load_proposal(path):
     require(not path.is_symlink() and path.is_file() and path.stat().st_size <= 8192, 'Invalid file')
     p = json.loads(path.read_text(encoding='utf8'), object_pairs_hook=unique)
     require(type(p) is dict and set(p) == {'view','object','release','delta_mm','reason','source'}, 'Wrong fields')
-    require(p['release']=='v84' and type(p['view']) is str and p['view'] in VIEWS, 'Wrong release or view')
+    require(type(p['release']) is str and p['release'] in RELEASES and type(p['view']) is str and p['view'] in VIEWS, 'Wrong release or view')
     for k,mini,limit in [('object',1,128), ('source',5,500), ('reason',12,1000)]:
         s=p[k]
         require(type(s) is str and mini<=len(s.strip())<=limit and s.isprintable(), 'Invalid '+k)
@@ -29,6 +31,9 @@ def load_proposal(path):
     return p
 
 if __name__=='__main__':
+    for tag, name in [('v84', 'SHA256SUMS'), ('v84.1', 'v84.1.sha256')]:
+        require((ROOT / name).read_text(encoding='ascii').split()[0] == RELEASES[tag],
+                'Model checksum mismatch for ' + tag)
     require(len(VIEWS)==60, 'View count changed')
     for v in VIEWS.values():
         require(re.fullmatch(r'\d\d:[0-5]\d:[0-5]\d',v['time']), 'Invalid time')
