@@ -60,7 +60,7 @@ if __name__=='__main__':
     print('Route checks passed. Visual review is separate.')
 
     # Local links only. Never request a remote resource from a contribution.
-    for page in ('README.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
+    for page in ('README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
                  'docs/TOWN.md', 'docs/VIEWS.md',
                  'studies/forest/README.md', 'studies/fountain/README.md',
                  'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md'):
@@ -85,6 +85,15 @@ if __name__=='__main__':
         seconds = h * 3600 + m * 60 + s
         require(f'[{stamp}](https://archive.org/details/PC_Longplay_382_Syberia?t={seconds})' in row,
                 f'Check recording time for camera {view}')
+    tasks = json.loads((ROOT/'docs/tasks.json').read_text(encoding='utf8'), object_pairs_hook=unique)
+    require(tasks and len({t['issue'] for t in tasks}) == len(tasks), 'Missing or duplicate task')
+    for task in tasks:
+        require(type(task['issue']) is int and task['issue'] > 0, 'Invalid issue number')
+        ids = task['views']
+        require(type(ids) is list and len(set(ids)) == len(ids) >= 2 and set(ids) <= set(VIEWS),
+                'Check views for issue ' + str(task['issue']))
+        for key in ('place', 'question', 'deliverable'):
+            require(isinstance(task[key], str) and task[key].strip(), 'Missing task text')
     gallery = (ROOT / 'docs/GALLERY.md').read_text(encoding='utf8')
     for view in re.findall(r'\(plates/(\d{3})\.jpg\)', gallery):
         require(view in VIEWS, f'Unknown gallery view {view}')

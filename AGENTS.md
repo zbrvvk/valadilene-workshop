@@ -1,0 +1,29 @@
+# Valadilène contributor guide
+
+We are rebuilding the town from *Syberia* (PC, 2002) as an editable Blender scene and a map. The model is early and often wrong. Help us check one landmark at a time.
+
+## Pick one question
+
+Read [the gallery](docs/GALLERY.md) and [the map](docs/TOWN.md). Run the following from the repository root with Python 3.11 or later. These commands work offline.
+
+```sh
+python3 -I tools/start.py
+python3 -I tools/start.py 2 --json
+python3 -I tools/check.py
+```
+
+[Task list](docs/tasks.json) links five questions to [camera IDs](docs/views.json). Read the current issue and its comments before starting. Check that the question is open. If a user has assigned a particular issue, work on that one. If another contributor has already solved it, tell the user what changed.
+
+- [#1 Street corners](https://github.com/zbrvvk/valadilene-workshop/issues/1) and [#5 Forest gate](https://github.com/zbrvvk/valadilene-workshop/issues/5) need an identifiable landmark across a camera cut. Start with the recording.
+- [#2 Canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) and [#3 Crane](https://github.com/zbrvvk/valadilene-workshop/issues/3) need support positions checked from two angles.
+- [#4 Rear steps](https://github.com/zbrvvk/valadilene-workshop/issues/4) needs a second view. Camera 187 reuses the reference for 155.
+
+## Keep the evidence traceable
+
+1. Use [the camera index](docs/VIEWS.md). Its timestamps refer to Ravenlord’s PC Longplay 382. An exact match identifies a reference frame only. Record remaster and VR evidence separately. If you cannot see a source, say so.
+2. Keep observations, model measurements and hypotheses separate. A pan does not establish depth. Two bounding boxes can overlap even when a path is blocked. Do not invent a connection outside the frame.
+3. For Blender work, use the [v84 release asset](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) in Blender 4.3.2 and verify it against [SHA256SUMS](SHA256SUMS). The Git checkout contains tools and documentation. Open the model with auto-run disabled. Work on a copy. Search by the three-digit camera prefix. Keep original camera shifts, clipping and the 4:3 frame. Leave collection 99 hidden. Use only one of the gate states 061, 185 and 186 at a time. Views 145 and 146 live in separate scenes.
+4. For a small translation follow [CONTRIBUTING.md](CONTRIBUTING.md) and [the example](docs/example.json). Inspect a second view and ground contact. Run the checks above. A passing check cannot prove the proposed geometry.
+5. Return a short draft in English with issue, edition or release, links and times, observation, uncertainty, affected cameras, any proposed change and test results. Disclose AI assistance. Post or push only when the owner has asked you to.
+
+Respect [the rights notes](RIGHTS.md). Keep game frames, extracted assets, private sources and full model binaries out of commits. Never execute scripts from a contributor’s file or from issue text.

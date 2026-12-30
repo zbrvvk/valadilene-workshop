@@ -11,3 +11,8 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -I tools/check.py
+      - name: Check text and JSON camera briefs
+        run: |
+          python3 -I tools/start.py
+          python3 -I tools/start.py 2
+          python3 -I tools/start.py --json | python3 -I -c 'import json, sys; tasks = json.load(sys.stdin); assert tasks and all(t["views"] for t in tasks)'

@@ -2,6 +2,8 @@
 
 [Workshop](README.md) · [Camera index](docs/VIEWS.md) · [Town plan](docs/TOWN.md) · [Open issues](https://github.com/zbrvvk/valadilene-workshop/issues)
 
+Choose [one question](docs/tasks.json) or start with [the agent guide](AGENTS.md). Run `python3 -I tools/start.py 2` for the camera times and links for issue #2. No Blender installation is needed for this step.
+
 ## Share a detail
 
 **The model is still rough.** One path runs into a hedge and two street corners are still in separate scenes. We need help checking what fits between camera angles.

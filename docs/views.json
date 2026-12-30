@@ -1,302 +1,362 @@
 {
-  "053": {
-    "match": "nearby",
-    "name": "Гостиница",
-    "time": "00:17:09"
-  },
-  "058": {
-    "match": "exact",
-    "name": "Главная улица",
-    "time": "00:17:55"
-  },
-  "059": {
-    "match": "exact",
-    "name": "Нотариус",
-    "time": "00:18:57"
-  },
-  "060": {
-    "match": "exact",
-    "name": "Церковная ограда",
-    "time": "01:27:25"
-  },
-  "061": {
-    "match": "exact",
-    "name": "Ворота фабрики",
-    "time": "00:29:33"
-  },
-  "062": {
-    "match": "exact",
-    "name": "Фонтан во дворе",
-    "time": "00:30:31"
-  },
-  "063": {
-    "match": "exact",
-    "name": "Крытая галерея",
-    "time": "00:31:13"
-  },
-  "064": {
-    "match": "exact",
-    "name": "Дорожка от фонтана",
-    "time": "00:30:45"
-  },
-  "065": {
-    "match": "exact",
-    "name": "Подход к фабрике",
-    "time": "00:32:07"
-  },
-  "066": {
-    "match": "exact",
-    "name": "Дверь фабрики",
-    "time": "00:32:21"
-  },
-  "067": {
-    "match": "nearby",
-    "name": "Мост",
-    "time": "00:58:07"
-  },
-  "068": {
-    "match": "exact",
-    "name": "Усадьба",
-    "time": "00:58:25"
-  },
-  "069": {
-    "match": "exact",
-    "name": "Крыльцо усадьбы",
-    "time": "00:58:37"
-  },
-  "070": {
-    "match": "exact",
-    "name": "Зелёный лабиринт",
-    "time": "01:00:15"
-  },
-  "072": {
-    "match": "exact",
-    "name": "Вокзал",
-    "time": "01:42:43"
-  },
-  "074": {
-    "match": "exact",
-    "name": "Вход на вокзал",
-    "time": "01:42:57"
-  },
-  "075": {
-    "match": "exact",
-    "name": "Церковные ступени",
-    "time": "01:27:29"
-  },
-  "076": {
-    "match": "exact",
-    "name": "Кладбище",
-    "time": "01:34:41"
-  },
-  "077": {
-    "match": "exact",
-    "name": "Склеп",
-    "time": "01:33:35"
-  },
-  "078": {
-    "match": "exact",
-    "name": "Склеп сбоку",
-    "time": "01:35:09"
-  },
-  "079": {
-    "match": "exact",
-    "name": "Вход в цех",
-    "time": "00:32:31"
-  },
-  "087": {
-    "match": "exact",
-    "name": "Лесная площадка",
-    "time": "01:15:01"
-  },
-  "088": {
-    "match": "exact",
-    "name": "Подъём в лес",
-    "time": "01:15:09"
-  },
-  "089": {
-    "match": "exact",
-    "name": "Мостки",
-    "time": "01:15:33"
-  },
-  "090": {
-    "match": "exact",
-    "name": "Лодка у берега",
-    "time": "01:15:47"
-  },
-  "091": {
-    "match": "exact",
-    "name": "Вход в пещеру",
-    "time": "01:22:09"
-  },
-  "098": {
-    "match": "exact",
-    "name": "Перрон",
-    "time": "01:43:05"
-  },
   "101": {
     "match": "exact",
-    "name": "Уличный мост",
-    "time": "01:14:51"
+    "name": "Town bridge",
+    "time": "01:14:51",
+    "blender_label": "Уличный мост"
   },
   "102": {
     "match": "exact",
-    "name": "Дорога у моста",
-    "time": "01:26:49"
+    "name": "Road by the bridge",
+    "time": "01:26:49",
+    "blender_label": "Дорога у моста"
   },
   "103": {
     "match": "exact",
-    "name": "Мастерская",
-    "time": "00:40:01"
+    "name": "Workshop",
+    "time": "00:40:01",
+    "blender_label": "Мастерская"
   },
   "104": {
     "match": "exact",
-    "name": "Мастерская сверху",
-    "time": "00:38:21"
+    "name": "Workshop from above",
+    "time": "00:38:21",
+    "blender_label": "Мастерская сверху"
   },
   "105": {
     "match": "exact",
-    "name": "Дверь лифта",
-    "time": "01:32:07"
+    "name": "Lift door",
+    "time": "01:32:07",
+    "blender_label": "Дверь лифта"
   },
   "109": {
     "match": "exact",
-    "name": "Плотина",
-    "time": "01:16:53"
+    "name": "Dam",
+    "time": "01:16:53",
+    "blender_label": "Плотина"
   },
   "110": {
     "match": "exact",
-    "name": "Подъём к плотине",
-    "time": "01:16:49"
+    "name": "Climb to the dam",
+    "time": "01:16:49",
+    "blender_label": "Подъём к плотине"
   },
   "145": {
     "match": "exact",
-    "name": "Поворот улицы 145",
-    "time": "01:14:15"
+    "name": "Street corner",
+    "time": "01:14:15",
+    "blender_label": "Поворот улицы 145"
   },
   "146": {
     "match": "exact",
-    "name": "Поворот улицы 146",
-    "time": "00:17:21"
+    "name": "Street corner",
+    "time": "00:17:21",
+    "blender_label": "Поворот улицы 146"
   },
   "148": {
     "match": "exact",
-    "name": "На лесном склоне",
-    "time": "01:15:15"
+    "name": "Wooded slope",
+    "time": "01:15:15",
+    "blender_label": "На лесном склоне"
   },
   "149": {
     "match": "exact",
-    "name": "Дальний берег",
-    "time": "01:16:05"
+    "name": "Far bank",
+    "time": "01:16:05",
+    "blender_label": "Дальний берег"
   },
   "150": {
     "match": "exact",
-    "name": "Тропа к гроту",
-    "time": "01:21:55"
+    "name": "Path to the grotto",
+    "time": "01:21:55",
+    "blender_label": "Тропа к гроту"
   },
   "152": {
     "match": "exact",
-    "name": "Аллея кладбища",
-    "time": "01:33:29"
+    "name": "Cemetery path",
+    "time": "01:33:29",
+    "blender_label": "Аллея кладбища"
   },
   "153": {
     "match": "exact",
-    "name": "Боковая стена церкви",
-    "time": "01:28:17"
+    "name": "Side wall of the church",
+    "time": "01:28:17",
+    "blender_label": "Боковая стена церкви"
   },
   "155": {
     "match": "exact",
-    "name": "Лестница над путями",
-    "time": "01:51:55"
+    "name": "Stairs above the tracks",
+    "time": "01:51:55",
+    "blender_label": "Лестница над путями"
   },
   "157": {
     "match": "exact",
-    "name": "Вход в лабиринт",
-    "time": "00:58:59"
+    "name": "Maze entrance",
+    "time": "00:58:59",
+    "blender_label": "Вход в лабиринт"
   },
   "158": {
     "match": "exact",
-    "name": "Развилка живых изгородей",
-    "time": "01:00:11"
+    "name": "Fork in the hedge maze",
+    "time": "01:00:11",
+    "blender_label": "Развилка живых изгородей"
   },
   "163": {
     "match": "exact",
-    "name": "С дороги к церкви",
-    "time": "01:27:17"
+    "name": "Church from the road",
+    "time": "01:27:17",
+    "blender_label": "С дороги к церкви"
   },
   "164": {
     "match": "exact",
-    "name": "Верх колокольни",
-    "time": "01:33:19"
+    "name": "Top of the bell tower",
+    "time": "01:33:19",
+    "blender_label": "Верх колокольни"
   },
   "168": {
     "match": "exact",
-    "name": "Мансардное окно",
-    "time": "01:01:59"
+    "name": "Attic window",
+    "time": "01:01:59",
+    "blender_label": "Мансардное окно"
   },
   "169": {
     "match": "exact",
-    "name": "Верхняя галерея",
-    "time": "00:33:49"
+    "name": "Upper gallery",
+    "time": "00:33:49",
+    "blender_label": "Верхняя галерея"
   },
   "173": {
     "match": "exact",
-    "name": "Подход к мосту",
-    "time": "01:26:45"
+    "name": "Bridge approach",
+    "time": "01:26:45",
+    "blender_label": "Подход к мосту"
   },
   "175": {
     "match": "exact",
-    "name": "Над колокольней",
-    "time": "01:32:39"
+    "name": "Above the bell tower",
+    "time": "01:32:39",
+    "blender_label": "Над колокольней"
   },
   "176": {
     "match": "exact",
-    "name": "Под переходом",
-    "time": "01:51:33"
+    "name": "Beneath the footbridge",
+    "time": "01:51:33",
+    "blender_label": "Под переходом"
   },
   "179": {
     "match": "exact",
-    "name": "Подъём к церкви",
-    "time": "01:27:07"
+    "name": "Climb to the church",
+    "time": "01:27:07",
+    "blender_label": "Подъём к церкви"
   },
   "180": {
     "match": "exact",
-    "name": "У стены сада",
-    "time": "00:58:43"
+    "name": "Garden wall",
+    "time": "00:58:43",
+    "blender_label": "У стены сада"
   },
   "181": {
     "match": "exact",
-    "name": "Ветвь лабиринта",
-    "time": "00:59:13"
+    "name": "Path through the maze",
+    "time": "00:59:13",
+    "blender_label": "Ветвь лабиринта"
   },
   "182": {
     "match": "exact",
-    "name": "У скульптуры",
-    "time": "01:00:55"
+    "name": "By the sculpture",
+    "time": "01:00:55",
+    "blender_label": "У скульптуры"
   },
   "183": {
     "match": "exact",
-    "name": "Боковой сад усадьбы",
-    "time": "00:58:47"
+    "name": "Manor side garden",
+    "time": "00:58:47",
+    "blender_label": "Боковой сад усадьбы"
   },
   "184": {
     "match": "exact",
-    "name": "Лестница у стены",
-    "time": "01:01:27"
+    "name": "Stairs by the wall",
+    "time": "01:01:27",
+    "blender_label": "Лестница у стены"
   },
   "185": {
     "match": "exact",
-    "name": "Ворота приоткрыты",
-    "time": "00:30:17"
+    "name": "Gates ajar",
+    "time": "00:30:17",
+    "blender_label": "Ворота приоткрыты"
   },
   "186": {
     "match": "exact",
-    "name": "За воротами",
-    "time": "00:30:21"
+    "name": "Beyond the gates",
+    "time": "00:30:21",
+    "blender_label": "За воротами"
   },
   "187": {
     "match": "shared 155",
-    "name": "У задних ступеней локомотива",
-    "time": "01:51:55"
+    "name": "Rear steps of the locomotive",
+    "time": "01:51:55",
+    "blender_label": "У задних ступеней локомотива"
+  },
+  "053": {
+    "match": "nearby",
+    "name": "Grand Hôtel",
+    "time": "00:17:09",
+    "blender_label": "Гостиница"
+  },
+  "058": {
+    "match": "exact",
+    "name": "Main street",
+    "time": "00:17:55",
+    "blender_label": "Главная улица"
+  },
+  "059": {
+    "match": "exact",
+    "name": "Notary’s office",
+    "time": "00:18:57",
+    "blender_label": "Нотариус"
+  },
+  "060": {
+    "match": "exact",
+    "name": "Church railings",
+    "time": "01:27:25",
+    "blender_label": "Церковная ограда"
+  },
+  "061": {
+    "match": "exact",
+    "name": "Factory gates",
+    "time": "00:29:33",
+    "blender_label": "Ворота фабрики"
+  },
+  "062": {
+    "match": "exact",
+    "name": "Courtyard fountain",
+    "time": "00:30:31",
+    "blender_label": "Фонтан во дворе"
+  },
+  "063": {
+    "match": "exact",
+    "name": "Covered gallery",
+    "time": "00:31:13",
+    "blender_label": "Крытая галерея"
+  },
+  "064": {
+    "match": "exact",
+    "name": "Path from the fountain",
+    "time": "00:30:45",
+    "blender_label": "Дорожка от фонтана"
+  },
+  "065": {
+    "match": "exact",
+    "name": "Factory approach",
+    "time": "00:32:07",
+    "blender_label": "Подход к фабрике"
+  },
+  "066": {
+    "match": "exact",
+    "name": "Factory door",
+    "time": "00:32:21",
+    "blender_label": "Дверь фабрики"
+  },
+  "067": {
+    "match": "nearby",
+    "name": "Covered bridge",
+    "time": "00:58:07",
+    "blender_label": "Мост"
+  },
+  "068": {
+    "match": "exact",
+    "name": "Manor",
+    "time": "00:58:25",
+    "blender_label": "Усадьба"
+  },
+  "069": {
+    "match": "exact",
+    "name": "Manor porch",
+    "time": "00:58:37",
+    "blender_label": "Крыльцо усадьбы"
+  },
+  "070": {
+    "match": "exact",
+    "name": "Hedge maze",
+    "time": "01:00:15",
+    "blender_label": "Зелёный лабиринт"
+  },
+  "072": {
+    "match": "exact",
+    "name": "Railway station",
+    "time": "01:42:43",
+    "blender_label": "Вокзал"
+  },
+  "074": {
+    "match": "exact",
+    "name": "Station entrance",
+    "time": "01:42:57",
+    "blender_label": "Вход на вокзал"
+  },
+  "075": {
+    "match": "exact",
+    "name": "Church steps",
+    "time": "01:27:29",
+    "blender_label": "Церковные ступени"
+  },
+  "076": {
+    "match": "exact",
+    "name": "Cemetery",
+    "time": "01:34:41",
+    "blender_label": "Кладбище"
+  },
+  "077": {
+    "match": "exact",
+    "name": "Crypt",
+    "time": "01:33:35",
+    "blender_label": "Склеп"
+  },
+  "078": {
+    "match": "exact",
+    "name": "Side of the crypt",
+    "time": "01:35:09",
+    "blender_label": "Склеп сбоку"
+  },
+  "079": {
+    "match": "exact",
+    "name": "Workshop entrance",
+    "time": "00:32:31",
+    "blender_label": "Вход в цех"
+  },
+  "087": {
+    "match": "exact",
+    "name": "Forest lookout",
+    "time": "01:15:01",
+    "blender_label": "Лесная площадка"
+  },
+  "088": {
+    "match": "exact",
+    "name": "Climb into the woods",
+    "time": "01:15:09",
+    "blender_label": "Подъём в лес"
+  },
+  "089": {
+    "match": "exact",
+    "name": "Wooden walkway",
+    "time": "01:15:33",
+    "blender_label": "Мостки"
+  },
+  "090": {
+    "match": "exact",
+    "name": "Boat by the shore",
+    "time": "01:15:47",
+    "blender_label": "Лодка у берега"
+  },
+  "091": {
+    "match": "exact",
+    "name": "Cave entrance",
+    "time": "01:22:09",
+    "blender_label": "Вход в пещеру"
+  },
+  "098": {
+    "match": "exact",
+    "name": "Station platform",
+    "time": "01:43:05",
+    "blender_label": "Перрон"
   }
 }
