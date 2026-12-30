@@ -19,6 +19,9 @@ def view():
     bpy.context.window.scene = s
     s.frame_set(s.frame_current)
     bpy.context.view_layer.update()
+    # Force the inactive scene's unparented camera into its saved basis.
+    assert not s.camera.constraints and not s.camera.animation_data
+    s.camera.matrix_world = s.camera.matrix_basis.copy()
     assert (s.camera.matrix_world.translation - Vector((0, 0, 2.6))).length < 0.00001
     return s, ob
 
@@ -26,7 +29,7 @@ def view():
 def repair():
     scene, ob = view()
     mesh = ob.data
-    world = ob.matrix_world.copy()
+    world = ob.matrix_basis.copy()
     local = world.inverted()
     vs = [world @ v.co for v in mesh.vertices]
     cam = scene.camera
