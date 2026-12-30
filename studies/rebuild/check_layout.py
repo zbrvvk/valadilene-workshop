@@ -103,6 +103,15 @@ if __name__ == '__main__':
     import through, spillway, vestry_light
     through.check()
     spillway.check()
+    import quayside, gate_foot, climb_edge
+    quayside.check()
+    import wheel, bearing
+    wheel.check()
+    bearing.check()
+    gate_foot.check()
+    import street_apron
+    street_apron.check()
+    climb_edge.check()
     vestry_light.check()
     canopy.check()
     ridge.check()

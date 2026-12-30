@@ -68,7 +68,8 @@ def check():
                     depsgraph, start, direction, distance=60-(start-origin).length)
                 if not hit:
                     break
-                if obj.name != 'LXXX · Brume au fil de l’eau':
+                if obj.name not in ('LXXX · Brume au fil de l’eau',
+                                    'LXXX · Vapeur au fond de la cour'):
                     hits[obj.name] += 1
                     break
                 start = pt + .001*direction

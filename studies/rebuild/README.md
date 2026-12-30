@@ -4,6 +4,19 @@
 
 ![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)
 
+## CI · At the water’s edge
+
+In [the bridge view at 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935), the tips of the mill wheel barely rise above its rim. The model put the tips about 60 pixels too high in a frame 600 pixels tall. We shortened the [32 paddles](wheel.py), lowered the shaft by 52 cm and kept the bearing in the wall. All [197 original fittings](bearing.py) follow the assembly. The lowest paddle enters the water by 8.8 cm.
+
+| Top of the wheel, measured down from the top of the frame | PC estimate | Before | CI |
+|---|---:|---:|---:|
+| Covered bridge, 067 | 295 px | 235 px | 285 px |
+| [Street bridge at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109) | 264 px | 156 px | 199 px |
+
+The wheel still appears too broad and too high from the street. The hub in 067 is about 13 pixels too low. The [quay rail](quayside.py) opposite the wheel now continues to the right edge of the street bridge view. We kept the spacing of the existing posts.
+
+At the gate, [the hinge straps meet the pins](gate_foot.py) and both rollers sit on the paving in all three poses. We removed [six pieces of the earlier path](street_apron.py) that cut across the road surface. On the far side of the bridge we closed gaps along [both edges of the climb](climb_edge.py).
+
 ## C · Through the gate
 
 Start in **08 · Grand-Rue**. The left leaf of the factory gate is open, as in [the return at 1:47:56](https://archive.org/details/PC_Longplay_382_Syberia?t=6476). Look through it towards the fountain, then switch to **From the threshold**. The clearance is offset to one side of the mechanism. In scene **01** the gate remains closed.
@@ -47,6 +60,22 @@ In 173 the wing almost hides the next window. Passing the route tests does not s
 
 ```sh
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/windows.py
+```
+
+A [second test](occlusion.py) aims at a 21 × 41 grid on each pane. Counting from the rose towards the mill, the tower blocks 0 of 861 samples on the first upper window and 827 on the next one in 067. In 173 it blocks all 861 on both. Other structures are excluded from this test. We found 80 cm of the second pane inside the solid brickwork, across its full width. Reframing alone cannot expose that part.
+
+```sh
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/occlusion.py
+```
+
+### Would moving the tower fix it?
+
+We [intersected sightlines](fit_wing.py) from 067 and 173 through the same upper window of the tower. The closest points on those lines are 9 cm apart. Moving the tower and its wheel together to their midpoint would put the lowest paddle at X = 29.09 m. The water ends at X = 26.01 m.
+
+We repeated the test for all 81 combinations of −8, 0 and +8 pixels on the four image coordinates. The centre of that paddle still landed 2.20 to 3.97 m past the pond. This rules out a simple translation with the cameras, banks and axle length held fixed. It does not establish which of them is wrong.
+
+```sh
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/fit_wing.py
 ```
 
 ## XCVIII · Four blocked or missing connections
@@ -131,7 +160,7 @@ blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/reb
 
 Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the closed gate, **04** for the climb to the church, **07** for the second arch, and **08** for the open gate and street-level views. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,260 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,239 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Historical placement trial
 

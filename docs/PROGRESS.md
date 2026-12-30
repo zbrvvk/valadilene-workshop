@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · The wheel and its bearing
+
+[CI](../studies/rebuild/README.md#ci--at-the-waters-edge) fits the paddles to both the water and the old rim. The bearing, 197 smaller parts and quay railing have been checked against the surrounding meshes. We also repaired the factory gate hardware and the road leading up to the church. [Why the wing stayed in place](../studies/rebuild/README.md#would-moving-the-tower-fix-it).
+
 ## 30 December 2026 · Through the gate
 
 [Scene 08 in C](../studies/rebuild/README.md#c--through-the-gate) opens one leaf towards the garden. The [street walk](../studies/rebuild/crossing.py) now connects the notary, bakery and hotel to the fountain. We fitted the approach stones on the street bridge, cut back the bank between the two bridges and checked the path to the manor. [See the sacristy door from both sides](../studies/rebuild/sacristy.webp).

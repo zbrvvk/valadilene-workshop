@@ -247,6 +247,15 @@ def assemble(output, manifest):
     edits.update(through.build(reserve))
     edits.update(bend.build(reserve))
     edits.update(spillway.build(reserve))
+    import quayside, gate_foot, climb_edge
+    edits.update(quayside.build(reserve))
+    import wheel, bearing
+    edits.update(wheel.build(reserve))
+    edits.update(bearing.build(reserve))
+    edits.update(gate_foot.build(reserve))
+    import street_apron
+    edits.update(street_apron.build(reserve))
+    edits.update(climb_edge.build(reserve))
     vestry_light.build(town)
     edits.update(canopy.build(reserve))
     import paving
@@ -262,7 +271,7 @@ def assemble(output, manifest):
     crossing.build(street)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'C · Gate south of the road. Church climb east of the bridge. Test layout.'
+    town['street_layout'] = 'CI · Gate south of the road. Church climb east of the bridge. Test layout.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
     for s in bpy.data.scenes:
