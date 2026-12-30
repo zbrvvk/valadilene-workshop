@@ -29,8 +29,8 @@ space.clip_start=0.05
 space.lens=50
 for o in bpy.context.selected_objects:
     o.select_set(False)
-for c in s.objects:
-    if (c.display_type=='WIRE' or 'Гребень за колокольней' in c.name) and c.type=='MESH':
+for c in bpy.context.view_layer.objects:
+    if (c.display_type=='WIRE') and c.type=='MESH':
         c.hide_set(True)
 def shoot():
     for k,target,direction,distance in [

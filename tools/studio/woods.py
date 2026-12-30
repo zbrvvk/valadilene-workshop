@@ -3,7 +3,7 @@ import bpy
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
 
-s=max(bpy.data.scenes,key=lambda x:len(x.objects))
+s=bpy.context.scene
 bpy.context.window.scene=s
 cams={o.name[:3]:o for o in s.objects if o.type=='CAMERA'}
 dg=bpy.context.evaluated_depsgraph_get()
@@ -21,7 +21,7 @@ def rays(cam,x,y,depth=1):
         hit,pt,normal,face,obj,m=s.ray_cast(dg,p,direction,distance=cam.data.clip_end)
         if not hit:
             break
-        print('HIT',cam.name[:3],round(x,3),round(y,3),obj.name,vec(pt),vec(normal),round((pt-start).length,3))
+        print('HIT',cam.name[:3],round(x,3),round(y,3),obj.name,vec(pt),vec(normal),[m.name for m in obj.data.materials if m][:4],round((pt-start).length,3))
         p=pt+direction.normalized()*0.008
 
 for view in ['090','109','110','149','150']:
