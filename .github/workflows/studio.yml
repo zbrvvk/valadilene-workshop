@@ -5,11 +5,12 @@ on:
     paths: ['tools/studio/**', '.github/workflows/studio.yml']
 permissions:
   contents: read
+  actions: read
 jobs:
-  survey:
+  plates:
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,5 +37,29 @@ jobs:
           mkdir -p "$RUNNER_TEMP/blender"
           tar -xf "$f" --strip-components=1 -C "$RUNNER_TEMP/blender"
           echo "$RUNNER_TEMP/blender" >> "$GITHUB_PATH"
-      - name: Inspect scene
-        run: blender -b --factory-startup --disable-autoexec Valadilene-LXXXIV-Community.blend --python-exit-code 1 -P tools/studio/structure.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52672053384
+          name: candidate
+          github-token: ${{ github.token }}
+      - run: sha256sum --check v84.1.sha256
+      - name: Check both supported release files and a mismatch
+        run: |
+          set -euo pipefail
+          python3 -I tools/check.py
+          python3 -I tools/start.py 5
+          jq '.release="v84"' docs/example.json > old.json
+          test_edition() {
+            blender -b --factory-startup --disable-autoexec "$1" --python-exit-code 1 -P tools/preview.py -- "$2" "$3"
+          }
+          test_edition Valadilene-LXXXIV-Community.blend old.json prior.blend
+          test_edition Valadilene-v84.1.blend docs/example.json new.blend
+          if test_edition Valadilene-v84.1.blend old.json wrong.blend > mismatch.log 2>&1; then exit 1; fi
+          grep -F 'The proposal and model versions must match' mismatch.log
+          test ! -f wrong.blend
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/rebuild.py -- check
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/route.py
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P studies/crane/contact.py
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P studies/forest/check_crossing.py
+          sha256sum --check SHA256SUMS
+          sha256sum --check v84.1.sha256
