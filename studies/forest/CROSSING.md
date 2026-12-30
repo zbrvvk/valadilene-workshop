@@ -10,6 +10,22 @@
 
 *Camera 101 in the model. The arrow in the plan shows which way it looks. The outlines show the bounds of three objects, not a reconstruction of the riverbanks.*
 
+### Across the canal and back
+
+<p align="center">
+<a href="101.jpg"><img src="101.jpg" width="49%" alt="101. The blue deck in front, an orange stairway to the left and a gold railing behind"></a>
+<a href="102.jpg"><img src="102.jpg" width="49%" alt="102. Looking back along the same blue deck to the street"></a>
+</p>
+
+In our model the **blue deck** is the same in [101 · 01:14:51](https://archive.org/details/PC_Longplay_382_Syberia?t=4491) and [102 · 01:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The second view is from a later walk. It can help identify the deck. It cannot fill in the missing walk from the gate.
+
+| Camera | Blue deck | Orange staircase | Gold ironwork on the second bridge |
+|---|---:|---:|---:|
+| 101 | 109 | 43 | 10 |
+| 102 | 476 | 0 | 0 |
+
+These are [sampled hits in v84.2](../trace_parts.py) on the deck surface, stair stone and second bridge ironwork. The colours include neighbouring parts. A zero can miss a thin edge. [Method and command](../rail/README.md#check-the-two-meshes) · [View 101 with materials](../../docs/plates/101.jpg)
+
 ### What we measured
 
 The [v84 test line](../../routes/forest.json) starts at **(53, −7)**. Its smallest X is 47 m and its smallest Y is −7 m. Allowing 0.6 m to either side for the 1.2 m corridor gives conservative lower bounds of **46.4** in X and **−7.6** in Y. Each object below falls entirely outside at least one of those limits.

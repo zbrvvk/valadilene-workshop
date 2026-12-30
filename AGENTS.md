@@ -16,7 +16,7 @@ python3 -I tools/check.py
 
 - [#1 Street corners](https://github.com/zbrvvk/valadilene-workshop/issues/1) and [#5 Forest gate](https://github.com/zbrvvk/valadilene-workshop/issues/5) need an identifiable landmark across a camera cut. Start with the recording.
 - [#2 Canopy](https://github.com/zbrvvk/valadilene-workshop/issues/2) and [#3 Crane](https://github.com/zbrvvk/valadilene-workshop/issues/3) need support positions checked from two angles.
-- [#4 Rear steps](https://github.com/zbrvvk/valadilene-workshop/issues/4) needs a second view. Camera 187 reuses the reference for 155.
+- [#4 Rear steps](https://github.com/zbrvvk/valadilene-workshop/issues/4) needs an independent timestamp for camera 187. The [platform stairs](studies/rail/README.md) belong to the footbridge. A camera with `time: null` has no verified source link. Never copy a timestamp from its context view.
 
 ## Keep the evidence traceable
 

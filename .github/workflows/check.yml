@@ -15,6 +15,20 @@ jobs:
         run: |
           python3 -I tools/start.py
           python3 -I tools/start.py 2
-          python3 -I tools/start.py --json | python3 -I -c 'import json, sys; tasks = json.load(sys.stdin); assert tasks and all(t["views"] for t in tasks)'
+          python3 -I tools/start.py --json > "$RUNNER_TEMP/briefs.json"
+          python3 -I - "$RUNNER_TEMP/briefs.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          briefs = json.loads(Path(sys.argv[1]).read_text())
+          assert briefs and all(t['views'] for t in briefs)
+          for task in briefs:
+              if 'study' in task:
+                  assert Path(task['study']).is_file()
+              for camera in task['views']:
+                  assert (camera['source'] is None) == (camera['time'] is None)
+                  for field in ('render', 'viewport', 'inspection'):
+                      if field in camera:
+                          assert Path(camera[field]).is_file(), camera[field]
+          PY
       - name: Check the positions on the overhead plan
         run: node tools/camera_map.mjs > /dev/null

@@ -2,6 +2,8 @@
 
 [Question #1](https://github.com/zbrvvk/valadilene-workshop/issues/1) · [Town plan](../../docs/TOWN.md) · [Camera index](../../docs/VIEWS.md)
 
+[145 in Cycles](../../docs/plates/145.jpg) · [146 in Cycles](../../docs/plates/146.jpg) · [Scene 02 in Blender](../../docs/plates/viewport-bend.jpg) · [Scene 03 in Blender](../../docs/plates/viewport-street.jpg)
+
 **Can you match a building across two views?** These are Solid views of our rough models. Use the linked PC recording to check the buildings. A lamp or bench can appear more than once. A wall meeting a particular roof and drainpipe gives us more to go on.
 
 [![146. A curved end wall, a small doorway and a tree by the road](146.jpg)](146.jpg)

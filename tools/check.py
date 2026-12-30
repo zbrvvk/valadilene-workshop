@@ -36,7 +36,11 @@ if __name__=='__main__':
         require((ROOT / name).read_text(encoding='ascii').split()[0] == RELEASES[tag],
                 'Model checksum mismatch for ' + tag)
     require(len(VIEWS)==60, 'View count changed')
-    for v in VIEWS.values():
+    for key, v in VIEWS.items():
+        if v['time'] is None:
+            require(key == '187' and v['match'] == 'unverified' and v['context_view'] == '155',
+                    'Unexpected camera without a time')
+            continue
         require(re.fullmatch(r'\d\d:[0-5]\d:[0-5]\d',v['time']), 'Invalid time')
     cameras = json.loads((ROOT/'docs/cameras.json').read_text(encoding='utf8'), object_pairs_hook=unique)
     require(cameras.keys() == VIEWS.keys(), 'Camera and reference lists differ')
@@ -94,10 +98,9 @@ if __name__=='__main__':
     for page in ('README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
                  'docs/TOWN.md', 'docs/VIEWS.md',
                  'studies/forest/README.md', 'studies/forest/CROSSING.md', 'studies/crane/README.md',
-                 'studies/fountain/README.md',
+                 'studies/fountain/README.md', 'studies/rail/README.md',
                  'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md',
-                 'studies/canopy/README.md', 'studies/street/README.md', 'studies/crane/README.md',
-                 'studies/forest/CROSSING.md'):
+                 'studies/canopy/README.md', 'studies/street/README.md'):
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)
                 and doc.stat().st_size < 256000, f'Check page {page}')
@@ -111,13 +114,16 @@ if __name__=='__main__':
             asset = (doc.parent / path).resolve()
             require(asset.is_relative_to(ROOT) and asset.is_file() and asset.stat().st_size,
                     f'Missing local link in {page}: {ref}')
-    # Each camera entry must identify its source time and be reachable by its ID.
+    # Check every camera row. A missing time must not silently inherit another camera’s link.
     index = (ROOT / 'docs/VIEWS.md').read_text(encoding='utf8')
     for view, data in VIEWS.items():
         anchor = f'<a name="cam-{view}"></a>'
         require(index.count(anchor) == 1, f'Check camera anchor {view}')
         row = index.split(anchor, 1)[1].split('\n', 1)[0]
         stamp = data['time']
+        if stamp is None:
+            require('unverified' in row and '?t=' not in row, 'Check unverified camera ' + view)
+            continue
         h, m, s = map(int, stamp.split(':'))
         seconds = h * 3600 + m * 60 + s
         require(f'[{stamp}](https://archive.org/details/PC_Longplay_382_Syberia?t={seconds})' in row,

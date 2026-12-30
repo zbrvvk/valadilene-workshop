@@ -2,7 +2,7 @@
 
 We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one editable 3D model and a map. **It’s still very rough. We need help matching the streets, buildings and machinery to the original views.**
 
-**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 52 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
+**[Download the Blender scene · 417 MiB](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)**　·　[Town in 3D](#inside-the-model)　·　[Town map](docs/TOWN.md)　·　[All 61 pictures](docs/GALLERY.md)　·　[Help with a detail](#can-you-find-the-gate)　·　[For agents](AGENTS.md)
 
 [![The wet cobbles of the main street looking past the bakery](docs/plates/street.jpg)](docs/plates/street.jpg)
 
@@ -36,6 +36,13 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 *Back at the factory bridge. We set up the earlier shot again in [v84.1](docs/BUILD.md). [See the street in morning mist](docs/GALLERY.md#back-to-the-bridge).*
 
 <p align="center">
+<a href="docs/plates/hotel-lanterns.jpg"><img src="docs/plates/hotel-lanterns.jpg" width="49%" alt="Two lantern posts and the curved canopy above the hotel doors"></a>
+<a href="docs/plates/station-clock.jpg"><img src="docs/plates/station-clock.jpg" width="49%" alt="The clock and glass roof of the station behind the tree"></a>
+</p>
+
+*Two familiar views from the v84.2 work in progress. [Look closer at the hotel, station and canal](docs/GALLERY.md#the-station-clock).*
+
+<p align="center">
 <a href="docs/plates/065.jpg"><img src="docs/plates/065.jpg" width="49%" alt="The tree and the iron bench on the walk to the factory"></a>
 <a href="docs/plates/066.jpg"><img src="docs/plates/066.jpg" width="49%" alt="The factory door and the curved canopy"></a>
 </p>
@@ -53,6 +60,10 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 
 *Our v84.1 model in a clay finish. Follow the five paths from the fountain. The factory is on the left and the station is on the right. [Find 19 cameras on the plan](docs/TOWN.md#where-the-cameras-stand) · [See the same area in Blender](docs/plates/viewport-town.jpg).*
 
+[![Scene 06 in Blender with the winding house on the left and the station across the canal](docs/plates/viewport-rooftop.jpg)](docs/plates/viewport-rooftop.jpg)
+
+*The same neighbourhood in the [download](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). In the scene menu at the top right, choose **06 · Factory and station**. Choose **05 · Town plan** for a [straight-down view](docs/plates/viewport-plan.jpg).*
+
 [![The factory bridge · cast iron and the rose window in Blender](docs/plates/viewport-067.jpg)](docs/plates/viewport-067.jpg)
 
 <p align="center">
@@ -60,7 +71,7 @@ We’re rebuilding the town from Benoît Sokal’s *Syberia* (PC, 2002) as one e
 <a href="docs/plates/viewport-176.jpg"><img src="docs/plates/viewport-176.jpg" width="49%" alt="The locomotive under the footbridge in Blender"></a>
 </p>
 
-*Blender 4.3.2 in Solid mode. [Open all 16 screenshots](docs/GALLERY.md#inside-the-blender-scene) or [compare a view with the original game](docs/VIEWS.md).*
+*Blender 4.3.2 in Solid mode. [Open all 20 screenshots](docs/GALLERY.md#inside-the-blender-scene) or [compare a view with the original game](docs/VIEWS.md).*
 
 ## Two windows on a curved wall
 
@@ -79,7 +90,7 @@ We still don’t know where this house stands. [Can you recognise it from anothe
 
 In [30 seconds of the PC game](https://archive.org/details/PC_Longplay_382_Syberia?t=4471), Kate walks up to a gate. The camera cuts. She’s on a bridge. [vespry spotted](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) a second bridge in the distance. When we [checked our map](studies/forest/CROSSING.md), the path we had tested missed both bridges.
 
-[![Canal · two bridges and the far stairs in Blender](docs/plates/viewport-101.jpg)](docs/plates/viewport-101.jpg)
+[![Two bridges over the canal and the stairway on the far bank](docs/plates/101.jpg)](docs/plates/101.jpg)
 
 **[Share a clue in #5](https://github.com/zbrvvk/valadilene-workshop/issues/5)**. Can you see the same landmark before and after the cut? Two timestamps and a short description will help. Any language is welcome.
 

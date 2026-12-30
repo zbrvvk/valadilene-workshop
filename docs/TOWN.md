@@ -12,6 +12,10 @@ We drew the map from [the public v84 model](https://github.com/zbrvvk/valadilene
 
 *Looking across the street towards the factory and the railway in v84.1. This clay view helps locate buildings. Use the plan above for distances. [Higher view](GALLERY.md#from-above) · [Find a camera](VIEWS.md).*
 
+[![The entire town seen from directly above in scene 05 of Blender](plates/viewport-plan.jpg)](plates/viewport-plan.jpg)
+
+*Select **05 · Town plan** in the [Blender file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to inspect the buildings. Scene [06](plates/viewport-rooftop.jpg) looks across the same roofs.*
+
 ## Where the cameras stand
 
 In Blender choose **05 · Town plan** from the scene selector at the top right. **06 · Factory and station** looks across the roofs. Press **Numpad 0** if you have left the camera view. Both scenes share the town meshes with scene 01. Moving a building changes it in every linked scene. The two cameras use the same framing as our clay pictures. The working views use Workbench. They omit the fog volumes and some grass and ground detail.

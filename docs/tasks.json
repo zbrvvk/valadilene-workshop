@@ -39,18 +39,19 @@
       "176",
       "187"
     ],
-    "question": "Is there an independent view of the rear steps?",
-    "deliverable": "Give a time and name a newly visible edge, or explain what hides it. Camera 187 shares 155's source. Check 176 for context only."
+    "question": "Where in the PC recording can we see the short steps into the locomotive?",
+    "deliverable": "Find a timestamp for the steps below the arched door in 187. Views 155 and 176 show the footbridge stairs. If a column hides the entrance, report which edge remains visible."
   },
   {
     "issue": 5,
     "place": "Forest gate",
     "views": [
       "101",
+      "102",
       "087",
       "179"
     ],
     "question": "What can we follow from the gate to the bridge when the view changes?",
-    "deliverable": "Check 01:14:31–01:15:01 for a fixed landmark across the cut, a contradiction, or what remains hidden. Line A misses the bridges. Use 179 only for the church approach."
+    "deliverable": "Check 01:14:31–01:15:01 for a fixed landmark across the cut, a contradiction or an obstruction. Compare the return view at 01:26:49 separately. The test path misses both bridges. Use 179 only for the church approach."
   }
 ]

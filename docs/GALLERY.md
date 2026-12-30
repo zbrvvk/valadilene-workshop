@@ -2,7 +2,7 @@
 
 [Download v84.2](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) · [Town plan](TOWN.md) · [Workshop](../README.md)
 
-[Earlier renders](#from-the-bakery-to-the-viaduct) · [Two familiar angles](#back-to-the-bridge) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
+[Earlier renders](#from-the-bakery-to-the-viaduct) · [Familiar angles](#back-to-the-bridge) · [Station and hotel](#the-station-clock) · [New renders](#the-town-in-cycles) · [From above](#from-above) · [Blender windows](#inside-the-blender-scene)
 
 ## From the bakery to the viaduct
 
@@ -43,6 +43,29 @@ We went back to two of our earlier compositions in v84.1. Both are new 2304 × 1
 [![Looking past the bakery towards the stairs in the morning mist](plates/street-morning.jpg)](plates/street-morning.jpg)
 
 *Looking down the wet street past the bakery. [See the shopfront from across the street](plates/viewport-058.jpg).*
+
+## The station clock
+
+[![The clock and glass roof of the station behind the tree](plates/station-clock.jpg)](plates/station-clock.jpg)
+
+*The ironwork under the clock, seen across the grass. [Inspect it in Blender](plates/viewport-074.jpg).*
+
+[![Two lantern posts and the curved canopy above the hotel doors](plates/hotel-lanterns.jpg)](plates/hotel-lanterns.jpg)
+
+*The hotel entrance between the lamps. Compare the [earlier study](plates/hotel.jpg). We returned to both compositions with temporary cameras during work on v84.2.*
+
+[![Two bridges over the canal and the stairway on the far bank](plates/101.jpg)](plates/101.jpg)
+
+*From [camera 101](VIEWS.md#cam-101) the second railing is just visible behind the first. [Find the two bridges](../studies/forest/CROSSING.md).*
+
+<p align="center">
+<a href="plates/145.jpg"><img src="plates/145.jpg" width="49%" alt="The curve of the road beneath the tower in 145"></a>
+<a href="plates/146.jpg"><img src="plates/146.jpg" width="49%" alt="The red door and arched windows behind the street lamp in 146"></a>
+</p>
+
+*[145](VIEWS.md#cam-145) and [146](VIEWS.md#cam-146) still have their own scenes. [Help place these street corners](../studies/street/README.md).*
+
+These five Cycles plates were made during the v84.2 build, before the final adjustment to ground shading. We used the model’s numbered cameras for the canal and both street corners.
 
 ## The town in Cycles
 
@@ -121,7 +144,7 @@ We rendered the public model in Blender 4.3.2. The factory approach and bridge (
 
 *[155](VIEWS.md#cam-155) Stairs above the tracks　 ·　[176](VIEWS.md#cam-176) Beneath the footbridge*
 
-[Help check the steps behind the locomotive](https://github.com/zbrvvk/valadilene-workshop/issues/4). The column and the bench are useful landmarks when you switch sides.
+[Compare the two staircases](../studies/rail/README.md) · [Help check the steps behind the locomotive](https://github.com/zbrvvk/valadilene-workshop/issues/4). The column and the bench are useful landmarks when you switch sides.
 
 ## From above
 
@@ -138,6 +161,21 @@ We rendered the public model in Blender 4.3.2. The factory approach and bridge (
 *Four orthographic views of the same town in v84.1. We used clay materials and left out fog, fine grass and overlapping patches of ground so you can follow the paths. The backs of many buildings are still blank. [See the camera positions](TOWN.md#where-the-cameras-stand).*
 
 ## Inside the Blender scene
+
+[![Scene 06 in Blender with the winding house on the left and the station across the canal](plates/viewport-rooftop.jpg)](plates/viewport-rooftop.jpg)
+
+*Scene 06 in v84.2. The factory and station share the same buildings with scene 01.*
+
+[![Scene 05 in Blender looking straight down at the linked town](plates/viewport-plan.jpg)](plates/viewport-plan.jpg)
+
+*Choose scene 05 for a view from directly above. [Open the plan with camera markers](TOWN.md#where-the-cameras-stand).*
+
+<p align="center">
+<a href="plates/viewport-bend.jpg"><img src="plates/viewport-bend.jpg" width="49%" alt="Scene 02 in Blender with a street lamp and a bench along the bend"></a>
+<a href="plates/viewport-street.jpg"><img src="plates/viewport-street.jpg" width="49%" alt="Scene 03 in Blender with the curved wall and tall window behind the lamp"></a>
+</p>
+
+*Scenes 02 and 03 in Blender. The model ends just outside the original view in places. [Check how the windows meet the wall](../studies/street/README.md#why-a-second-angle-matters).*
 
 [![The town from above in Blender, from the factory across the canal to the church](plates/viewport-town.jpg)](plates/viewport-town.jpg)
 

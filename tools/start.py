@@ -12,10 +12,13 @@ def brief(task, views, poses):
     cameras = []
     for key in task['views']:
         camera = views[key]
-        h, m, s = map(int, camera['time'].split(':'))
+        source = None
+        if camera['time'] is not None:
+            h, m, s = map(int, camera['time'].split(':'))
+            source = RECORDING + str(3600*h + 60*m + s)
         pose = poses[key]
         scene = pose['scene']
-        entry = dict(id=key, scene=scene, **camera, pose=pose, placed=scene in ('01', '04'), source=RECORDING + str(3600*h + 60*m + s))
+        entry = dict(id=key, scene=scene, **camera, pose=pose, placed=scene in ('01', '04'), source=source)
         if entry['placed']:
             x, y, _ = pose['location_m']
             entry['plan_xy_px'] = [round(12 * (x + 94), 2), round(12 * (127 - y), 2)]
@@ -23,13 +26,18 @@ def brief(task, views, poses):
             path = f'docs/plates/{prefix}{key}.jpg'
             if (ROOT / path).is_file():
                 entry[kind] = path
+        if key in ('145', '146'):
+            entry['viewport'] = f"docs/plates/viewport-{'bend' if key == '145' else 'street'}.jpg"
+        group = {'101': 'forest', '102': 'forest', '155': 'rail', '176': 'rail', '187': 'rail'}.get(key)
+        if group:
+            entry['inspection'] = f'studies/{group}/{key}.jpg'
         cameras.append(entry)
     result = dict(task, views=cameras, issue_url=f"{BASE}/issues/{task['issue']}",
                   release='v84.2', edition='PC 2002',
                   plan=dict(path='docs/plates/town-plan.jpg', width=2496, height=2184,
                             pixels_per_metre=12, origin='top left', axes=['right', 'down']))
     study = {1: 'street/README.md', 2: 'canopy/README.md', 3: 'crane/README.md',
-             5: 'forest/CROSSING.md'}.get(task['issue'])
+             4: 'rail/README.md', 5: 'forest/CROSSING.md'}.get(task['issue'])
     if study:
         result['study'] = f'studies/{study}'
     if task['issue'] == 5:
@@ -60,7 +68,8 @@ def main():
         if 'gate' in t:
             print('Gate   01:14:31', t['gate'])
         for c in t['views']:
-            print('Scene', c['scene'], '·', c['id'], c['time'], c['source'], c['match'], c['name'])
+            link = f"{c['time']} {c['source']}" if c['source'] else 'No verified time'
+            print('Scene', c['scene'], '·', c['id'], link, c['match'], c['name'])
         print('Check the latest discussion before contributing.', t['issue_url'])
 
 
