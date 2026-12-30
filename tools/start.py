@@ -13,9 +13,15 @@ def brief(task, views):
     for key in task['views']:
         camera = views[key]
         h, m, s = map(int, camera['time'].split(':'))
-        cameras.append(dict(id=key, **camera, source=RECORDING + str(3600*h + 60*m + s)))
+        scene = {'145': '02', '146': '03', '179': '04'}.get(key, '01')
+        entry = dict(id=key, scene=scene, **camera, source=RECORDING + str(3600*h + 60*m + s))
+        for kind, prefix in [('viewport', 'viewport-'), ('render', '')]:
+            path = f'docs/plates/{prefix}{key}.jpg'
+            if (ROOT / path).is_file():
+                entry[kind] = path
+        cameras.append(entry)
     result = dict(task, views=cameras, issue_url=f"{BASE}/issues/{task['issue']}",
-                  release='v84', edition='PC 2002')
+                  release='v84.1', edition='PC 2002')
     if task['issue'] == 5:
         result['gate'] = RECORDING + '4471'
     return result
@@ -37,11 +43,11 @@ def main():
         print('Choose a number, e.g. python3 -I tools/start.py 2')
     else:
         t = selected[0]
-        print(t['question'], t['deliverable'], 'PC 2002 / model v84', sep='\n')
+        print(t['question'], t['deliverable'], 'PC 2002 / model v84.1', sep='\n')
         if 'gate' in t:
             print('Gate   01:14:31', t['gate'])
         for c in t['views']:
-            print(c['id'], c['time'], c['source'], c['match'], c['name'])
+            print('Scene', c['scene'], '·', c['id'], c['time'], c['source'], c['match'], c['name'])
         print('Check the latest discussion before contributing.', t['issue_url'])
 
 

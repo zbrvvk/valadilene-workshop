@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 VIEWS = json.loads((ROOT / 'docs/views.json').read_text(encoding='utf8'))
 BASE_SHA = 'cb5f4f1be7e0a92f3909eb23f6bc9bd0828d2733e7d0949e733443d7e34635d3'
 
+RELEASES = {'v84': BASE_SHA, 'v84.1': 'a060439cfa653e51a9d0c9f9ef423ae8dfe73c52b86c03353c7b32b4e93d58ae'}
+
 def require(ok, msg):
     if not ok:
         raise ValueError(msg)
@@ -20,7 +22,7 @@ def load_proposal(path):
     require(not path.is_symlink() and path.is_file() and path.stat().st_size <= 8192, 'Invalid file')
     p = json.loads(path.read_text(encoding='utf8'), object_pairs_hook=unique)
     require(type(p) is dict and set(p) == {'view','object','release','delta_mm','reason','source'}, 'Wrong fields')
-    require(p['release']=='v84' and type(p['view']) is str and p['view'] in VIEWS, 'Wrong release or view')
+    require(type(p['release']) is str and p['release'] in RELEASES and type(p['view']) is str and p['view'] in VIEWS, 'Wrong release or view')
     for k,mini,limit in [('object',1,128), ('source',5,500), ('reason',12,1000)]:
         s=p[k]
         require(type(s) is str and mini<=len(s.strip())<=limit and s.isprintable(), 'Invalid '+k)
@@ -62,12 +64,16 @@ if __name__=='__main__':
     # Local links only. Never request a remote resource from a contribution.
     for page in ('README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
                  'docs/TOWN.md', 'docs/VIEWS.md',
-                 'studies/forest/README.md', 'studies/fountain/README.md',
+                 'studies/forest/README.md', 'studies/forest/CROSSING.md', 'studies/crane/README.md',
+                 'studies/fountain/README.md',
                  'docs/BUILD.md', 'docs/RELEASE.md', 'RIGHTS.md'):
         doc = ROOT / page
         require(doc.is_file() and doc.resolve().is_relative_to(ROOT)
                 and doc.stat().st_size < 256000, f'Check page {page}')
-        for ref in re.findall(r'\]\(([^\s)]+)\)', doc.read_text(encoding='utf8')):
+        source = doc.read_text(encoding='utf8')
+        links = re.findall(r'\]\(([^\s)]+)\)', source)
+        links.extend(re.findall(r'(?:href|src)="([^"]+)"', source))
+        for ref in links:
             path = ref.split('#', 1)[0]
             if not path or path.startswith(('https://', 'http://')):
                 continue

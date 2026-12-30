@@ -28,8 +28,8 @@
       "079",
       "169"
     ],
-    "question": "Does the crane support touch the floor?",
-    "deliverable": "Compare both angles. Distinguish the shadow from the bottom edge. If measured in v84, give object names and the signed gap in millimetres."
+    "question": "Where is the crane shoe relative to the floor joints in the original game?",
+    "deliverable": "v84 overlaps the floor by 2.3 mm. Locate the foot beside a fixed reference in 079 or find another view that shows its position. The base centres are outside 169."
   },
   {
     "issue": 4,
@@ -51,6 +51,6 @@
       "179"
     ],
     "question": "What can we follow from the gate to the bridge when the view changes?",
-    "deliverable": "Check 01:14:31–01:15:01. Record a fixed landmark before and after the cut, a contradiction, or what remains hidden. Use 179 only to compare the church approach."
+    "deliverable": "Check 01:14:31–01:15:01 for a fixed landmark across the cut, a contradiction, or what remains hidden. Line A misses the bridges. Use 179 only for the church approach."
   }
 ]
