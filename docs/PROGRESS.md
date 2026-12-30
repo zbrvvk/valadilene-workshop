@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 30 December 2026 · Around the church
+
+[XCIX](../studies/rebuild/README.md#xcix--the-sacristy-and-the-churchyard) joins the sacristy steps to the room behind the fanlight. We repaired the churchyard perimeter, the slope behind the manor and three broken trees by the road. The [two-window comparison](../studies/rebuild/README.md#two-windows-disagree) exposes a remaining error in the factory view from the street.
+
 ## 30 December 2026 · From the fountain to the platform
 
 In [XCVIII](../studies/rebuild/README.md), the station path now passes the last kerb, climbs eight steps and goes through the open doors. Reopening the workshop file and the public rebuild gave the same 22,977 surface checks and 6,462 clearance checks. We also reopened the side path at the manor and the underground crypt passage. A new street camera looks back at the projecting gable of the hotel wing.

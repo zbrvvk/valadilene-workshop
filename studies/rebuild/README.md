@@ -4,6 +4,31 @@
 
 ![Blender plan of the road, gateway, courtyard the two crossings and the climb to the church](avenue.webp)
 
+## XCIX · The sacristy and the churchyard
+
+Follow the path [past the lift at 1:28:17](https://archive.org/details/PC_Longplay_382_Syberia?t=5297) and [look back along the buttresses at 1:28:31](https://archive.org/details/PC_Longplay_382_Syberia?t=5311). A bare tree faces a door with a radiating fanlight. [Inside at 1:28:43](https://archive.org/details/PC_Longplay_382_Syberia?t=5323), the corresponding fanlight is on the left. The right door has coloured glass. We have no evidence for where that second door leads.
+
+Our room was at the wrong end of the wall. We [moved the interior](sacristy.py), opened a recess through the wall and fitted steps, two rails and the existing closed door. The new scene 08 cameras **Sacristy steps** and **Sacristy doors** look at the same wall from opposite sides. The distance of 9.14 m from the lift is a model choice. The [tree](ash.py) appears at the edge of the forward view in the model. We cannot make it out there in the recording.
+
+The churchyard test checks 9,660 samples of the walk, 300 railing contacts and 247 rays at the door. Those rays strike the wood and clear the masonry when the door layers are omitted. The [churchyard perimeter](perimeter.py) now has footings over the descending gallery. The gate brackets meet the piers.
+
+On the way back, [three cut tree trunks](bend.py) have their missing sections and [the alders](canopy.py) now branch out from their original limbs. We kept the early crowns in reserve. The [church skyline](ridge.py) uses the dedicated horizon in scene 04. Behind the manor the [ridge](rear_grade.py) previously rose through camera 183. Its summit and the camera stayed fixed while the lower slope moved clear of the garden.
+
+### Two windows disagree
+
+Compare the upper window in the curved wing with the upper hall window beside the rose. These are horizontal separations in 800 × 600 frames. The PC figures are estimates. The model values project the centres of the glass even where another surface hides them.
+
+| View | PC recording | XCIX projection |
+|---|---:|---:|
+| [Covered bridge · 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935) | about 287 px | 263.9 px |
+| [Street · 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205) | about 120 px | 2.9 px |
+
+In 173 the wing almost hides the next window. Passing the route tests does not settle the factory position. [Repeat the measurement](windows.py) on a rebuilt file.
+
+```sh
+blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/windows.py
+```
+
 ## XCVIII · Four blocked or missing connections
 
 [![Station forecourt and the open door in XCVIII, camera 074](074.webp)](074.webp)
@@ -84,9 +109,9 @@ python3 studies/rebuild/compare.py before.json after.json placement.json -17.4
 blender -b --disable-autoexec crossing.blend --python-exit-code 1 -P studies/rebuild/check_walk.py
 ```
 
-Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church and **07** for the second arch and **08** for the street-level views. The new working file is separate from the release.
+Open `crossing.blend` and select **05** to inspect the street from above. Use **01** for the gate, **04** for the climb to the church, **07** for the second arch, and **08** for the street-level views. The new working file is separate from the release.
 
-We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,355 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
+We tested this route on a local rebuild of v84.2 from the original Community file using the [release scripts](../../docs/BUILD.md). We checked the geometry fingerprint again after reopening our local v84.2 build. Its compressed file checksum differs from the distributed binary. We used the builder’s `--rebuilt` option for that local copy, which the assembly script checks against the geometry fingerprint. Reopening the output gave 4,293 verified rigid placements, with all 5,341 original objects accounted for. The surface tests passed on this build as well.
 
 ## Historical placement trial
 

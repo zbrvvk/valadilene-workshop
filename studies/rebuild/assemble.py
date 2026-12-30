@@ -236,6 +236,13 @@ def assemble(output, manifest):
     edits.update(approach.build(rows, groups, reserve))
     import verge
     edits.update(verge.build(town.objects))
+    import sacristy, rear_grade, bend, canopy, ridge
+    edits.update(sacristy.build(town.objects, reserve))
+    edits.update(rear_grade.build(reserve))
+    edits.update(bend.build(reserve))
+    edits.update(canopy.build(reserve))
+    edits.update(ridge.build())
+    edits.update(clean_links(town))
     for n in edits:
         if n in groups:
             groups[n] = 'T'
@@ -243,7 +250,7 @@ def assemble(output, manifest):
     observations.build(town)
     groups.update({'Map · Plan':'T', 'Map · Rooftops':'T'})
     bpy.context.view_layer.update()
-    town['street_layout'] = 'XCVIII · Gate south of the road. Church climb east of the bridge. Test layout.'
+    town['street_layout'] = 'XCIX · Gate south of the road. Church climb east of the bridge. Test layout.'
     town['bridge_101'] = study.name
     assert study.camera in list(study.objects)
     for s in bpy.data.scenes:
