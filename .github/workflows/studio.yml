@@ -1,4 +1,4 @@
-name: Survey community scene
+name: Build editable city candidate
 on:
   push:
     branches: ['studio/v84']
@@ -12,10 +12,10 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        batch: ["cycles 720 1 821"]
+        batch: ["city"]
     if: github.repository == 'zbrvvk/valadilene-workshop'
     runs-on: ubuntu-latest
-    timeout-minutes: 28
+    timeout-minutes: 32
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,18 +48,34 @@ jobs:
           name: candidate
           github-token: ${{ github.token }}
       - run: sha256sum --check v84.1.sha256
-      - name: Capture the Blender window or render the camera
-        env:
-          BATCH: ${{ matrix.batch }}
-          LIBGL_ALWAYS_SOFTWARE: "1"
+      - name: Validate inputs, refit 146 and add linked views of the town
         run: |
           set -euo pipefail
-          read -ra args <<< "$BATCH"
-          if [[ "${args[0]}" = screen ]]; then
-            export BLENDER_USER_CONFIG="$RUNNER_TEMP/empty-config"
-            mkdir -p "$BLENDER_USER_CONFIG"
-            blender --background --factory-startup --disable-autoexec --python-expr 'import bpy; bpy.context.preferences.view.show_splash=False; bpy.ops.wm.save_userpref()'
-            xvfb-run -a -s "-screen 0 1920x1080x24" blender --disable-autoexec -p 0 0 1920 1080 Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/angles.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          else
-            blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/studio/angles.py -- "${args[@]}" 2>&1 | grep -vE "Synchronizing object|Rendering [0-9]+ /|Updating (Images|Lights|Scene|Objects|Geometry|Shaders)"
-          fi
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/rebuild_street.py -- build
+          sha256sum Valadilene-v84.2.blend | tee v84.2.sha256
+          stat -c "SAVED %s" Valadilene-v84.2.blend
+          cat v84.2-geometry.txt
+      - name: Reopen the saved asset and check all cameras, the canopy, bridge and crane
+        run: |
+          set -euo pipefail
+          cp tools/studio/check_candidate.py tools/check.py
+          cp tools/studio/example.json docs/example.json
+          sed -i "s/DIGEST/$(cut -c1-64 v84.2.sha256)/" tools/check.py
+          python3 -I tools/check.py
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/rebuild_street.py -- check
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P studies/canopy/project.py -P studies/forest/check_crossing.py -P studies/crane/contact.py -P tools/measure_cameras.py
+          blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-exit-code 1 -P tools/preview.py -- docs/example.json "trial.blend"
+          if blender -b --factory-startup --disable-autoexec Valadilene-v84.1.blend --python-exit-code 1 -P tools/preview.py -- docs/example.json "wrong.blend" > version.log 2>&1; then exit 1; fi
+          grep -F 'The proposal and model versions must match' version.log
+          test ! -f wrong.blend
+          sha256sum -c v84.2.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: city
+          path: |
+            Valadilene-v84.2.blend
+            v84.2.sha256
+            v84.2-geometry.txt
+          compression-level: 0
+          retention-days: 2
+          if-no-files-found: error
