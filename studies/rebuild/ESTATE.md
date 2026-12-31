@@ -1,6 +1,6 @@
 # The five paths at the fountain
 
-[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CVIII](../../docs/BUILD.md#estate-plan--cviii) · [Camera positions](estate-cameras.csv)
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CX](../../docs/BUILD.md#station-entrance--cx) · [Camera positions](estate-cameras.csv)
 
 [![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
 
@@ -86,6 +86,22 @@ The clock sits to the right of the tree in **072**. The extra path crossing the 
 [![The new view towards the station and the return view from the edge of the platform approach](estate-return.webp)](estate-return.webp)
 
 For the return walk, open scene **08**. **Street · From the park** faces the station. **Street · Station to the fountain** looks the other way. These are extra workshop cameras. Both paths use the same steps and the same 1.20 m opening into the station.
+
+### Framing the clock
+
+[![The same CX station in 072 on the left and from Maple and station on the right](station-maple.webp)](station-maple.webp)
+
+Follow the diagonal footpath at the bottom of **072** on the left. The path leads to the manor. The right image uses **Street · Maple and station** in scene **08**, about 5.7 metres from the original camera with a 40.25 mm lens. The road and kerbs fall below the picture. We kept the original view so that both interpretations can be inspected. Neither establishes the original camera position.
+
+The [framing check](station_name.py) clips the faces of two path sections and four kerbs against each camera’s field of view, including the vertical shift in 072. All six enter the original frame. None enter the alternate frame. This test concerns geometry, so it does not account for grass obscuring the stone.
+
+[![On the left the earlier name board in CVII. On the right the lower, narrower board in CX. The same stairs and doorway remain in view.](station-brass.webp)](station-brass.webp)
+
+In **074**, the new lettering is 21% narrower. It sits 88.5 cm lower, on the axis of the door. The dimensions are a visual fit. The ends of ten pins previously extended past the glazing. Each now enters one of two rails that meet the vertical frames on either side. The door still opens inwards, with a clear width of 1.20 m.
+
+The second new camera, **Street · Below the station clock**, looks up at the lettering from the terrace. The light on the far wall is a trial. In the PC view the ironwork casts longer diagonal shadows. The two renders of 074 have different sample counts and lighting, so compare outlines first.
+
+[Build CX](../../docs/BUILD.md#station-entrance--cx) · [Check station access](check_station.py)
 
 ## What changed in the mist
 

@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CIX in Blender](docs/BUILD.md#rear-garden--cix) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CX in Blender](docs/BUILD.md#station-entrance--cx) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -55,6 +55,8 @@ The tower appears between the rock and the fir before the gate comes into view. 
 Take the path towards the hedge. Behind the garden, the walk divides. Continue to the manor or take the turn towards the station.
 
 [![The station clock through the trees and the open entrance seen from the steps, CVII](studies/rebuild/estate-station.webp)](studies/rebuild/ESTATE.md#the-station)
+
+[See how the frame changes by the maple](studies/rebuild/ESTATE.md#framing-the-clock)
 
 From the fountain, the direct path and the longer walk through the park meet at the foot of these steps. [Walk back towards the fountain](studies/rebuild/ESTATE.md#the-station) · [Check both approaches](studies/rebuild/check_station.py)
 

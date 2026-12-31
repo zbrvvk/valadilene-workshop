@@ -42,6 +42,10 @@ def check(town):
         import orchard
         orchard.verify(town)
         LOOKS += orchard.VIEWS
+    if town.get('station_board'):
+        import station_name
+        station_name.verify(town)
+        LOOKS += station_name.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

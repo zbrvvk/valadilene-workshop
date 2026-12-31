@@ -2,6 +2,23 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Station entrance · CX
+
+Start with the [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. As with CIX, run from the repository root with a new output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CX.blend --variant CX
+```
+
+Alternatively, start directly from CIX and check the saved file.
+
+```sh
+blender -b --disable-autoexec Valadilene-CIX.blend --python-exit-code 1 -P studies/rebuild/station_name.py -- Valadilene-CX.blend
+blender -b --disable-autoexec Valadilene-CX.blend --python-exit-code 1 -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py
+```
+
+[The station study](../studies/rebuild/ESTATE.md#framing-the-clock) explains the framing test. The two new views are in scene 08. All 84 cameras listed for CIX are still available.
+
 ## Rear garden · CIX
 
 Use Blender 4.3.2, Python 3.11 or later and the original [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). From the repository root, choose an unused output name.

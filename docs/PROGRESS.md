@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Where the path crosses the frame
+
+In 072 a path to the manor crosses the lower edge of the picture. [Two cameras on the same CX model](../studies/rebuild/ESTATE.md#framing-the-clock) show how it can disappear when the viewpoint changes. The station name board now has a pair of steel carriers. All ten fixings end in the steel, clear of the glazing. [Build CX](BUILD.md#station-entrance--cx)
+
 ## 31 December 2026 · At the foot of the ladder
 
 [Compare the rear garden](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor) from the two original cameras. The CIX pass changes materials on 42 objects and keeps the existing meshes intact. A new mesh adds leaves above the return path. The [two new cameras](../studies/rebuild/garden-cameras.csv) are in scene 08. [Build instructions](BUILD.md#rear-garden--cix)
