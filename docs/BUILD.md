@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Mill hood · CXVI
+
+The [hood above the rose window](../studies/rebuild/ESTATE.md#above-the-rose-window) is a separate piece fitted to the existing cast iron. Rebuild from the v84.2 release with Blender 4.3.2 and a fresh destination
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXVI.blend --variant CXVI
+```
+
+Or upgrade a trusted CXV file saved in scene 01
+
+```sh
+blender -b --disable-autoexec Valadilene-CXV.blend --python-exit-code 1 -P studies/rebuild/hood.py -- Valadilene-CXVI.blend
+```
+
+The reopened incremental build passed the bank, layout, walk, plan and street checks. In scene 08 select **Street · Rose window hood**. The numbered cameras stay in place. The release route has been verified through CXV. Its final CXVI check still needs confirmation.
+
 ## Dormer copper · CXV
 
 Use Blender 4.3.2 with a fresh output path. To start from the v84.2 release, run

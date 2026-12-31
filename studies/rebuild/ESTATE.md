@@ -1,6 +1,6 @@
 # The five paths at the fountain
 
-[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXV](../../docs/BUILD.md#dormer-copper--cxv) · [CVIII camera positions](estate-cameras.csv)
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXVI](../../docs/BUILD.md#mill-hood--cxvi) · [CVIII camera positions](estate-cameras.csv)
 
 [![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
 
@@ -219,3 +219,11 @@ Look at the narrow panel beside each shutter. In CXIV the back of the iron stopp
 In the [CXV check](copper.py), triangles from all 370 short pieces of iron meet the two sheets. Each of the 24 louvres meets its frame at both ends. The leaves have turned 22° on the same hinge axes. Two local materials follow the direction of runoff on the copper roof. Reflected light inside the opening makes the timber visible.
 
 The pictures use scene 08 and the same camera with different sample counts. [Build CXV](../../docs/BUILD.md#dormer-copper--cxv) to inspect the joins from either side. The panel joints are a modelling proposal. Their dimensions come from this mesh.
+
+## Above the rose window
+
+Open the [earlier frame 067](mill-067.webp) at full size. The fine white slit just below the curved iron hood is sky. At the equivalent of column 556, row 24 in an 800 × 600 image, the camera ray passed straight through the building.
+
+[CXVI](../../docs/BUILD.md#mill-hood--cxvi) fits a narrow iron panel between the top of the cornice and seven facets of the hood. The [profile and visibility test](hood.py) measures both edges of the panel at 139 sections. All 1,095 rays in the small test rectangle now meet a surface. The panel itself is the first hit on 333 rays in the saved upgrade.
+
+This repair concerns the mill façade. [The open question about the bridge canopy supports](https://github.com/zbrvvk/valadilene-workshop/issues/2) remains a separate investigation.

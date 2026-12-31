@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Above the factory window
+
+[The narrow gap in 067](../studies/rebuild/ESTATE.md#above-the-rose-window) led to a fitted closure under the arched hood. Rebuilding from the release also exposed a 12.583 mm gap below the garden cart. The ladder stage now checks and seats the cart before adding the upper sections.
+
 ## 31 December 2026 · A gap beside the shutters
 
 [Camera 168 and the iron curls](../studies/rebuild/ESTATE.md#the-iron-curls). The ornaments floated 11 mm off the dormer. We fitted them to the panel and checked both ends of each louvre.

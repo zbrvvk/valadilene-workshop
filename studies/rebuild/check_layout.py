@@ -67,6 +67,10 @@ def check(town):
         import copper
         copper.verify(town)
         LOOKS += copper.VIEWS
+    if town.get('mill_hood'):
+        import hood
+        hood.verify(town)
+        LOOKS += hood.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
