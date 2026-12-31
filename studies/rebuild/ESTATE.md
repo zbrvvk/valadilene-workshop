@@ -99,13 +99,15 @@ Approach the house in **068**, then look at the same door in **069**. We reduced
 
 ### Two panels beside the gate
 
-[![Elevation and plan looking from the path. The dark fence stands at the posts. The rust line marks its earlier position.](gate-fit.svg)](gate-fit.svg)
+[![Two panels in front of the posts on the left. The rails reach both posts on the right.](gate-panels.png)](gate-panels.png)
+
+**Left · CX. Right · CXI.** The [oblique study](gate-panels.mjs) shows just the two panels and post shafts. The green strip marks the 1.70 m test width. Gold picks out the finials. The swinging leaves, feet, ornaments and hedge are omitted. [Front elevation and plan](gate-fit.svg).
 
 Two fixed panels used to stand 1.687 m in front of the line through the posts. Their vertical bars looked like part of the open gate in **070**. In CXI the six horizontal rails meet the two gateposts. All 24 finials follow their bars. The open leaves retain their previous positions.
 
-In the [plan](gate-fit.mjs), follow the arrow towards the niche. The earlier line of bars sits closer to the viewer, just ahead of the open gate. The gate itself stays put.
+In the [plan](gate-fit.svg), follow the arrow towards the niche. The earlier line of bars sits closer to the viewer, just ahead of the open gate. The gate itself stays put.
 
-The [gate test](bower.py) checks the ironwork inside a 1.70 m wide strip up to 2.15 m above ground. It includes the feet above 25 mm, the posts, both swinging leaves and their fasteners. The measurement applies to the ironwork. The foliage around it varies in depth.
+The [Blender gate test](bower.py) checks the ironwork inside a 1.70 m wide strip up to 2.15 m above ground. It includes the feet above 25 mm, the posts, both swinging leaves and their fasteners. The measurement applies to the ironwork. The foliage around it varies in depth.
 
 The two new scene 08 cameras look towards the niche and back towards the courtyard fountain. They do not establish a path from the niche to the manor. [Build CXI](../../docs/BUILD.md#hedge-gate--cxi)
 
@@ -167,6 +169,6 @@ Open the [camera table](estate-cameras.csv) for positions and directions. Use sc
 
 For 067 the older index gives a nearby passage. The [mill study](README.md#cii--the-mill-wing) also checks the sign against the earlier view at 32:15.
 
-The town views are Blender renders. The isolated cup, sections, sight lines and ironwork drawing use model dimensions. The numbered views retain their original shifts, clipping and 4:3 frame. The main pairs use CVII with Cycles. The lighting comparison uses CVI and CVIII. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
+The town views are Blender renders. The two isolated 3D details, sections and sight lines use model dimensions and illustrative colours. The numbered views retain their original shifts, clipping and 4:3 frame. The main pairs use CVII with Cycles. The lighting comparison uses CVI and CVIII. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
 
 [The street bridge and the church](CLIMB.md) · [Full plan and aligned view](../../docs/TOWN.md#the-town-in-cviii) · [Build and verify](../../docs/BUILD.md#estate-plan--cviii)

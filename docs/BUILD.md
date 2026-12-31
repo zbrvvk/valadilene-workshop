@@ -83,7 +83,7 @@ blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studi
 
 In scene 01, compare 070 and 184. In scene 08, use **Street · Hedge opening** and **Street · Inside the hedge** to inspect the ironwork from both directions. The additional ivy mesh is linked to the same scenes as the source leaves.
 
-The [gate drawing](../studies/rebuild/gate-fit.svg) shows the front and plan at the same scale. Run `node studies/rebuild/gate-fit.mjs` to compare the SVG with the dimensions in the drawing script. The Blender check above uses the saved mesh, including the open leaves.
+The [gate drawing](../studies/rebuild/gate-fit.svg) shows the front and plan at the same scale. Run `node studies/rebuild/gate-fit.mjs` to compare the SVG with the dimensions in the drawing script. The [paired render](../studies/rebuild/gate-panels.png) shows the same panels in depth. Run `node studies/rebuild/gate-panels.mjs` to trace the six rail ends in both positions in the simplified model. Append a new PNG path to render the pair. The Blender check above uses the saved mesh, including the open leaves.
 
 ## Station entrance · CX
 
