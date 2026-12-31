@@ -2,6 +2,8 @@
 
 [Workshop](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [CII cameras](#camera-positions-in-cii) · [Previous layout](town.jpg)
 
+[Walks from the hotel](../studies/rebuild/WALKS.md) traces both station approaches, both bridges, the church steps and the way to the crypt.
+
 ## Grand-Rue, the estate and the church in CII
 
 [![Plan of Grand-Rue, the estate, the two bridges, station and churchyard](../studies/rebuild/overview.webp)](../studies/rebuild/overview.webp)

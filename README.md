@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Open the town plan](studies/rebuild/overview.webp) · [Build CII in Blender](docs/BUILD.md#current-town--cii) · [Recent work](docs/PROGRESS.md)
+[Seven walks from the hotel](studies/rebuild/WALKS.md) · [Town plan](studies/rebuild/overview.webp) · [Build CII in Blender](docs/BUILD.md#current-town--cii) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -33,6 +33,8 @@ Look over the iron railing of the street bridge. The mill wheel stands on the le
 [![The open station entrance, seen from the steps in view 074 of XCVIII](studies/rebuild/074.webp)](studies/rebuild/074.webp)
 
 From the fountain, the direct path and the longer walk through the park meet at the foot of these steps. [Follow both approaches](studies/rebuild/check_station.py).
+
+[![Seven measured routes through the model, starting at the hotel](studies/rebuild/walks.webp)](studies/rebuild/WALKS.md)
 
 [Why the gate changed sides](studies/gate/README.md) · [The two factory windows](studies/rebuild/README.md#cii--the-mill-wing)
 

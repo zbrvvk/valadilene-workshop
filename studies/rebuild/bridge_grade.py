@@ -73,7 +73,15 @@ def check():
         name = old['arch_source']
         assert _part(name)
         p = _read(old)
-        q = _read(objects[name])
+        # CIV moves vegetation off the channel. Its own check compares
+        # the active meshes to these reserved CIII intermediate states.
+        current = objects[name]
+        if s.get('bank_cover') and name.startswith(RELIEF):
+            import bank_cover
+            slot = name[len(RELIEF):]
+            if slot in bank_cover.SLICES:
+                current = objects[bank_cover.OLD+slot]
+        q = _read(current)
         assert np.max(abs(p[:,:2]-q[:,:2])) < .00003
         assert np.max(abs(p[:,2]-q[:,2]-_delta(p))) < .00003
         changed[name] = old

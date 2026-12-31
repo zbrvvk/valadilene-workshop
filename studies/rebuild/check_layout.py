@@ -140,6 +140,9 @@ if __name__ == '__main__':
         bridge_grade.check()
         bridge_grade.silhouettes()
         bridge_stone.check()
+        if bpy.context.scene.get('bank_cover'):
+            import bank_cover
+            bank_cover.check()
     crossing.check()
     import crossings
     crossings.check()

@@ -27,6 +27,8 @@ The [window comparison](../studies/rebuild/wing.webp) shows an unresolved sightl
 
 [Apply the lower arch to a copy of CII](../studies/rebuild/ARCH.md#try-ciii) and reopen it for the street and river checks.
 
+[CIV](../studies/rebuild/ARCH.md#civ--upstream-bank) continues from CIII and moves the detached vegetation and small stones with the upstream bank.
+
 ## v84.2 · The town from above
 
 The download opens in **01** at the covered bridge. In the top right scene selector, choose **05 · Town plan** or **06 · Factory and station**. Both [inspection scenes](../tools/city_views.py) link to visible objects in the same town. They omit fog volumes and selected grass and ground meshes so that the routes are visible. We set Workbench display colours on shared objects and used flat face shading on 19 rectangular ground slabs to remove false ridges. The overview scenes link 4,977 objects each. A change to a shared building in one scene is visible in the others.

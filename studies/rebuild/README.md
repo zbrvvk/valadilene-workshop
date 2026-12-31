@@ -4,6 +4,10 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## CIV · Along the water
+
+[Trace seven walks from the hotel](WALKS.md) or inspect [the small stones and grass returned to the upstream bank](ARCH.md#civ--upstream-bank).
+
 ## CIII · The street bridge
 
 [Compare the bridge from both banks](ARCH.md). In the new trial the rise between the lamp pairs drops from 1.36 to 0.88 m. The road beyond the crest comes into view. The two numbered shots agree more closely, while the view along the river loses some precision.

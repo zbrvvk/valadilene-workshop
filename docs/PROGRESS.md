@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Seven walks from the hotel
+
+[Follow the routes](../studies/rebuild/WALKS.md) from the street to the church and estate. In [the CIV trial](../studies/rebuild/ARCH.md#civ--upstream-bank), all 1,246 groups of fine bank details meet the rock again. We reopened the workshop file and checked the routes, banks and 14 plan markers.
+
 ## 31 December 2026 · The road beyond the bridge
 
 [Two banks, two views](../studies/rebuild/ARCH.md). We lowered the crest by 48 cm and corrected the faces of 2,901 masonry blocks in the workshop model. The old street remains available in CII. The [mill roof test](../studies/rebuild/README.md#cii--the-mill-wing) explains why a simple translation would leave the wheel above the water.

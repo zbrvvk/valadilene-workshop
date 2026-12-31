@@ -40,3 +40,18 @@ blender -b --disable-autoexec CIII.blend --python-exit-code 1 -P studies/rebuild
 The workshop copy passed the checks after reopening, including 54,036 floor and headroom samples between the hotel and the bend, and 17 checks of 14 map markers. The v84.2 release is unchanged. The public rebuild has small differences from the workshop copy. The CIII measurements here come from the workshop copy.
 
 AI-assisted modelling, comparison and documentation. See [rights and credits](../../RIGHTS.md).
+
+## CIV · Upstream bank
+
+In 102 a few dark tufts appeared to float over the canal. Rays from the camera hit grass at about 0.7 m above the model datum, while the water below the bridge lies around −3.4 m. The upstream rock had moved by (+7.8, −5) m during the earlier street assembly. The smallest pieces of ground cover shared their material meshes with details from other parts of town and stayed behind.
+
+The [bank repair](bank_cover.py) follows that same displacement. At this point 604 of 1,246 small stone and grass groups touched the upstream rock. Moving each remaining group rigidly to the surface brought all 1,246 into contact. Half the additional adjustments were 1 cm or less. Five percent exceeded about 6 cm. The test checks contact with the schist and protects all vertices outside the selected ranges. It does not establish the original planting pattern.
+
+Start with CIII from the preceding section and choose a new output file.
+
+```sh
+blender -b --disable-autoexec CIII.blend --python-exit-code 1 -P studies/rebuild/cover_trial.py -- CIV.blend
+blender -b --disable-autoexec CIV.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
+```
+
+[Seven routes through the town](WALKS.md) use the same street, garden and station coordinates.
