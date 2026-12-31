@@ -39,7 +39,10 @@ The independent radial calculation and plate check run with Node 20 or later.
 
 ```sh
 node studies/rebuild/basin-section.mjs
+node studies/rebuild/basin-quarter.mjs
 ```
+
+The second test traces 80 rays through a quarter of each profile. For the [cutaway](../studies/rebuild/basin-quarter.png), pass a new PNG path as the last argument to `basin-quarter.mjs`. It uses a separate CPU renderer with 40 samples per pixel and no dependencies outside Node.
 
 Use scene 01 for 062 and scene 08 for **Street · Bowl in profile** and **Street · Water and bronze**. The additional views are inspection cameras.
 

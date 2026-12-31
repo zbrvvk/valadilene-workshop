@@ -24,7 +24,9 @@ These are horizontal lengths in the Blender model. The gate location, the relati
 
 ## The upper bowl
 
-[![Section through the upper bowl, with the earlier profile marked in rust and the new waterline in blue.](basin-section.svg)](basin-section.svg)
+[![Two cutaways of the upper cup. On the left the high water layer approaches a steep wall. On the right the shoulder reaches farther in.](basin-quarter.png)](basin-quarter.png)
+
+**Left · CXI. Right · CXII trial.** Each quarter shows the same 90° sector under the same light. The [section renderer](basin-quarter.mjs) traces the model profiles directly. It uses opaque turquoise for the water layer and hatching on the cuts. The layer marks the rendered surface. It leaves the space below empty. The view omits the pedestal, statue, ripples and rim mouldings. [See dimensions in section](basin-section.svg).
 
 Look below the feet of the bronze figure in **062**. The top of the water mesh used to stop about 16 mm short of the stone. The model also had six separate strips around the cup. The [CXII trial](basin_profile.py) joins the strips, closes the underside and raises the inner shoulder. The outer edge of the bowl and the bronze figure stay in place.
 
@@ -165,6 +167,6 @@ Open the [camera table](estate-cameras.csv) for positions and directions. Use sc
 
 For 067 the older index gives a nearby passage. The [mill study](README.md#cii--the-mill-wing) also checks the sign against the earlier view at 32:15.
 
-The town views are Blender renders. The section and the ironwork drawing use model dimensions. The numbered views retain their original shifts, clipping and 4:3 frame. The main pairs use CVII with Cycles. The lighting comparison uses CVI and CVIII. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
+The town views are Blender renders. The isolated cup, sections, sight lines and ironwork drawing use model dimensions. The numbered views retain their original shifts, clipping and 4:3 frame. The main pairs use CVII with Cycles. The lighting comparison uses CVI and CVIII. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
 
 [The street bridge and the church](CLIMB.md) · [Full plan and aligned view](../../docs/TOWN.md#the-town-in-cviii) · [Build and verify](../../docs/BUILD.md#estate-plan--cviii)
