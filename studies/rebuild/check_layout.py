@@ -38,6 +38,10 @@ def check(town):
     if town.get('estate_overviews'):
         import estate_finish
         estate_finish.verify(town)
+    if town.get('rear_garden_finish'):
+        import orchard
+        orchard.verify(town)
+        LOOKS += orchard.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

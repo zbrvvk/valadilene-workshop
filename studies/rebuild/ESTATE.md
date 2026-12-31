@@ -61,11 +61,21 @@ blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P stu
 
 [![The gap in the hedge in 070 and the side garden in 183](estate-hedge.webp)](estate-hedge.webp)
 
-The niche at the end of **070** makes it easy to find the axis of the little hedge walk. **183** shows the side wall of the manor. The iron leaves in 070 extend farther out of the hedge than expected. The camera cut leaves a gap between the two locations. The connecting lane on the map is a proposal. The side wall and lawn in 183 are still too bright.
+The niche at the end of **070** makes it easy to find the axis of the little hedge walk. **183** shows the side wall of the manor. The iron leaves in 070 extend farther out of the hedge than expected. The camera cut leaves a gap between the two locations. The connecting lane on the map is a proposal. The [later study of the wall](#the-wall-behind-the-manor) revisits the bright lawn in 183.
 
 [![The central window of the manor in 068 and the curved parapet in 069](estate-manor.webp)](estate-manor.webp)
 
 Approach the house in **068**, then look at the same door in **069**. We reduced the local mist to see the edges of the porch. The density is a lighting choice. The door, lamps and steps stayed in place.
+
+## The wall behind the manor
+
+[![View 183 above and 184 below. CVIII on the left and CIX on the right.](garden-wall.webp)](garden-wall.webp)
+
+Read across each row. In **183**, follow the dark return of the path to the ladder. In **184**, the same ladder casts a shadow across the lower courses of stone. The doorway still appears too close to the cart in the tighter view. The straight strip of road beyond the fir is visible in 183 and needs further work.
+
+Both columns use the same numbered cameras and Cycles settings at 1024 × 768 and 80 samples before resizing. In CIX the [brick, grass and damp stone](orchard.py) use local copies of their materials. A narrower light picks out the ladder. The hedge has [38,463 additional folded leaves](hedgerow.py) on the existing crowns. The sampled 90 cm walking strip around the bend remains clear.
+
+For another angle in scene **08**, choose **Street · Garden wall** or **Street · Ladder and threshold**. These are model inspections. Neither replaces a numbered shot. [Camera table](garden-cameras.csv) · [Build CIX](../../docs/BUILD.md#rear-garden--cix)
 
 ## The station
 

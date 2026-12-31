@@ -2,6 +2,25 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Rear garden · CIX
+
+Use Blender 4.3.2, Python 3.11 or later and the original [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). From the repository root, choose an unused output name.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CIX.blend --variant CIX
+```
+
+The builder now keeps only the current and following stages in its temporary directory. It still checks the source checksum, preserves the original and refuses an existing output. The default without a variant is CII.
+
+To start at a saved CVIII, run both commands below. The second reopens the file and checks the surfaces, walking paths, linked maps and two added views.
+
+```sh
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/orchard.py -- Valadilene-CIX.blend
+blender -b --disable-autoexec Valadilene-CIX.blend --python-exit-code 1 -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py
+```
+
+Compare [183 and 184](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor) in scene 01. The two new views in scene 08 appear in the [CIX camera table](../studies/rebuild/garden-cameras.csv).
+
 ## Estate plan · CVIII
 
 Build with Blender 4.3.2 and Python 3.11 or later. Run from the repository root, starting with an unedited [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). Use an empty destination and allow about 4 GB of free space.

@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · At the foot of the ladder
+
+[Compare the rear garden](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor) from the two original cameras. The CIX pass changes materials on 42 objects and keeps the existing meshes intact. A new mesh adds leaves above the return path. The [two new cameras](../studies/rebuild/garden-cameras.csv) are in scene 08. [Build instructions](BUILD.md#rear-garden--cix)
+
 ## 31 December 2026 · Two paths beside the fountain
 
 The lamp pair in 064 frames the loading gallery in 063. The covered bridge is on the other path, visible in 065 and 067. We corrected the directions on the home page. The new [estate map](../studies/rebuild/estate-plan.webp) traces the loading path separately. Nine lines cross all five steps to the landing. The largest rise between consecutive samples is 15.1 cm.
