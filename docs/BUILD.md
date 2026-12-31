@@ -17,6 +17,19 @@ blender -b --disable-autoexec Valadilene-CVII.blend --python-exit-code 1 -P stud
 blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
 ```
 
+### Verify a clean rebuild
+
+On 31 December 2026 we ran the full CVIII command from v84.2 and also built CVIII in stages through a saved CVI. [The probe](../studies/rebuild/probe.py) produced identical JSON for 7,689 objects in the two resulting files. The camera export matched all 82 rows of the checked-in table. These checks cover the recorded object data. Blender may serialize two equivalent scenes differently.
+
+To repeat the comparison, run the commands below on each build with different output names. Compare the JSON files and then compare the CSV files with [estate-cameras.csv](../studies/rebuild/estate-cameras.csv).
+
+```sh
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/probe.py -- town-cviii.json
+python3 studies/rebuild/cameras.py town-cviii.json > town-cviii.csv
+```
+
+The [gallery test](../studies/rebuild/ESTATE.md#the-wall-behind-the-gallery) checks four views in scene 01. Its grid is sparse, so use the rendered views as well.
+
 ### Render the maps
 
 Use a fresh output directory with no existing files of these names. Each Blender command exits without saving the open scene. The [camera table](../studies/rebuild/estate-cameras.csv) is identical for CVII and CVIII.

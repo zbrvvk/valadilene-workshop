@@ -42,10 +42,14 @@ Through the right-hand openings of **063**, the PC view shows railings with the 
 | --- | ---: | ---: | ---: | ---: |
 | 063 | 156 | 105 | 45 | 0 |
 | 064 | 416 | 95 | 41 | 0 |
-| 065 | 416 | 16 | 0 | 29 |
-| 067 | 416 | 0 | 0 | 114 |
+| 065 | 416 | 16 | 0 | 26 |
+| 067 | 416 | 0 | 0 | 97 |
 
-These are first intersections with selected mesh groups in CVII. The counts omit other objects, and glass counts as a surface. The boiler wing also appears in the view down the path. We left it in place pending a second constraint on its depth.
+The table counts first intersections in three groups. It agrees in CVII and in a clean rebuild of CVIII from v84.2. Glass counts as a surface. Other hits and misses are omitted.
+
+The bridge column counts names beginning with `Passerelle`. Three more rays in 065 and seventeen in 067 hit brackets, joints or fittings whose names begin with a build number. Including those pieces would give 29 and 114. The script reports the narrower group.
+
+The boiler wing also appears in the view down the path. We left it in place pending a second constraint on its depth.
 
 Run the test on the saved model with scene 01 active.
 
@@ -73,6 +77,14 @@ The clock sits to the right of the tree in **072**. The extra path crossing the 
 
 For the return walk, open scene **08**. **Street · From the park** faces the station. **Street · Station to the fountain** looks the other way. These are extra workshop cameras. Both paths use the same steps and the same 1.20 m opening into the station.
 
+## What changed in the mist
+
+[![CVI on the left and CVIII on the right. Upper row, the path in 064. Lower row, the manor in 068.](estate-light.webp)](estate-light.webp)
+
+Read each row from **CVI** on the left to **CVIII** on the right. In 064 the far steps emerge beyond the lamp. In 068 the doorway and individual paving slabs are easier to distinguish. Both pairs use the saved cameras, 800 × 600 pixels, 24 Cycles samples and no denoising. The montage is scaled down as a unit.
+
+The change combines two edits. Path stones have separate side shading, and the two local mist volumes retain 27% and 34% of their previous densities. The darker lawn in the original side garden remains a reason to revisit the light around 183.
+
 ## Check a camera
 
 Open the [camera table](estate-cameras.csv) for positions and directions. Use scene 08 for 186 and scene 01 for the other numbered pictures here. The links below lead to the PC recording index. A matching timestamp identifies a shot. It cannot establish the distance across a cut.
@@ -87,6 +99,6 @@ Open the [camera table](estate-cameras.csv) for positions and directions. Use sc
 
 For 067 the older index gives a nearby passage. The [mill study](README.md#cii--the-mill-wing) also checks the sign against the earlier view at 32:15.
 
-All the stills on this page are Blender renders. The numbered views retain their original shifts, clipping and 4:3 frame. They were rendered in CVII with Cycles. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
+All the stills on this page are Blender renders. The numbered views retain their original shifts, clipping and 4:3 frame. The main pairs use CVII with Cycles. The lighting comparison uses CVI and CVIII. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
 
 [The street bridge and the church](CLIMB.md) · [Full plan and aligned view](../../docs/TOWN.md#the-town-in-cviii) · [Build and verify](../../docs/BUILD.md#estate-plan--cviii)
