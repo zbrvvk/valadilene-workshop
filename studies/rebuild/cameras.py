@@ -11,15 +11,25 @@ import sys
 
 from plan import project
 
+STUDY = '179 study · Church climb'
+
 
 def rows(objects):
     for name, obj in sorted(objects.items()):
         if obj['props']['type'] != 'CAMERA':
             continue
-        if name.startswith('Street · '):
+        if name == STUDY:
+            label, scene = 'Church climb study', '04'
+        elif name.startswith('Street · '):
             label, scene = name.removeprefix('Street · '), '08'
         elif name[:3].isdigit() and any(s.startswith('01 ') for s in obj['rays']):
-            label, scene = name[:3], '01'
+            # Keep the original CII table reproducible. In the later builds
+            # both versions of the climb are inspected against the 04 skyline.
+            scene = '04' if STUDY in objects and name.startswith('179 ') else '01'
+            if STUDY in objects and name.startswith('186 '):
+                # The same camera is linked to both gate states.
+                scene = '08'
+            label = name[:3]
         else:
             continue
         x, y, z = obj['center']
@@ -40,8 +50,15 @@ def rows(objects):
 if __name__ == '__main__':
     source, = sys.argv[1:]
     data = list(rows(json.loads(Path(source).read_text(encoding='utf-8'))))
-    assert len(data) == 73 and len({row[0] for row in data}) == 73
-    assert sum(row[1] == '01' for row in data) == 57
+    labels = {row[0] for row in data}
+    numbered = {s for s in labels if s.isdigit()}
+    if len(labels)!=len(data) or len(numbered)!=57 or numbered & {'101','145','146'}:
+        raise ValueError('Expected the 57 distinct numbered town cameras')
+    if 'Church climb study' in labels:
+        if {r[0] for r in data if r[1]=='04'} != {'179','Church climb study'}:
+            raise ValueError('Check the church skyline views')
+    if sum(r[1]=='08' and not r[0].isdigit() for r in data)<16:
+        raise ValueError('Incomplete street camera set')
     writer = csv.writer(sys.stdout, lineterminator='\n')
     writer.writerow(('view', 'scene', 'x_m', 'y_m', 'z_m', 'ray_x', 'ray_y',
                      'ray_z', 'near_m', 'full_x_px', 'full_y_px', 'plan_x_px', 'plan_y_px'))

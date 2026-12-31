@@ -2,6 +2,29 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Estate walks · CVII
+
+Use Blender 4.3.2 and Python 3.11 or later. Download the [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) and allow 4 GB of spare space. Run from the repository root with an unused output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CVII.blend --variant CVII
+```
+
+The default is still CII. If you already have a checked CVI with scene 01 active, run only the final stage below. It keeps the earlier meshes in the hidden street reserve. The terrace fix applies only to the older mesh with nine collapsed sections.
+
+```sh
+blender -b --disable-autoexec Valadilene-CVI.blend --python-exit-code 1 -P studies/rebuild/estate.py -- Valadilene-CVII.blend
+```
+
+To verify a saved CVII and reproduce the [camera table](../studies/rebuild/estate-cameras.csv), use fresh paths for the two reports.
+
+```sh
+blender -b --disable-autoexec Valadilene-CVII.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py -P studies/rebuild/probe.py -- cvii.json
+python3 studies/rebuild/cameras.py cvii.json > cvii.csv
+```
+
+Read the scene column before rendering. **186** uses the open gate in scene 08. **179** and the lower church study use the skyline in scene 04. The table includes 57 numbered town cameras, 24 street views and the church study. It leaves out 101, 145 and 146, which have no placement in the main town. The full plan uses pixels from the top left of the 2600 × 2880 frame in scene 05. Columns starting with `plan_` refer to the labelled crop. A blank pair falls outside that crop.
+
 ## Church climb · CVI
 
 Use the [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. From the repository root, allow about 3 GB of spare disk space and choose an unused destination.

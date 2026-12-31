@@ -31,6 +31,10 @@ def check(town):
     if town.get('climb_study'):
         from climb_study import VIEWS
         LOOKS += VIEWS
+    if town.get('estate_walks'):
+        import estate
+        LOOKS += estate.VIEWS
+        estate.check(town)
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

@@ -2,6 +2,14 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Through the garden to the station
+
+[CVII](BUILD.md#estate-walks--cvii) puts the garden turn and west bank back on the two overview cameras. Four ground objects were missing from the shared map collection. Both maps now use the street meshes. A line of 136 probes follows the turn between the slates.
+
+The station terrace in the release rebuild had nine collapsed sections at its ends. We removed them and brought the stone west of the steps to within 3 mm of the stair. The saved scene checks 28 sections and the 1.20 m opening at the station. Across the estate we checked the outward faces of 1,596 solid blocks and separated the sides of 617 bevelled pavers from their smooth tops.
+
+In scene 08, look back from **Street · Fountain from the garden**, then turn towards the station with **Street · From the park**. Five new viewpoints supplement the [numbered cameras](../studies/rebuild/estate-cameras.csv). Local mist is lighter along the factory and manor paths. Its density is an artistic estimate.
+
 ## 31 December 2026 · Beyond the street bridge
 
 [Follow the bend up to the church](../studies/rebuild/CLIMB.md) in CV and CVI. We aligned the stones along both edges of the climb and moved the first pair of lamps outwards. The original 179 camera remains in scene 04 alongside the new lower view. The return view towards the bridge showed unfinished rock faces at the bend. CVI carries the bank materials across them. [Build from v84.2](BUILD.md#church-climb--cvi).

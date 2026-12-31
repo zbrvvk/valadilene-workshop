@@ -16,8 +16,8 @@ def main():
     parser.add_argument('source', type=Path, help='original Valadilene-v84.2.blend')
     parser.add_argument('output', type=Path, help='new .blend path, must not exist')
     parser.add_argument('--blender', default='blender', help='path to Blender 4.3.2')
-    parser.add_argument('--variant', choices=['CII', 'CIII', 'CIV', 'CV', 'CVI'], default='CII',
-                        help='CII street, CIII lower arch, CIV bank cover, CV climb or CVI roadside finish')
+    parser.add_argument('--variant', choices=['CII', 'CIII', 'CIV', 'CV', 'CVI', 'CVII'], default='CII',
+                        help='CII street, CIII lower arch, CIV bank cover, CV climb, CVI roadside finish or CVII estate walks')
     parser.add_argument('--rebuilt', action='store_true',
                         help='accept a trusted local rebuild after geometry verification')
     args = parser.parse_args()
@@ -57,18 +57,22 @@ def main():
             arch = staging / 'CIII.blend'
             run(model, ['bridge_trial'], arch)
             model = arch
-            if args.variant in ('CIV', 'CV', 'CVI'):
+            if args.variant in ('CIV', 'CV', 'CVI', 'CVII'):
                 bank = staging / 'CIV.blend'
                 run(arch, ['cover_trial'], bank)
                 model = bank
-            if args.variant in ('CV', 'CVI'):
+            if args.variant in ('CV', 'CVI', 'CVII'):
                 climb = staging / 'CV.blend'
                 run(model, ['climb_trial'], climb)
                 model = climb
-            if args.variant == 'CVI':
+            if args.variant in ('CVI','CVII'):
                 finish = staging / 'CVI.blend'
                 run(model, ['flanks'], finish)
                 model = finish
+            if args.variant == 'CVII':
+                estate = staging / 'CVII.blend'
+                run(model, ['estate'], estate)
+                model = estate
             run(model, ['check_bank', 'check_layout', 'check_walk', 'check_plan', 'check_street'])
         # Even if another process created the destination during the build,
         # exclusive creation prevents replacing it.
