@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXI in Blender](docs/BUILD.md#hedge-gate--cxi) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXII in Blender](docs/BUILD.md#fountain-trial--cxii) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -52,7 +52,9 @@ The tower appears between the rock and the fir before the gate comes into view. 
 
 [![The straight walk and the curved steps at the manor in CVII](studies/rebuild/estate-manor.webp)](studies/rebuild/ESTATE.md#through-the-garden)
 
-[See the ladder behind the manor](studies/rebuild/ESTATE.md#the-wall-behind-the-manor) · [Camera positions](studies/rebuild/garden-cameras.csv)
+[![The path through the hedge before and after the fence panels were fitted to the posts](studies/rebuild/gate-light.webp)](studies/rebuild/ESTATE.md#two-panels-beside-the-gate)
+
+[See the ladder behind the manor](studies/rebuild/ESTATE.md#the-wall-behind-the-manor) · [Camera positions](studies/rebuild/court-cameras.csv)
 
 Take the path towards the hedge. Behind the garden, the walk divides. Continue to the manor or take the turn towards the station.
 

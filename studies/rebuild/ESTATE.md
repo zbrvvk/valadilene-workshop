@@ -24,13 +24,17 @@ These are horizontal lengths in the Blender model. The gate location, the relati
 
 ## The upper bowl
 
+[![Courtyard in 062. CVII on the left and the reopened CXII town on the right. The water meets the lighter inner shoulder.](cup-light.webp)](cup-light.webp)
+
+In the saved **062** view, CVII is on the left and CXII is on the right. Compare the pale stone below the rim and the reflection under the feet. The two builds also differ in shading and sample count. The light band looks wider and less mottled than in the PC image. The figure and far edge of the bowl sit lower in our frame.
+
 [![Two cutaways of the upper cup. On the left the high water layer approaches a steep wall. On the right the shoulder reaches farther in.](basin-quarter.png)](basin-quarter.png)
 
 **Left · CXI. Right · CXII trial.** Each quarter shows the same 90° sector under the same light. The [section renderer](basin-quarter.mjs) traces the model profiles directly. It uses opaque turquoise for the water layer and hatching on the cuts. The layer marks the rendered surface. It leaves the space below empty. The view omits the pedestal, statue, ripples and rim mouldings. [See dimensions in section](basin-section.svg).
 
 Look below the feet of the bronze figure in **062**. The top of the water mesh used to stop about 16 mm short of the stone. The model also had six separate strips around the cup. The [CXII trial](basin_profile.py) joins the strips, closes the underside and raises the inner shoulder. The outer edge of the bowl and the bronze figure stay in place.
 
-The [section calculation](basin-section.mjs) uses an 80-sided bowl and a 96-sided water surface at the measured heights. At 320 evenly spaced angles, 0.1 mm below the surface, the water now extends 5.5 to 6.1 mm into the stone. A second test casts rays into the actual meshes in Blender. Both checks address the joint. The new slope still needs visual review from the courtyard.
+The [section calculation](basin-section.mjs) uses an 80-sided bowl and a 96-sided water surface at the measured heights. At 320 evenly spaced angles, 0.1 mm below the surface, the water now extends 5.5 to 6.1 mm into the stone. A second test casts rays into the actual meshes in Blender. Both checks address the joint. The same checks passed on reopening the CXII town built from CXI.
 
 [Build the trial](../../docs/BUILD.md#fountain-trial--cxii) · [Look up 062](../../docs/VIEWS.md#cam-062)
 
@@ -62,7 +66,7 @@ Keep the lamps where they stand. What happens if only the camera changes? The da
 
 The far trial comes closest to both guide lines. But the ray to the right lamp crosses the side of the cup. The whole segment lies between Z = 1.20 and 1.24 m, where even the inscribed radius of the stone’s outer profile exceeds 0.88 m. The near trial misses the outside of the cup by at least 10 cm in plan. These distances describe the ray to the **right** lamp.
 
-The [calculation](court-sightlines.mjs) checks all five rays of the saved camera. The [two trial poses](court-views.json) retain its shift and 4:3 frame. The calculation covers the upper cup alone. The rest of the fountain, branches, lamps and bridge still need a render check. [Try both cameras in a temporary Blender session](../../docs/BUILD.md#factory-lamps-in-065). The saved model is unchanged.
+The [calculation](court-sightlines.mjs) checks all five rays of the saved camera. The [two trial poses](court-views.json) retain its shift and 4:3 frame. The calculation covers the upper cup alone. We also checked six rays against all the geometry in the saved CXII town. The saved and near views hit lamp iron on both sides. In the far view the right ray reaches the central figure before it reaches the cup. The choice of viewpoint remains open. [Try both cameras in a temporary Blender session](../../docs/BUILD.md#factory-lamps-in-065). The saved model is unchanged.
 
 ### The wall behind the gallery
 
@@ -98,6 +102,10 @@ The niche at the end of **070** makes it easy to find the axis of the little hed
 Approach the house in **068**, then look at the same door in **069**. We reduced the local mist to see the edges of the porch. The density is a lighting choice. The door, lamps and steps stayed in place.
 
 ### Two panels beside the gate
+
+[![070 in Blender. Earlier bars at left, the two panels against the posts at right, with the niche visible through the hedge.](gate-light.webp)](gate-light.webp)
+
+In **070**, compare CVII on the left with CXI on the right. The camera is unchanged. The earlier render used 48 samples and the later one used 168. The recess and the wet path now have separate lights.
 
 [![Two panels in front of the posts on the left. The rails reach both posts on the right.](gate-panels.png)](gate-panels.png)
 
@@ -157,7 +165,7 @@ The change combines two edits. Path stones have separate side shading, and the t
 
 ## Check a camera
 
-Open the [camera table](estate-cameras.csv) for positions and directions. Use scene 08 for 186 and scene 01 for the other numbered pictures here. The links below lead to the PC recording index. A matching timestamp identifies a shot. It cannot establish the distance across a cut.
+Open the [CXII camera table](court-cameras.csv) for positions and directions. Use scene 08 for 186 and scene 01 for the other numbered pictures here. The links below lead to the PC recording index. A matching timestamp identifies a shot. It cannot establish the distance across a cut.
 
 | Section | Numbered views |
 | --- | --- |

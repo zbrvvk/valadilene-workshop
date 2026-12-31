@@ -53,19 +53,22 @@ def inspect(scene, camera, key):
               'first scene surface', name or 'none', flush=True)
 
 
-def render(scene, camera, path, samples):
+def render(scene, camera, path, samples, width):
     scene.camera = camera
     scene.render.engine = 'CYCLES'
-    scene.render.resolution_x = 800
-    scene.render.resolution_y = 600
+    scene.render.resolution_x = width
+    scene.render.resolution_y = width*3//4
     scene.render.resolution_percentage = 100
     scene.render.use_border = False
     scene.render.image_settings.file_format = 'PNG'
     scene.render.image_settings.color_mode = 'RGB'
     scene.cycles.samples = samples
     scene.cycles.device = 'CPU'
-    scene.cycles.use_denoising = True
-    scene.cycles.denoiser = 'OPENIMAGEDENOISE'
+    # Keep the proofs comparable on Blender builds without OpenImageDenoise.
+    scene.cycles.use_denoising = False
+    scene.cycles.adaptive_min_samples = min(samples, 32)
+    scene.cycles.sample_clamp_direct = 3.5
+    scene.cycles.sample_clamp_indirect = 1.45
     if 'FINISHED' not in bpy.ops.render.render(scene=scene.name):
         raise RuntimeError('Render interrupted')
     bpy.data.images['Render Result'].save_render(str(path), scene=scene)
@@ -75,12 +78,15 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, help='render to a new directory')
     parser.add_argument('--samples', type=int, default=24)
+    parser.add_argument('--width', type=int, default=800)
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
     scene = bpy.context.scene
     if not bpy.app.background or not scene.name.startswith('01 ') or not scene.get('garden_grille'):
         parser.error('Open the CXI or CXII town in scene 01 in background mode')
     if not 1<=args.samples<=512:
         parser.error('Use 1 to 512 samples')
+    if not 320<=args.width<=4096 or args.width%4:
+        parser.error('Use a width divisible by four in 320 to 4096')
     if args.output and (args.output.exists() or args.output.is_symlink()):
         parser.error('Choose an unused output directory')
     data = json.loads((HERE/'court-views.json').read_text(encoding='utf8'))
@@ -105,7 +111,7 @@ def main():
                 camera = fixed if key=='saved' else trial
                 if camera==trial:
                     pose(trial, data[key])
-                render(scene, camera, args.output/(key+'.png'), args.samples)
+                render(scene, camera, args.output/(key+'.png'), args.samples, args.width)
     finally:
         scene.camera = previous
         lens = trial.data

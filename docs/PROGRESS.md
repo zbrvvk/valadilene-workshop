@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · A check inside the town
+
+[Compare 070 before and after the gate repair](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). After reopening [CXII](BUILD.md#fountain-trial--cxii), we checked the courtyard cup, the two lamp axes and the [90 recorded viewpoints](../studies/rebuild/court-cameras.csv). In the far trial, the bronze figure hides the right sample before the ray even reaches the bowl.
+
 ## 31 December 2026 · The lamp at the edge of 065
 
 [Two cameras put the lamp back in the picture](../studies/rebuild/ESTATE.md#a-lamp-behind-the-fountain). In the longer view, the cup blocks the middle of the post. The shorter lens leaves it clear of the cup. Both are projection trials. The numbered camera and the path are unchanged.

@@ -4,7 +4,7 @@ We are rebuilding the town from *Syberia* (PC, 2002) as an editable Blender scen
 
 ## Current layout
 
-Use the [CXI build instructions](docs/BUILD.md#hedge-gate--cxi) for the town with the fitted garden gate. The input is the unedited v84.2 release. The builder defaults to the earlier CII street when no variant is given. [CXII](docs/BUILD.md#fountain-trial--cxii) is an isolated fountain trial pending a full rebuild. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.
+Use the [CXI build instructions](docs/BUILD.md#hedge-gate--cxi) for the town with the fitted garden gate. The input is the unedited v84.2 release. The builder defaults to the earlier CII street when no variant is given. [CXII](docs/BUILD.md#fountain-trial--cxii) adds a fountain trial. Its saved town was checked after upgrading CXI. The complete chain from v84.2 still needs verification. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.
 
 For a street placement check, record the build as well as the camera number. In the rebuild, 101 is isolated in scene 07. Scene 08 shares the town and shows the open leaf from 186. Its **Street** cameras are inspection angles, separate from the numbered PC references. Scene 01 keeps the gate closed. For the factory wing, [compare both views](studies/rebuild/README.md#cii--the-mill-wing) before changing the tower or the bank.
 

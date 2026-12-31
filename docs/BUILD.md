@@ -30,17 +30,17 @@ Compare 072 and 074 at the station, then 070 and 184 in the garden. Scene 08 con
 node studies/rebuild/court-sightlines.mjs
 ```
 
-The [Blender companion](../studies/rebuild/court_sightlines.py) is experimental. It still needs a run against the complete model. Use a saved CXI or CXII in scene 01 with Blender 4.3.2. Omit everything after the script name to check the rays without rendering. For stills, choose a new output directory.
+The [Blender companion](../studies/rebuild/court_sightlines.py) has been checked against the saved CXII scene. It reproduced the predicted horizontal position of both samples to the nearest pixel in all three views. Use a saved CXI or CXII in scene 01 with Blender 4.3.2. Omit everything after the script name to check the rays without rendering. For stills, choose a new output directory.
 
 ```sh
 blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studies/rebuild/court_sightlines.py -- --output factory-lamps --samples 24
 ```
 
-The script casts rays against the actual stone mesh. It also reports the first scene surface on each ray, counting glass as a hit. The optional PNGs use the saved 065 camera and a temporary copy for the other two views. The command does not save a Blender file.
+The script casts rays against the actual stone mesh. It also reports the first scene surface on each ray, counting glass as a hit. The optional PNGs use raw Cycles samples so that builds without OpenImageDenoise can render them. Use `--width 640` for a smaller proof. The script uses the saved 065 camera and a temporary copy for the other two views. The command does not save a Blender file.
 
 ## Fountain trial · CXII
 
-The isolated bowl and water meshes passed their Blender checks. The full CXII chain from v84.2 still needs a clean run. [Compare the sections](../studies/rebuild/ESTATE.md#the-upper-bowl) to see what changed.
+We built CXII from a saved CXI and reopened it in Blender 4.3.2. All 82 positions in the CVIII camera table remain, with eight new inspection views in the [CXII table](../studies/rebuild/court-cameras.csv). The saved scene passed the walk, street, layout, bank and plan checks. All 320 waterline tests passed again. A clean build through every stage from v84.2 still needs a run. [Compare the sections](../studies/rebuild/ESTATE.md#the-upper-bowl) to see what changed.
 
 Use an unmodified [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. Start at the project root with an unused output path.
 
