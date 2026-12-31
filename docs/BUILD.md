@@ -18,6 +18,8 @@ blender -b --disable-autoexec Valadilene-CXIV.blend --python-exit-code 1 -P stud
 
 Open scene 08 and look through **168**, **Street · Wrought iron** and **Street · Open shutters**. See [the two finishes side by side](../studies/rebuild/ESTATE.md#the-iron-curls). The reopened incremental build passed the bank, layout, walk, plan and street checks. The [camera table](../studies/rebuild/copper-cameras.csv) has 95 entries including the 93 from CXIV.
 
+We also built v84.2 through CXIII and applied the CXIV and CXV scripts in sequence. The first run caught a 12.583 mm air gap at all four wheels on the release route. The revised CXIV stage lowers the nine cart and pipe meshes together when it measures that offset. A cart already on the grass stays put. After this repair the reopened CXV build passed the same five checks and its 95 camera rows matched the working copy.
+
 ## Dormer ladder · CXIV
 
 Build the full town or upgrade an existing CXIII saved in scene 01. Use Blender 4.3.2 and a new output path.

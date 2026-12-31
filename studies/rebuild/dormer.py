@@ -181,8 +181,40 @@ def verify(town):
     print('Four wheel contacts and eight bearing samples on the dormer landing',flush=True)
 
 
+def seat_cart(town):
+    """Some source histories have the whole cart 12.58 mm above the lawn."""
+    from station_name import write
+    lawn = town.objects[GROUND]
+    tree = BVHTree.FromPolygons(_coords(lawn),_faces(lawn),all_triangles=True)
+    wheels = _coords(town.objects[BASE+'ferForgé'])
+    gaps = []
+    for left in (True,False):
+        for back in (True,False):
+            group = wheels[((wheels[:,0]<-78.8)==left)&((wheels[:,1]<-75.2)==back)]
+            x,y,z = group[group[:,2].argmin()]
+            hit = tree.ray_cast(Vector((x,y,.15)),Vector((0,0,-1)),.30)[0]
+            assert hit
+            gaps.append(z-hit.z)
+    assert np.ptp(gaps)<.0002
+    delta = float(np.mean(gaps))
+    print('Cart gap in mm',round(delta*1000,3),flush=True)
+    if abs(delta)<.0002:
+        return
+    assert abs(delta-.01258)<.0002
+    parts = [o for o in town.objects if o.name.startswith(
+        (BASE,'Manoir • échelle • tuyauterie | '))]
+    assert len(parts)==9
+    for obj in parts:
+        assert obj.parent is None and obj.type=='MESH'
+        p = _coords(obj)
+        obj.data = obj.data.copy()
+        p[:,2] -= delta
+        write(obj,p)
+
+
 def build(town):
     assert town.get('mill_perspective') and not town.get(FLAG)
+    seat_cart(town)
     extension(town)
     for view in VIEWS:
         street_view(view)
