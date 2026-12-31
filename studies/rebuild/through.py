@@ -209,10 +209,12 @@ def check():
     # evaluated scene geometry, including railings, planting and furniture.
     p = _coords(objects[ARCH]).reshape(78,4,3)
     edge = np.vstack((p[:,0,:],p[-1,1,:]))
-    assert np.all(np.diff(edge[:,0])>0) and abs(edge[:,2].max()-1.375)<.01
+    peak = .895 if bpy.context.scene.get('street_layout','').startswith('CIII ·') else 1.375
+    assert np.all(np.diff(edge[:,0])>0) and abs(edge[:,2].max()-peak)<.01
     profile = edge[:,0],edge[:,2]
     tree,names = _region(objects,(-6.4,-10.17,-.19),(46.55,-2.56,3.4),lambda _:False)
     a = _lane(tree,names,profile,(-6.,-2.66),(-6.,Y),.31,7)
     b = _lane(tree,names,profile,(-6.,Y),(46.45,Y),1.93,25)
     print('Hotel to east bend:',a[0]+b[0],'floor and headroom samples,',
           '3 swept levels, peak changes (m)',round(a[1],4),round(b[1],4))
+

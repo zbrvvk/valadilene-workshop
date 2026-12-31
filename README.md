@@ -26,6 +26,8 @@ Take [the path between the two lamps](studies/rebuild/064.webp) on the left of t
 
 Look over the iron railing of the street bridge. The mill wheel stands on the left and the covered bridge crosses the water beyond it. [Both bridges appear together at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109). We are still checking the [factory windows as seen from Grand-Rue](studies/rebuild/README.md#two-windows-disagree).
 
+[Compare both sides of the street bridge](studies/rebuild/ARCH.md) · [Try the lower arch in Blender](studies/rebuild/ARCH.md#try-ciii)
+
 ## The station
 
 [![The open station entrance, seen from the steps in view 074 of XCVIII](studies/rebuild/074.webp)](studies/rebuild/074.webp)

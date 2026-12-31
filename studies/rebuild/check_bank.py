@@ -79,11 +79,14 @@ def check(objects):
             else:
                 assert abs(z+.019) < .0001, (x, y, z)
     print('Sidewalks: 1640 checks including the relocated gate apron')
+    trial = bpy.context.scene.get('street_layout','').startswith('CIII ·')
+    low, high = (.89,.91) if trial else (1.3,1.5)
     for y in (-9., -8.19, -7.4):
         values = [road(-70 + i/20, y) for i in range(2521)]
-        assert min(values) > -.08 and 1.3 < max(values) < 1.5, (y, min(values), max(values))
+        assert min(values) > -.08 and low < max(values) < high, (y, min(values), max(values))
     print('Road: 7563 checks along the full deck and both approaches')
 
 
 if __name__ == '__main__':
     check(bpy.context.scene.objects)
+

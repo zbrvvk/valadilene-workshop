@@ -26,6 +26,9 @@ def check(town):
     street = scenes['08']
     new = set(street.objects) - set(town.objects)
     assert len(new) == len(LOOKS) and street.camera in new
+    if town.get('street_layout','').startswith('CIII ·'):
+        from bridge_grade import LOOK
+        LOOKS = LOOKS[:-1]+(LOOK,)
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
         assert view in new and view.type == 'CAMERA' and view.data.lens == lens
@@ -132,6 +135,11 @@ if __name__ == '__main__':
     import hotel_roof, paving, crossing
     hotel_roof.check()
     paving.check()
+    if bpy.context.scene.get('street_layout','').startswith('CIII ·'):
+        import bridge_grade, bridge_stone
+        bridge_grade.check()
+        bridge_grade.silhouettes()
+        bridge_stone.check()
     crossing.check()
     import crossings
     crossings.check()
@@ -154,3 +162,4 @@ if __name__ == '__main__':
     roots.check()
     lamps.check()
     feet.check()
+

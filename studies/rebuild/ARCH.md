@@ -1,0 +1,42 @@
+# How high is the street bridge?
+
+[Street map](../../docs/TOWN.md) · [Rebuild CII](README.md#build-from-v842) · [Try CIII](#try-ciii)
+
+From the church side, the street behind the bridge should be visible between the lamps. From the hotel side, the road should continue into the trees. In CII the bridge reaches so high that the crest hides much of the road on both sides.
+
+[![CII and CIII side by side. The first row looks back to the hotel. The second looks towards the church.](arch-study.webp)](arch-study.webp)
+
+The upper pair shows [102 at 1:26:49](https://archive.org/details/PC_Longplay_382_Syberia?t=5209). The lower pair shows [173 at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205). All four images are Blender crops from the workshop model, rendered at the same sample count. The timestamps link to the PC recording.
+
+## What changed
+
+The two pairs of lamps stand where the bridge meets the banks. Keep those ends fixed and take 48 cm off the rise in the middle. The change follows a parabola over the 13.56 m span. The centre of the road now stands 88 cm above the ends. The paving, railings, stonework and plants on the span follow the road. The mill wheel, water, gate, hotel and all numbered cameras stayed put.
+
+The [stone check](bridge_stone.py) found two inward triangles on each of 2,901 closed blocks. We turned those faces out and gave the stones flat faces. This removes the waves of light and shade along the coping. The loose triangles of leaves and the curved ironwork keep their shading.
+
+## Reading the rails
+
+On each 800 × 600 PC image, mark where the top edge of a rail crosses a set of vertical lines. At those same columns, [project the edges](bridge_grade.py) of the corresponding iron rail in each model. The table gives the mean absolute vertical difference in pixels. The samples were picked by eye. The projection measures the mesh even if another object hides it.
+
+| PC view | Trace | Columns | CII | CIII |
+|---|---|---:|---:|---:|
+| 102 | Near rail | 9 | 86.1 | 57.2 |
+| 102 | Far rail | 8 | 62.2 | 34.6 |
+| 173 | Mill side | 7 | 44.7 | 31.5 |
+
+These are fitting points. The residual is still large, particularly near the foreground lamp in 102. The bases of the two near lamps in 173 also appear closer together than in the PC view. The deck width and the camera pose both affect that apparent separation.
+
+**A third view limits the change.** From the bridge itself, [the opening at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109) shows the foreground rail, wheel and covered bridge together. We lowered and re-aimed the inspection camera **Street · Two crossings** to follow the deck, including a small change in focal length. The [largest discrepancy](crossings.py) across five rail samples and two lamp rims grew from 8.4 to 14.8 px. The wheel still touches water and 149 of 270 sampled sightlines reach the canal. This is why CIII remains a trial.
+
+## Try CIII
+
+Start with an unmodified [CII build](README.md#build-from-v842) open on scene 01. Use Blender 4.3.2 in a fresh process and a new destination. From the repository root run
+
+```sh
+blender -b --disable-autoexec CII.blend --python-exit-code 1 -P studies/rebuild/bridge_trial.py -- CIII.blend
+blender -b --disable-autoexec CIII.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
+```
+
+The workshop copy passed the checks after reopening, including 54,036 floor and headroom samples between the hotel and the bend, and 17 checks of 14 map markers. The v84.2 release is unchanged. The public rebuild has small differences from the workshop copy. The CIII measurements here come from the workshop copy.
+
+AI-assisted modelling, comparison and documentation. See [rights and credits](../../RIGHTS.md).

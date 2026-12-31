@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · The road beyond the bridge
+
+[Two banks, two views](../studies/rebuild/ARCH.md). We lowered the crest by 48 cm and corrected the faces of 2,901 masonry blocks in the workshop model. The old street remains available in CII. The [mill roof test](../studies/rebuild/README.md#cii--the-mill-wing) explains why a simple translation would leave the wheel above the water.
+
 ## 30 December 2026 · Looking down Grand-Rue
 
 [The hotel and the gate](../studies/rebuild/street.webp) share a single frame in scene 08. [See where the camera stands](TOWN.md#camera-positions-in-cii). The same diagram marks the section of the street that falls outside the bakery camera’s near plane. Both saved CII builds produced the same 73 camera records and passed all 17 surface and projection checks for the town plan. We verified 4,269 rigid placements in the workshop model and 4,236 in the build based on v84.2.
@@ -85,3 +89,4 @@ At the manor we removed duplicate pieces, checked the stair edges and corrected 
 **Verification.** We reopened XCIII in Blender 4.3.2 and checked all 5,357 object fingerprints against the saved build. The station checks passed for all 18 terrace sockets and eight stair posts. This tests the model geometry only.
 
 All pictures on this page come from the Blender model. No game frames are included. [Rights and AI assistance](../RIGHTS.md).
+

@@ -4,6 +4,10 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## CIII · The street bridge
+
+[Compare the bridge from both banks](ARCH.md). In the new trial the rise between the lamp pairs drops from 1.36 to 0.88 m. The road beyond the crest comes into view. The two numbered shots agree more closely, while the view along the river loses some precision.
+
 ## CII · The mill wing
 
 [View 067 in the rebuilt town](067.webp) · [Original framing at 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935)
@@ -15,6 +19,12 @@ The brown roof belongs to the mill wing, the blue panes to the wing and main hal
 **What changed.** In [the view at 32:15](https://archive.org/details/PC_Longplay_382_Syberia?t=1935), part of a second upper hall window appears behind the lettering on the bridge. Our long wing passed through the window. At the exposed end of the hall, the last 1.12 m of each of two panes projected beyond the brickwork. We pulled back [the rear wall of the wing](mill_depth.py) by two bays and [extended the hall masonry](hall_end.py). The gable facing the water, wheel, axle and river stayed in place. All [190 parts of the last pair of windows](hall_contacts.py) connect to the masonry. The [trim on the wing](wing_contacts.py) stays attached.
 
 **What this fixes.** In camera 067 the wing now blocks 59 out of 861 sample points on the second upper window, down from 827. The new length of 5.53 m and the gap behind the wing are a trial. In [the street view at 1:26:45](https://archive.org/details/PC_Longplay_382_Syberia?t=5205), the arched wing window and the hall window next to the rose should be distinguishable. In 173 the wing still hides both hall windows. The window emerging on the far left in the lower right image is a different bay.
+
+**Could we just move the wing?** Try [the two-ray check](mill_rays.py) on CII or CIII. The small round ornament at the top of the gable is near (132, 89) in the workshop’s 067 reference and (608, 105) in 173, on an 800 × 600 frame. The model puts it at (138, 91) and (732, 150). We used the saved camera shifts. The two viewing rays miss by 0.83 m. Their closest midpoint is 7.35 m east, 1.51 m north and 2.73 m higher than our ornament. Moving the entire mill that way would lift the paddles clear of the water. Even perturbing each reading by ±5 px at all 16 corners gives 2.40 to 3.07 m of lift. This assumes the ornament is the same in both shots and that the two Blender cameras are accurate. Either assumption could fail.
+
+```sh
+blender -b --disable-autoexec CII.blend --python-exit-code 1 -P studies/rebuild/mill_rays.py
+```
 
 To inspect the two buildings alone, use a new output folder. The command writes three PNGs at twice the size of the PC frame.
 
