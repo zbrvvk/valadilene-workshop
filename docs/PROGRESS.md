@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · The two sides of the gate
+
+The straight bars in front of the planted gate belonged to a separate fence. [CXI brings those panels back to the posts](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). The arch and the little fountain are lit separately. In 184 the ivy has smaller leaves around the cart. [Build and inspect CXI](BUILD.md#hedge-gate--cxi)
+
 ## 31 December 2026 · Where the path crosses the frame
 
 In 072 a path to the manor crosses the lower edge of the picture. [Two cameras on the same CX model](../studies/rebuild/ESTATE.md#framing-the-clock) show how it can disappear when the viewpoint changes. The station name board now has a pair of steel carriers. All ten fixings end in the steel, clear of the glazing. [Build CX](BUILD.md#station-entrance--cx)

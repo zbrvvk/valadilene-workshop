@@ -2,6 +2,23 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Hedge gate · CXI
+
+Use Blender 4.3.2 and Python 3.11 or later with an original [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). The builder expects an unused destination.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXI.blend --variant CXI
+```
+
+For an existing CX file, run these commands instead.
+
+```sh
+blender -b --disable-autoexec Valadilene-CX.blend --python-exit-code 1 -P studies/rebuild/bower.py -- Valadilene-CXI.blend
+blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py
+```
+
+In scene 01, compare 070 and 184. In scene 08, use **Street · Hedge opening** and **Street · Inside the hedge** to inspect the ironwork from both directions. The additional ivy mesh is linked to the same scenes as the source leaves.
+
 ## Station entrance · CX
 
 Start with the [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. As with CIX, run from the repository root with a new output path.

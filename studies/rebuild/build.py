@@ -21,6 +21,7 @@ STAGES = (
     ('CVIII', 'estate_finish'),
     ('CIX', 'orchard'),
     ('CX', 'station_name'),
+    ('CXI', 'bower'),
 )
 VARIANTS = ('CII', *(name for name, _ in STAGES))
 
@@ -31,7 +32,7 @@ def main():
     parser.add_argument('output', type=Path, help='new .blend path, must not exist')
     parser.add_argument('--blender', default='blender', help='path to Blender 4.3.2')
     parser.add_argument('--variant', choices=VARIANTS, default='CII',
-                        help='CII street, CIII lower arch, CIV bank cover, CV climb, CVI roadside finish, CVII estate walks, CVIII estate plan, CIX rear garden or CX station entrance')
+                        help='CII street, CIII lower arch, CIV bank cover, CV climb, CVI roadside finish, CVII estate walks, CVIII estate plan, CIX rear garden, CX station entrance or CXI hedge gate')
     parser.add_argument('--rebuilt', action='store_true',
                         help='accept a trusted local rebuild after geometry verification')
     args = parser.parse_args()

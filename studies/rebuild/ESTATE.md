@@ -61,11 +61,19 @@ blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P stu
 
 [![The gap in the hedge in 070 and the side garden in 183](estate-hedge.webp)](estate-hedge.webp)
 
-The niche at the end of **070** makes it easy to find the axis of the little hedge walk. **183** shows the side wall of the manor. The iron leaves in 070 extend farther out of the hedge than expected. The camera cut leaves a gap between the two locations. The connecting lane on the map is a proposal. The [later study of the wall](#the-wall-behind-the-manor) revisits the bright lawn in 183.
+The niche at the end of **070** makes it easy to find the axis of the little hedge walk. **183** shows the side wall of the manor. In CVII a separate pair of fence panels projects in front of the gate. [Inspect the later fit](#two-panels-beside-the-gate). The camera cut leaves a gap between the two locations. The connecting lane on the map is a proposal. The [later study of the wall](#the-wall-behind-the-manor) revisits the bright lawn in 183.
 
 [![The central window of the manor in 068 and the curved parapet in 069](estate-manor.webp)](estate-manor.webp)
 
 Approach the house in **068**, then look at the same door in **069**. We reduced the local mist to see the edges of the porch. The density is a lighting choice. The door, lamps and steps stayed in place.
+
+### Two panels beside the gate
+
+Two fixed panels used to stand 1.687 m in front of the line through the posts. Their vertical bars looked like part of the open gate in **070**. In CXI the six horizontal rails meet the two gateposts. All 24 finials follow their bars. The open leaves retain their previous positions.
+
+The [gate test](bower.py) checks the ironwork inside a 1.70 m wide strip up to 2.15 m above ground. It includes the feet above 25 mm, the posts, both swinging leaves and their fasteners. The measurement applies to the ironwork. The foliage around it varies in depth.
+
+The two new scene 08 cameras look towards the niche and back towards the courtyard fountain. They do not establish a path from the niche to the manor. [Build CXI](../../docs/BUILD.md#hedge-gate--cxi)
 
 ## The wall behind the manor
 

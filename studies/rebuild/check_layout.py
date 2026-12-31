@@ -46,6 +46,10 @@ def check(town):
         import station_name
         station_name.verify(town)
         LOOKS += station_name.VIEWS
+    if town.get('garden_grille'):
+        import bower
+        bower.verify(town)
+        LOOKS += bower.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
