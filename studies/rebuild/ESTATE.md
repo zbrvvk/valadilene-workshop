@@ -36,6 +36,10 @@ Look below the feet of the bronze figure in **062**. The top of the water mesh u
 
 The [section calculation](basin-section.mjs) uses an 80-sided bowl and a 96-sided water surface at the measured heights. At 320 evenly spaced angles, 0.1 mm below the surface, the water now extends 5.5 to 6.1 mm into the stone. A second test casts rays into the actual meshes in Blender. Both checks address the joint. The same checks passed on reopening the CXII town built from CXI.
 
+[![The rim in profile and the ripples beneath the bronze figure in the two new scene 08 views.](cup-detail.webp)](cup-detail.webp)
+
+The inspection cameras show the curved underside and the junction with the pedestal. The ripples still form very regular circles. The water mesh is a thin surface layer, so the cutaway shows an empty space beneath it.
+
 [Build the trial](../../docs/BUILD.md#fountain-trial--cxii) · [Look up 062](../../docs/VIEWS.md#cam-062)
 
 ## Two pairs of lamps
@@ -56,7 +60,7 @@ The new [walk check](check_walk.py) follows nine lines across a 64 cm strip. All
 
 In [065 at 32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=1927), the pair of lamps lies roughly halfway and four fifths of the way across the frame. In the rebuilt town the second lamp almost leaves the picture. Moving it back onto the path would undo the [clearance between the marble bases](court.py).
 
-Keep the lamps where they stand. What happens if only the camera changes? The dashed lines mark rough readings of the PC frame, about X = 402 and 630 in an 800 × 600 image. We sampled the axes 1.20 m above the model datum.
+Keep the lamps where they stand. What happens if only the camera changes? The dashed lines mark rough readings of the PC frame, about X = 398 and 630 in an 800 × 600 image. We sampled the axes 1.20 m above the model datum.
 
 | View | Lens | Left X | Right X | Closest approach to cup axis in plan |
 | --- | ---: | ---: | ---: | ---: |
@@ -66,7 +70,12 @@ Keep the lamps where they stand. What happens if only the camera changes? The da
 
 The far trial comes closest to both guide lines. But the ray to the right lamp crosses the side of the cup. The whole segment lies between Z = 1.20 and 1.24 m, where even the inscribed radius of the stone’s outer profile exceeds 0.88 m. The near trial misses the outside of the cup by at least 10 cm in plan. These distances describe the ray to the **right** lamp.
 
-The [calculation](court-sightlines.mjs) checks all five rays of the saved camera. The [two trial poses](court-views.json) retain its shift and 4:3 frame. The calculation covers the upper cup alone. We also checked six rays against all the geometry in the saved CXII town. The saved and near views hit lamp iron on both sides. In the far view the right ray reaches the central figure before it reaches the cup. The choice of viewpoint remains open. [Try both cameras in a temporary Blender session](../../docs/BUILD.md#factory-lamps-in-065). The saved model is unchanged.
+The [calculation](court-sightlines.mjs) checks all five rays of the saved camera. The [two trial poses](court-views.json) retain its shift and 4:3 frame. The calculation covers the upper cup alone. We also checked six rays against all the geometry in the saved CXII town. The saved and near views hit lamp iron on both sides. In the far view the first hit is on an iron rib of the bowl. Its object name also covers the figure. The hit is at Z = 1.219 m and radius 0.931 m, just outside the marble at radius 0.925 m.
+
+[![Three 065 proofs in order. The right post nearly leaves the saved view. The bowl hides it in the far view. Both posts are visible in the near view.](three-lamps.webp)](three-lamps.webp)
+
+From left to right, the **saved camera**, the **far trial** and the **near trial**, each rendered at 640 × 480 with 18 Cycles samples. The near view keeps both posts but the edge of the cup still enters on the right. The PC view leaves that edge clear. Keep 065 unchanged until the rose window and bridge entrance also line up.
+ [Try both cameras in a temporary Blender session](../../docs/BUILD.md#factory-lamps-in-065). The saved model is unchanged.
 
 ### The wall behind the gallery
 

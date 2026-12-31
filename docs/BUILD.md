@@ -36,7 +36,7 @@ The [Blender companion](../studies/rebuild/court_sightlines.py) has been checked
 blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studies/rebuild/court_sightlines.py -- --output factory-lamps --samples 24
 ```
 
-The script casts rays against the actual stone mesh. It also reports the first scene surface on each ray, counting glass as a hit. The optional PNGs use raw Cycles samples so that builds without OpenImageDenoise can render them. Use `--width 640` for a smaller proof. The script uses the saved 065 camera and a temporary copy for the other two views. The command does not save a Blender file.
+The script casts rays against the actual stone mesh. It also reports the first scene surface on each ray, counting glass as a hit. The optional PNGs use raw Cycles samples so that builds without OpenImageDenoise can render them. Use `--width 640` for a smaller proof. The script uses the saved 065 camera and a temporary copy for the other two views. The command does not save a Blender file. For the [three published proofs](../studies/rebuild/three-lamps.webp) we used CXII, `--width 640` and `--samples 18`.
 
 ## Fountain trial · CXII
 

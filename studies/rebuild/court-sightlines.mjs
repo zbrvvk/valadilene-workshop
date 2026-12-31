@@ -91,7 +91,7 @@ function hull(points) {
 function panel(key,left,top,heading) {
   const v=views[key], {xs,crosses}=results[key]
   const drawing=[]
-  for (const x of [402,630]) drawing.push(`<path d="M${x} 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>`)
+  for (const x of [398,630]) drawing.push(`<path d="M${x} 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>`)
   for (const [i,xy] of lamps.entries()) {
     const dotAt = z => project(v,[...xy,z])
     const tone = i===0?'#a9aca0':ink

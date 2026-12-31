@@ -4,7 +4,7 @@
 
 ## 31 December 2026 · A check inside the town
 
-[Compare 070 before and after the gate repair](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). After reopening [CXII](BUILD.md#fountain-trial--cxii), we checked the courtyard cup, the two lamp axes and the [90 recorded viewpoints](../studies/rebuild/court-cameras.csv). In the far trial, the bronze figure hides the right sample before the ray even reaches the bowl.
+[Compare 070 before and after the gate repair](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). After reopening [CXII](BUILD.md#fountain-trial--cxii), we checked the courtyard cup, the two lamp axes and the [90 recorded viewpoints](../studies/rebuild/court-cameras.csv). In the far trial, the ray to the right lamp first hits a metal rib outside the marble. [See all three renders](../studies/rebuild/three-lamps.webp).
 
 ## 31 December 2026 · The lamp at the edge of 065
 

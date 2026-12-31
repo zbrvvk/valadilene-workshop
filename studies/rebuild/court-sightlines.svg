@@ -15,7 +15,7 @@
     <text x="680" y="-20" font-size="20" fill="#277b72" text-anchor="end">35.7 mm</text>
     <g transform="scale(.85)" clip-path="url(#frame)">
       <rect width="800" height="600" fill="#eeeadd"/>
-      <path d="M402 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
+      <path d="M398 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
 <path d="M630 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
 <path d="M49.05,736.01L44.98,34.25" stroke="#a9aca0" stroke-width="5"/>
 <circle cx="49.05" cy="736.01" r="6" fill="#a9aca0"/>
@@ -43,7 +43,7 @@
     <text x="680" y="-20" font-size="20" fill="#277b72" text-anchor="end">51.5 mm</text>
     <g transform="scale(.85)" clip-path="url(#frame)">
       <rect width="800" height="600" fill="#eeeadd"/>
-      <path d="M402 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
+      <path d="M398 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
 <path d="M630 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
 <path d="M33.97,588.95L33.17,108.06" stroke="#a9aca0" stroke-width="5"/>
 <circle cx="33.97" cy="588.95" r="6" fill="#a9aca0"/>
@@ -73,7 +73,7 @@
     <text x="680" y="-20" font-size="20" fill="#277b72" text-anchor="end">30.0 mm</text>
     <g transform="scale(.85)" clip-path="url(#frame)">
       <rect width="800" height="600" fill="#eeeadd"/>
-      <path d="M402 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
+      <path d="M398 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
 <path d="M630 38V562" stroke="#aaac95" stroke-width="2.5" stroke-dasharray="9 8"/>
 <path d="M29.09,678.32L12.21,101.7" stroke="#a9aca0" stroke-width="5"/>
 <circle cx="29.09" cy="678.32" r="6" fill="#a9aca0"/>
