@@ -1,6 +1,6 @@
 # Valadilène in Syberia (2002) · 3D-Modell in Blender
 
-[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXI erstellen](BUILD.md#hedge-gate--cxi)
+[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXV erstellen](BUILD.md#dormer-copper--cxv)
 
 **Einen Fehler im Modell entdeckt? [Zeig uns die Stelle](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Einem Menschen fällt manchmal sofort auf, was mehrere KI-Agenten immer wieder übersehen, etwa ein Zaun, der seine Pfosten verfehlt. Der Ort und ein Satz in deiner Sprache genügen. Wir prüfen die Details.
 

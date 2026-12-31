@@ -1,6 +1,6 @@
 # Валадилена из «Сибири» (Syberia, 2002) · 3D-модель в Blender
 
-[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXI](BUILD.md#hedge-gate--cxi)
+[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXV](BUILD.md#dormer-copper--cxv)
 
 **Заметили ошибку в модели? [Расскажите, где она](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Иногда одного внимательного взгляда человека достаточно, чтобы заметить то, что раз за разом пропускают несколько ИИ-агентов. Например, секции ограды стоят перед столбами. Хватит названия места и одной фразы на любом языке. Проверки и исправления мы возьмём на себя.
 

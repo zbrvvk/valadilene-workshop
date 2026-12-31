@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · A gap beside the shutters
+
+[Camera 168 and the iron curls](../studies/rebuild/ESTATE.md#the-iron-curls). The ornaments floated 11 mm off the dormer. We fitted them to the panel and checked both ends of each louvre.
+
 ## 31 December 2026 · Reaching the dormer
 
 [Compare camera 168 in two scenes](../studies/rebuild/ESTATE.md#the-ladder-at-the-dormer). The garden cart and the timber platform now meet through two fitted ladder sections in scene 08.

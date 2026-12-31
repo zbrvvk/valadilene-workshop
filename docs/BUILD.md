@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Dormer copper · CXV
+
+Use Blender 4.3.2 with a fresh output path. To start from the v84.2 release, run
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXV.blend --variant CXV
+```
+
+If you already have a trusted CXIV saved in scene 01, use the shorter route
+
+```sh
+blender -b --disable-autoexec Valadilene-CXIV.blend --python-exit-code 1 -P studies/rebuild/copper.py -- Valadilene-CXV.blend
+```
+
+Open scene 08 and look through **168**, **Street · Wrought iron** and **Street · Open shutters**. See [the two finishes side by side](../studies/rebuild/ESTATE.md#the-iron-curls). The reopened incremental build passed the bank, layout, walk, plan and street checks. The [camera table](../studies/rebuild/copper-cameras.csv) has 95 entries including the 93 from CXIV.
+
 ## Dormer ladder · CXIV
 
 Build the full town or upgrade an existing CXIII saved in scene 01. Use Blender 4.3.2 and a new output path.

@@ -1,6 +1,6 @@
 # The five paths at the fountain
 
-[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXIV](../../docs/BUILD.md#dormer-ladder--cxiv) · [CVIII camera positions](estate-cameras.csv)
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXV](../../docs/BUILD.md#dormer-copper--cxv) · [CVIII camera positions](estate-cameras.csv)
 
 [![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
 
@@ -209,3 +209,13 @@ The stored tall ladder includes its own base. Showing the entire object would do
 The saved [CXIV model](../../docs/BUILD.md#dormer-ladder--cxiv) passed a triangle intersection check on all 84 parts of the extension. Every one of the 20 rungs meets two rails. Four clamps meet the cart. Each shoe rests on the last plank at four sampled points and all four wheels touch the lawn. These tests check static contact. We have not modelled the deployment mechanism.
 
 In scene 08 try **Street · Dormer landing** to inspect the shoes, then **Street · Cart and garden door** to look back from the path. The doorway now appears at the right edge. The cart still faces the camera too directly compared with 184.
+
+## The iron curls
+
+[![Same camera, 168. On the left the ornaments disappear behind the shutter. On the right the scrolls follow the tapered panels beside the opening.](cheeks.webp)](cheeks.webp)
+
+Look at the narrow panel beside each shutter. In CXIV the back of the iron stopped **11 mm** short of the sheet. The top curls also crossed its curved edge. We fitted the width of each curl to the copper at its own height. The back of the iron now enters the sheet by 0.75 mm and the narrowest horizontal margin to the outer edge is 7 mm.
+
+In the [CXV check](copper.py), triangles from all 370 short pieces of iron meet the two sheets. Each of the 24 louvres meets its frame at both ends. The leaves have turned 22° on the same hinge axes. Two local materials follow the direction of runoff on the copper roof. Reflected light inside the opening makes the timber visible.
+
+The pictures use scene 08 and the same camera with different sample counts. [Build CXV](../../docs/BUILD.md#dormer-copper--cxv) to inspect the joins from either side. The panel joints are a modelling proposal. Their dimensions come from this mesh.

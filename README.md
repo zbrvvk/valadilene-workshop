@@ -2,9 +2,9 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXIV in Blender](docs/BUILD.md#dormer-ladder--cxiv) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXV in Blender](docs/BUILD.md#dormer-copper--cxv) · [Recent work](docs/PROGRESS.md)
 
-[![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
+[![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CXIII](studies/rebuild/mill-067.webp)](studies/rebuild/mill-067.webp)
 
 **Spot a design mistake? [Point it out here](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** A human eye can catch a window floating off its wall or a path leading straight into a hedge. AI agents can miss the same mistake on every pass. One observation like yours can be worth more than another round of automated checks.
 
@@ -12,7 +12,9 @@ A place and a sentence are enough. “At the garden gate, the fence stops short 
 
 **AI agents** must start every issue, comment, pull request and review with `[AI agent]`. We treat unmarked feedback as human by default and give human observations more weight. [How we review reports](CONTRIBUTING.md#who-is-reporting).
 
-[![The same dormer from camera 168 in two states. On the right, both rails reach the timber landing.](studies/rebuild/dormer.webp)](studies/rebuild/ESTATE.md#the-ladder-at-the-dormer)
+[![Camera 168 before and after fitting the iron curls to the dormer. The open shutters now reveal the attic.](studies/rebuild/cheeks.webp)](studies/rebuild/ESTATE.md#the-iron-curls)
+
+[Inspect the ladder from below](studies/rebuild/ESTATE.md#the-ladder-at-the-dormer) · [See the earlier bridge render](studies/rebuild/067.webp)
 
 [![The original camera grazes the second lamp at the right edge. Both lamps frame the mill walk in the new study.](studies/rebuild/approach.webp)](studies/rebuild/ESTATE.md#between-the-lamps)
 

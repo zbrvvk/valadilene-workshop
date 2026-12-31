@@ -1,6 +1,6 @@
 # Valadilène dans Syberia (2002) · Maquette 3D sous Blender
 
-[Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXI](BUILD.md#hedge-gate--cxi)
+[Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXV](BUILD.md#dormer-copper--cxv)
 
 **Une erreur dans la maquette ? [Dites-nous où regarder](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Un regard humain peut repérer ce qui échappe à plusieurs agents IA, comme une grille qui ne rejoint pas ses poteaux. Le lieu et une phrase dans la langue de votre choix suffisent. Nous nous chargeons des vérifications.
 

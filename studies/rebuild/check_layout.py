@@ -63,6 +63,10 @@ def check(town):
         dormer.verify(town)
         new.remove(street.objects[dormer.NAME])
         LOOKS += dormer.VIEWS
+    if town.get('copper_cheeks'):
+        import copper
+        copper.verify(town)
+        LOOKS += copper.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
