@@ -43,11 +43,27 @@ AI-assisted modelling, comparison and documentation. See [rights and credits](..
 
 ## CIV · Upstream bank
 
+[![Hotel bank and water under the street bridge in CIV, view 102](river-102.webp)](river-102.webp)
+
+[![The approach to the bridge from the hotel, with the mill on the right in CIV, view 173](river-173.webp)](river-173.webp)
+
+Both views use the saved 4:3 cameras. Compare the crest, the spacing of the lamps and the extent of the striped wall. The public gallery shows only Blender renders.
+
 In 102 a few dark tufts appeared to float over the canal. Rays from the camera hit grass at about 0.7 m above the model datum, while the water below the bridge lies around −3.4 m. The upstream rock had moved by (+7.8, −5) m during the earlier street assembly. The smallest pieces of ground cover shared their material meshes with details from other parts of town and stayed behind.
 
-The [bank repair](bank_cover.py) follows that same displacement. At this point 604 of 1,246 small stone and grass groups touched the upstream rock. Moving each remaining group rigidly to the surface brought all 1,246 into contact. Half the additional adjustments were 1 cm or less. Five percent exceeded about 6 cm. The test checks contact with the schist and protects all vertices outside the selected ranges. It does not establish the original planting pattern.
+The [bank repair](bank_cover.py) follows that same displacement. In the workshop copy, 604 of 1,246 small stone and grass groups then touched the upstream rock. Moving each remaining group rigidly to the surface brought all 1,246 into contact. Half the additional adjustments were 1 cm or less. Five percent exceeded about 6 cm. The test checks contact with the rock mesh and protects all vertices outside the selected ranges. It does not establish the original planting pattern.
 
-Start with CIII from the preceding section and choose a new output file.
+The release keeps part of the rock surface in the original stone mesh. The workshop copy has a separate cap object. The [contact test](bank_cover.py) handles both layouts.
+
+| Bank check | Workshop | Public rebuild |
+|---|---:|---:|
+| In contact before moving | 0 | 0 |
+| After the common shift | 604 | 506 |
+| After fitting individual groups | 1,246 | 1,246 |
+| Median additional movement | 1.0 cm | 1.8 cm |
+| Largest additional movement | 33.4 cm | 16.5 cm |
+
+[Build CIV directly](../../docs/BUILD.md#current-town--civ) or start with CIII from the preceding section and choose a new output file.
 
 ```sh
 blender -b --disable-autoexec CIII.blend --python-exit-code 1 -P studies/rebuild/cover_trial.py -- CIV.blend

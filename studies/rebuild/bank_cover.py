@@ -44,10 +44,17 @@ def _groups(triangles):
 def _rocks(objects):
     points, faces = [], []
     for key in BANK:
+        # The public build has no separate XCI cap object.
+        if key == BANK[2] and key not in objects:
+            continue
         obj = objects[key]
         assert obj.visible_get() and not obj.hide_render
         indices = _faces(obj)
-        if key.startswith('Pont'):
+        if key == BANK[0] and BANK[2] not in objects:
+            # The public copy retains the upper stone in the original
+            # roc slot. The mousse object also contains canopy faces.
+            assert obj.data.materials[0].name.endswith('120 roc')
+        elif key.startswith('Pont'):
             # Retain only schist, excluding foliage in the same object.
             assert obj.data.materials[1].name == 'Bank · weathered schist'
             mask = [obj.data.polygons[t.polygon_index].material_index == 1

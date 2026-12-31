@@ -2,7 +2,21 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
-## Current town · CII
+## Current town · CIV
+
+Use Blender 4.3.2 and Python 3.11 or later. Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to the repository root. Choose a fresh destination and allow about 2 GB of additional space.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CIV.blend --variant CIV
+```
+
+The [builder](../studies/rebuild/build.py) verifies the release, checks the CII street, applies the [lower arch and bank repairs](../studies/rebuild/ARCH.md), then reopens the result for the route, street and plan checks. The destination is created only after the checks pass. Use `--variant CIII` to stop at the lower arch. Omitting the option preserves the original CII build.
+
+In scene 01 select 102 for the hotel bank and 173 for the reverse angle. Switch to 08 to inspect the open factory gate and **Street · Two crossings**. [Follow the paths from the hotel](../studies/rebuild/WALKS.md).
+
+<a id="current-town--cii"></a>
+
+## Earlier street · CII
 
 [Build CII](../studies/rebuild/README.md#build-from-v842) with Python 3.11 or newer and Blender 4.3.2. The download below is the starting file. It still has the old Grand-Rue. From a checkout with the original v84.2 file in its root, choose a fresh output name.
 

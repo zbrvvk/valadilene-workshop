@@ -6,6 +6,8 @@
 
 ## CIV · Along the water
 
+[Build CIV directly from v84.2](../../docs/BUILD.md#current-town--civ) · [See the street bridge from both banks](ARCH.md#civ--upstream-bank)
+
 [Trace seven walks from the hotel](WALKS.md) or inspect [the small stones and grass returned to the upstream bank](ARCH.md#civ--upstream-bank).
 
 ## CIII · The street bridge

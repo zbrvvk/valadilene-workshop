@@ -16,6 +16,8 @@ def main():
     parser.add_argument('source', type=Path, help='original Valadilene-v84.2.blend')
     parser.add_argument('output', type=Path, help='new .blend path, must not exist')
     parser.add_argument('--blender', default='blender', help='path to Blender 4.3.2')
+    parser.add_argument('--variant', choices=['CII', 'CIII', 'CIV'], default='CII',
+                        help='CII street, CIII lower arch, or CIV lower arch and bank cover')
     parser.add_argument('--rebuilt', action='store_true',
                         help='accept a trusted local rebuild after geometry verification')
     args = parser.parse_args()
@@ -51,6 +53,15 @@ def main():
         run(model, ['check_bank', 'check_layout', 'check_walk', 'probe'], after)
         subprocess.run([sys.executable, str(HERE / 'compare.py'), str(before),
                         str(after), str(manifest), '-17.4'], check=True)
+        if args.variant != 'CII':
+            arch = staging / 'CIII.blend'
+            run(model, ['bridge_trial'], arch)
+            model = arch
+            if args.variant == 'CIV':
+                bank = staging / 'CIV.blend'
+                run(arch, ['cover_trial'], bank)
+                model = bank
+            run(model, ['check_bank', 'check_layout', 'check_walk', 'check_plan', 'check_street'])
         # Even if another process created the destination during the build,
         # exclusive creation prevents replacing it.
         with model.open('rb') as source, dest.open('xb') as copy:
@@ -65,3 +76,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

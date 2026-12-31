@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Rebuilding CIV from the release
+
+We verified the v84.2 checksum and rebuilt the street, bridge and bank from the GitHub release data. The public copy uses its original upper rock surface. Its [seven route lines](../studies/rebuild/WALKS.md) generated an identical SVG on the same plan. All three rail traces gave the same errors in both copies. Both [street views](../studies/rebuild/ARCH.md#civ--upstream-bank) were rendered from the workshop copy. Use [the CIV build command](BUILD.md#current-town--civ) to reproduce the public version.
+
 ## 31 December 2026 · Seven walks from the hotel
 
 [Follow the routes](../studies/rebuild/WALKS.md) from the street to the church and estate. In [the CIV trial](../studies/rebuild/ARCH.md#civ--upstream-bank), all 1,246 groups of fine bank details meet the rock again. We reopened the workshop file and checked the routes, banks and 14 plan markers.

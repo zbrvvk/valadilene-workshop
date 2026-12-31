@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Seven walks from the hotel](studies/rebuild/WALKS.md) · [Town plan](studies/rebuild/overview.webp) · [Build CII in Blender](docs/BUILD.md#current-town--cii) · [Recent work](docs/PROGRESS.md)
+[Seven walks from the hotel](studies/rebuild/WALKS.md) · [Town plan](studies/rebuild/overview.webp) · [Build CIV in Blender](docs/BUILD.md#current-town--civ) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -22,11 +22,15 @@ Take [the path between the two lamps](studies/rebuild/064.webp) on the left of t
 
 ## Two crossings
 
+[![Crossing the lower bridge towards the hotel. The tree and two arched windows are on the far bank. Blender, CIV, view 102.](studies/rebuild/river-102.webp)](studies/rebuild/ARCH.md)
+
+Look back towards the hotel from the foot of the climb. The left lamp and the little tree mark the far end of the road bridge. [See the reverse angle from Grand-Rue](studies/rebuild/river-173.webp).
+
 [![From the street bridge, looking past the mill wheel towards the covered bridge in CI](studies/rebuild/crossings.webp)](studies/rebuild/crossings.webp)
 
 Look over the iron railing of the street bridge. The mill wheel stands on the left and the covered bridge crosses the water beyond it. [Both bridges appear together at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109). We are still checking the [factory windows as seen from Grand-Rue](studies/rebuild/README.md#two-windows-disagree).
 
-[Compare both sides of the street bridge](studies/rebuild/ARCH.md) · [Try the lower arch in Blender](studies/rebuild/ARCH.md#try-ciii)
+[Compare both sides of the street bridge](studies/rebuild/ARCH.md) · [Build the lower arch and riverbank](docs/BUILD.md#current-town--civ)
 
 ## The station
 
