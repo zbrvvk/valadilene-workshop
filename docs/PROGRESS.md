@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · The gap in the fountain
+
+[Section through the cup](../studies/rebuild/ESTATE.md#the-upper-bowl) · [CXII trial](BUILD.md#fountain-trial--cxii)
+
+The water stopped short of the inner wall. A new profile brings them together and corrects the winding of the water mesh. The isolated Blender check and the independent radial calculation agree on 5.5 to 6.1 mm of overlap.
+
 ## 31 December 2026 · The two sides of the gate
 
 The straight bars in front of the planted gate belonged to a separate fence. [CXI brings those panels back to the posts](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). The arch and the little fountain are lit separately. In 184 the ivy has smaller leaves around the cart. [Build and inspect CXI](BUILD.md#hedge-gate--cxi)

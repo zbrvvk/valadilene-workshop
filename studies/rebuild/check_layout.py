@@ -50,6 +50,10 @@ def check(town):
         import bower
         bower.verify(town)
         LOOKS += bower.VIEWS
+    if town.get('upper_basin'):
+        import basin_profile
+        basin_profile.verify(town)
+        LOOKS += basin_profile.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

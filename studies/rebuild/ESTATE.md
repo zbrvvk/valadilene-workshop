@@ -1,6 +1,6 @@
 # The five paths at the fountain
 
-[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CX](../../docs/BUILD.md#station-entrance--cx) · [Camera positions](estate-cameras.csv)
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXI](../../docs/BUILD.md#hedge-gate--cxi) · [CVIII camera positions](estate-cameras.csv)
 
 [![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
 
@@ -21,6 +21,16 @@ The circles locate the cameras. Each arrow follows the centre of a shifted Blend
 | Manor court | 129.4 m | The long path between the low kerbs |
 
 These are horizontal lengths in the Blender model. The gate location, the relation between the hedge maze and the manor grounds, and the distance across the park are still estimates.
+
+## The upper bowl
+
+[![Section through the upper bowl, with the earlier profile marked in rust and the new waterline in blue.](basin-section.svg)](basin-section.svg)
+
+Look below the feet of the bronze figure in **062**. The top of the water mesh used to stop about 16 mm short of the stone. The model also had six separate strips around the cup. The [CXII trial](basin_profile.py) joins the strips, closes the underside and raises the inner shoulder. The outer edge of the bowl and the bronze figure stay in place.
+
+The [section calculation](basin-section.mjs) uses an 80-sided bowl and a 96-sided water surface at the measured heights. At 320 evenly spaced angles, 0.1 mm below the surface, the water now extends 5.5 to 6.1 mm into the stone. A second test casts rays into the actual meshes in Blender. Both checks address the joint. The new slope still needs visual review from the courtyard.
+
+[Build the trial](../../docs/BUILD.md#fountain-trial--cxii) · [Look up 062](../../docs/VIEWS.md#cam-062)
 
 ## Two pairs of lamps
 

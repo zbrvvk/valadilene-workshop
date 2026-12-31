@@ -2,6 +2,31 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Fountain trial · CXII
+
+The isolated bowl and water meshes passed their Blender checks. The full CXII chain from v84.2 still needs a clean run. [Compare the sections](../studies/rebuild/ESTATE.md#the-upper-bowl) to see what changed.
+
+Use an unmodified [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. Start at the project root with an unused output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXII.blend --variant CXII
+```
+
+For a saved CXI, use the shorter route below. Check the result after reopening.
+
+```sh
+blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studies/rebuild/basin_profile.py -- Valadilene-CXII.blend
+blender -b --disable-autoexec Valadilene-CXII.blend --python-exit-code 1 -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py
+```
+
+The independent radial calculation and plate check run with Node 20 or later.
+
+```sh
+node studies/rebuild/basin-section.mjs
+```
+
+Use scene 01 for 062 and scene 08 for **Street · Bowl in profile** and **Street · Water and bronze**. The additional views are inspection cameras.
+
 ## Hedge gate · CXI
 
 Use Blender 4.3.2 and Python 3.11 or later with an original [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). The builder expects an unused destination.

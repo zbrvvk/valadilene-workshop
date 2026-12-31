@@ -24,6 +24,8 @@ Walk towards the church, from left to right on the [full town plan](studies/rebu
 
 ## At the fountain
 
+[Inside the upper bowl](studies/rebuild/ESTATE.md#the-upper-bowl) · [Check the gate in the hedge](studies/rebuild/ESTATE.md#two-panels-beside-the-gate)
+
 [![The fountain from the garden. The factory and its round window are behind the lamps.](studies/rebuild/estate-fountain.webp)](studies/rebuild/ESTATE.md)
 
 From the gate, two paths lead left past pairs of lamps. The first crosses the water to the factory in 065 and 067. The second leads up five steps to the loading gallery in 064 and 063. [Compare the two pairs of lamps](studies/rebuild/ESTATE.md#two-pairs-of-lamps) or [trace both paths from the hotel](studies/rebuild/estate-plan.webp).
