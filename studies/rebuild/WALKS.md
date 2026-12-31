@@ -1,6 +1,6 @@
 # Seven walks from the hotel
 
-[Open the full map](walks.webp) · [Street and garden](../../docs/TOWN.md) · [Bridge study](ARCH.md)
+[Open the full map](walks.webp) · [Street and garden](../../docs/TOWN.md) · [Bridge study](ARCH.md) · [Church climb](CLIMB.md)
 
 [![Routes starting at the hotel. The road passes the bakery and notary to the west, and crosses a bridge to the church in the east. Beyond the gate, the fountain divides the paths to the factory, manor and station.](walks.webp)](walks.webp)
 
@@ -28,6 +28,8 @@ Stand at the hotel and face the street. Turn left for the bridge that leads to t
 The [exporter](walk_plan.py) sums the horizontal distances along the sampled paths of the CIV workshop model, starting at (−6, 6.24). It uses the labelled CII plan underneath. The later arch and bank changes preserve the routes in plan. Each line follows one choice of route. Heights, step risers and detours around other people are outside this measurement. The numbers describe the Blender layout. The original PC images leave distances and the orientation of the church climb uncertain.
 
 The paths come from [the open gate](crossing.py), [road deck](through.py), [church approach](approach.py), [factory walk](check_walk.py), [garden](garden_walk.py) and [station](check_station.py). At the church the exporter reads the centres of 88 existing paving courses. It rejects a gap greater than 4.1 cm at a join, allowing the last sample interval before the church steps. The two road tests overlap, so the common stretch is included once. A connected trace alone cannot rule out an obstruction. Use the [reopened scene checks](ARCH.md#try-ciii) for surface and clearance results.
+
+We ran the exporter again on the workshop CVI and the CVI rebuild from v84.2, with the same CII background. Both SVG files were byte-for-byte identical to the CIV overlay. The [new kerbs and lights](CLIMB.md#measuring-the-bend) leave the road centreline in place. Only the climb uses paving geometry read directly from the model. The other lines come from the route definitions.
 
 To reproduce the overlay, use a fresh Blender background session, a [labelled plan PNG](README.md#label-the-plan) and a new output filename.
 

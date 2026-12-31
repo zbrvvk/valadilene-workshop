@@ -18,7 +18,11 @@ blender -b --disable-autoexec Valadilene-CV.blend --python-exit-code 1 -P studie
 blender -b --disable-autoexec Valadilene-CVI.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
 ```
 
-## Current town · CIV
+Open scene 04 for the church road. It starts on the lower study camera. Select **179** in that scene for the original framing. Switch to scene 08 to [look back towards the bridge and ahead to the gate](../studies/rebuild/CLIMB.md#follow-the-route-in-blender).
+
+<a id="current-town--civ"></a>
+
+## Street bridge and bank · CIV
 
 Use Blender 4.3.2 and Python 3.11 or later. Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to the repository root. Choose a fresh destination and allow about 2 GB of additional space.
 

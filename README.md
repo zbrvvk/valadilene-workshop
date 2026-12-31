@@ -24,13 +24,19 @@ Take [the path between the two lamps](studies/rebuild/064.webp) on the left of t
 
 [![Crossing the lower bridge towards the hotel. The tree and two arched windows are on the far bank. Blender, CIV, view 102.](studies/rebuild/river-102.webp)](studies/rebuild/ARCH.md)
 
-Look back towards the hotel from the foot of the climb. The left lamp and the little tree mark the far end of the road bridge. [See the reverse angle from Grand-Rue](studies/rebuild/river-173.webp).
+Look back towards the hotel from the far bank. The left lamp and the little tree mark the far end of the road bridge. [See the reverse angle from Grand-Rue](studies/rebuild/river-173.webp) and [look around the corner of the hotel](studies/rebuild/CLIMB.md#the-lamp-behind-the-hotel).
 
 [![From the street bridge, looking past the mill wheel towards the covered bridge in CI](studies/rebuild/crossings.webp)](studies/rebuild/crossings.webp)
 
 Look over the iron railing of the street bridge. The mill wheel stands on the left and the covered bridge crosses the water beyond it. [Both bridges appear together at 1:49](https://archive.org/details/PC_Longplay_382_Syberia?t=109). We are still checking the [factory windows as seen from Grand-Rue](studies/rebuild/README.md#two-windows-disagree).
 
 [Compare both sides of the street bridge](studies/rebuild/ARCH.md) · [Build the lower arch and riverbank](docs/BUILD.md#current-town--civ)
+
+## Beyond the bridge
+
+[![The bell tower above the bend in the church road. Blender, CVI, lower study camera in scene 04.](studies/rebuild/ascent.webp)](studies/rebuild/CLIMB.md)
+
+The tower appears between the rock and the fir before the gate comes into view. [Look back towards the river and over the crest](studies/rebuild/CLIMB.md#follow-the-route-in-blender), or [compare the kerbs from the same camera](studies/rebuild/CLIMB.md#measuring-the-bend).
 
 ## The station
 
