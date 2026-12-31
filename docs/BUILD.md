@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Factory lamps in 065
+
+[Three projections](../studies/rebuild/ESTATE.md#a-lamp-behind-the-fountain) use the same fixed lamp bases. Run the profile check and compare the drawing with Node 20 or later.
+
+```sh
+node studies/rebuild/court-sightlines.mjs
+```
+
+The [Blender companion](../studies/rebuild/court_sightlines.py) is experimental. It still needs a run against the complete model. Use a saved CXI or CXII in scene 01 with Blender 4.3.2. Omit everything after the script name to check the rays without rendering. For stills, choose a new output directory.
+
+```sh
+blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studies/rebuild/court_sightlines.py -- --output factory-lamps --samples 24
+```
+
+The script casts rays against the actual stone mesh. It also reports the first scene surface on each ray, counting glass as a hit. The optional PNGs use the saved 065 camera and a temporary copy for the other two views. The command does not save a Blender file.
+
 ## Fountain trial · CXII
 
 The isolated bowl and water meshes passed their Blender checks. The full CXII chain from v84.2 still needs a clean run. [Compare the sections](../studies/rebuild/ESTATE.md#the-upper-bowl) to see what changed.

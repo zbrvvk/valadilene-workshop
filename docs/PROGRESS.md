@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · The lamp at the edge of 065
+
+[Two cameras put the lamp back in the picture](../studies/rebuild/ESTATE.md#a-lamp-behind-the-fountain). In the longer view, the cup blocks the middle of the post. The shorter lens leaves it clear of the cup. Both are projection trials. The numbered camera and the path are unchanged.
+
 ## 31 December 2026 · The gap in the fountain
 
 [Section through the cup](../studies/rebuild/ESTATE.md#the-upper-bowl) · [CXII trial](BUILD.md#fountain-trial--cxii)

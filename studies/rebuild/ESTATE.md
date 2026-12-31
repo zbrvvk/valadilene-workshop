@@ -44,6 +44,24 @@ The [section calculation](basin-section.mjs) uses an 80-sided bowl and a 96-side
 
 The new [walk check](check_walk.py) follows nine lines across a 64 cm strip. All nine cross five risers. The 3,996 vertical samples reach the gallery floor about 72 cm above the model datum. Vertical sampling can miss a thin upright surface between samples.
 
+### A lamp behind the fountain
+
+[![The saved view, two trial projections and a plan showing where the fountain blocks the right lamp.](court-sightlines.svg)](court-sightlines.svg)
+
+In [065 at 32:07](https://archive.org/details/PC_Longplay_382_Syberia?t=1927), the pair of lamps lies roughly halfway and four fifths of the way across the frame. In the rebuilt town the second lamp almost leaves the picture. Moving it back onto the path would undo the [clearance between the marble bases](court.py).
+
+Keep the lamps where they stand. What happens if only the camera changes? The dashed lines mark rough readings of the PC frame, about X = 402 and 630 in an 800 × 600 image. We sampled the axes 1.20 m above the model datum.
+
+| View | Lens | Left X | Right X | Closest approach to cup axis in plan |
+| --- | ---: | ---: | ---: | ---: |
+| Saved 065 | 35.68 mm | 517 | 793 | 1.130 m |
+| Far trial | 51.50 mm | 403 | 632 | 0.509 m |
+| Near trial | 30.00 mm | 421 | 641 | 1.069 m |
+
+The far trial comes closest to both guide lines. But the ray to the right lamp crosses the side of the cup. The whole segment lies between Z = 1.20 and 1.24 m, where even the inscribed radius of the stone’s outer profile exceeds 0.88 m. The near trial misses the outside of the cup by at least 10 cm in plan. These distances describe the ray to the **right** lamp.
+
+The [calculation](court-sightlines.mjs) checks all five rays of the saved camera. The [two trial poses](court-views.json) retain its shift and 4:3 frame. The calculation covers the upper cup alone. The rest of the fountain, branches, lamps and bridge still need a render check. [Try both cameras in a temporary Blender session](../../docs/BUILD.md#factory-lamps-in-065). The saved model is unchanged.
+
 ### The wall behind the gallery
 
 Through the right-hand openings of **063**, the PC view shows railings with the far wall behind them. In this model a much nearer wall fills the gaps. A [visibility test](gallery_rays.py) identifies it as the boiler wing and its lower court. It samples the middle of each frame on a 32 × 24 grid. For 063 we keep the rightmost 12 columns, where the difference is visible.
