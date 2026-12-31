@@ -38,7 +38,7 @@ The [section calculation](basin-section.mjs) uses an 80-sided bowl and a 96-side
 
 [![The rim in profile and the ripples beneath the bronze figure in the two new scene 08 views.](cup-detail.webp)](cup-detail.webp)
 
-The inspection cameras show the curved underside and the junction with the pedestal. The ripples still form very regular circles. The water mesh is a thin surface layer, so the cutaway shows an empty space beneath it.
+The inspection cameras show the curved underside and the junction with the pedestal. The ripples still form very regular circles. All 9,506 ripple vertices lie within 2 mm of the water level and at least 48 mm inside the edge of its top face. The water mesh is a thin surface layer, so the cutaway shows an empty space beneath it.
 
 [Build the trial](../../docs/BUILD.md#fountain-trial--cxii) · [Look up 062](../../docs/VIEWS.md#cam-062)
 
@@ -88,7 +88,7 @@ Through the right-hand openings of **063**, the PC view shows railings with the 
 | 065 | 416 | 16 | 0 | 26 |
 | 067 | 416 | 0 | 0 | 97 |
 
-The table counts first intersections in three groups. It agrees in CVII and in a clean rebuild of CVIII from v84.2. Glass counts as a surface. Other hits and misses are omitted.
+The table counts first intersections in three groups. It agrees in CVII, a clean rebuild of CVIII from v84.2 and the saved CXII town. Glass counts as a surface. Other hits and misses are omitted.
 
 The bridge column counts names beginning with `Passerelle`. Three more rays in 065 and seventeen in 067 hit brackets, joints or fittings whose names begin with a build number. Including those pieces would give 29 and 114. The script reports the narrower group.
 

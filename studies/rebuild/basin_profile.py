@@ -115,11 +115,19 @@ def verify(town):
         try:
             bm.from_mesh(obj.data)
             assert all(e.is_manifold and e.is_contiguous for e in bm.edges)
+            assert bm.calc_volume(signed=True)>0, obj.name
         finally:
             bm.free()
     assert len(bowl.data.vertices)==1408
     assert len(liquid.data.polygons)==380
     p = _coords(liquid)
+    # The existing ripples must still lie on the smaller surface.
+    ripple = _coords(town.objects[RINGS])
+    radii = np.linalg.norm(ripple[:,:2]-CENTER,axis=1)
+    top = p[p[:,2]>TOP-.00001]
+    inner = np.linalg.norm(top[:,:2]-CENTER,axis=1).min()*np.cos(np.pi/96)
+    assert len(radii)>0 and radii.max()<inner and abs(ripple[:,2]-TOP).max()<.002
+    print('Ripples: vertices',len(radii),'minimum radial margin (mm)',round((inner-radii.max())*1000,1))
     f = p[_faces(liquid)]
     normals = np.cross(f[:,1]-f[:,0],f[:,2]-f[:,0])
     up,down = f[:,:,2].min(1)>TOP-.00001,f[:,:,2].max(1)<LOW+.00001
