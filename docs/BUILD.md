@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Dormer ladder · CXIV
+
+Build the full town or upgrade an existing CXIII saved in scene 01. Use Blender 4.3.2 and a new output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXIV.blend --variant CXIV
+```
+
+For the incremental route use this command instead.
+
+```sh
+blender -b --disable-autoexec Valadilene-CXIII.blend --python-exit-code 1 -P studies/rebuild/dormer.py -- Valadilene-CXIV.blend
+```
+
+We reopened the incremental build and ran the bank, layout, walk, plan and street checks. [93 camera rows](../studies/rebuild/dormer-cameras.csv) include the previous 91 and two new inspection views. To [compare the two ladder states](../studies/rebuild/ESTATE.md#the-ladder-at-the-dormer), look through camera 168 in scenes 01 and 08.
+
 ## Mill approach · CXIII
 
 Use the original v84.2 download with the builder, or start with a trusted CXII file saved in scene 01. Choose **one** command and a fresh destination.

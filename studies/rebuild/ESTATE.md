@@ -1,6 +1,6 @@
 # The five paths at the fountain
 
-[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXIII](../../docs/BUILD.md#mill-approach--cxiii) · [CVIII camera positions](estate-cameras.csv)
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXIV](../../docs/BUILD.md#dormer-ladder--cxiv) · [CVIII camera positions](estate-cameras.csv)
 
 [![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
 
@@ -197,3 +197,15 @@ The town views are Blender renders. The two isolated 3D details, sections and si
 **Left · CXII, camera 065. Right · CXIII, scene 08.** Follow the two stone plinths at the entrance to the factory walk. We kept the lamps, fountain and path in place. A 26 mm lens just off the basin gives a clear view of both posts. The new view also uses darker planting and less light in the river mist. The renders use different sample counts.
 
 On an 800 × 600 frame the two posts at 1.20 m project to columns 415 and 661, compared with 517 and 793 in 065. The [Blender check](mill_perspective.py) hits the base, stem and upper ironwork of each lamp before reaching any other solid object on those six rays. The rose window is still too far left relative to the lamps. The new view is a proposal for inspection, and 065 is still available in scene 01.
+
+## The ladder at the dormer
+
+[![Camera 168 with a bare landing in scene 01, then the top rungs and two shoes against the outer board in scene 08](dormer.webp)](dormer.webp)
+
+Select **168** in both scenes. The cart in scene 01 stops below the first floor. In scene 08 the rails rise past the ivy and meet the wooden landing on the right. Both renders use the same lens. The two sample counts differ.
+
+The stored tall ladder includes its own base. Showing the entire object would double up the bottom section at the cart. We [fitted the upper two flights](dormer.py) to the existing rails and added the clamps and two steel shoes. The original collection stays in reserve.
+
+The saved [CXIV model](../../docs/BUILD.md#dormer-ladder--cxiv) passed a triangle intersection check on all 84 parts of the extension. Every one of the 20 rungs meets two rails. Four clamps meet the cart. Each shoe rests on the last plank at four sampled points and all four wheels touch the lawn. These tests check static contact. We have not modelled the deployment mechanism.
+
+In scene 08 try **Street · Dormer landing** to inspect the shoes, then **Street · Cart and garden door** to look back from the path. The doorway now appears at the right edge. The cart still faces the camera too directly compared with 184.

@@ -58,6 +58,11 @@ def check(town):
         import mill_perspective
         mill_perspective.verify(town)
         LOOKS += mill_perspective.VIEWS
+    if town.get('dormer_ladder'):
+        import dormer
+        dormer.verify(town)
+        new.remove(street.objects[dormer.NAME])
+        LOOKS += dormer.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

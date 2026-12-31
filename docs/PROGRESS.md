@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Reaching the dormer
+
+[Compare camera 168 in two scenes](../studies/rebuild/ESTATE.md#the-ladder-at-the-dormer). The garden cart and the timber platform now meet through two fitted ladder sections in scene 08.
+
 ## 31 December 2026 · The walk to the mill
 
 [See both lamp bases](../studies/rebuild/ESTATE.md#between-the-lamps) from a new position beside the fountain. We also completed a [clean CXII build](BUILD.md#fountain-trial--cxii) from the release. Its camera table matches the working copy. Its mesh inventory differs.
