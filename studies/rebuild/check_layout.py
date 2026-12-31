@@ -25,10 +25,13 @@ def check(town):
     from observations import LOOKS
     street = scenes['08']
     new = set(street.objects) - set(town.objects)
-    assert len(new) == len(LOOKS) and street.camera in new
     if town.get('street_layout','').startswith('CIII ·'):
         from bridge_grade import LOOK
         LOOKS = LOOKS[:-1]+(LOOK,)
+    if town.get('climb_study'):
+        from climb_study import VIEWS
+        LOOKS += VIEWS
+    assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
         assert view in new and view.type == 'CAMERA' and view.data.lens == lens
@@ -165,4 +168,11 @@ if __name__ == '__main__':
     roots.check()
     lamps.check()
     feet.check()
+    if bpy.context.scene.get('climb_study'):
+        import climb_study, check_climb
+        climb_study.check()
+        check_climb.walk()
+    if bpy.context.scene.get('road_flanks'):
+        import flanks
+        flanks.check(bpy.context.scene)
 

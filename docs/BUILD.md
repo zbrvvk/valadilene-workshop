@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Church climb · CVI
+
+Use the [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. From the repository root, allow about 3 GB of spare disk space and choose an unused destination.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CVI.blend --variant CVI
+```
+
+This runs the CIV steps below, then fits [the climb](../studies/rebuild/CLIMB.md) and checks the saved town. Use `--variant CV` to stop before the roadside finish. The command without a variant still builds CII. If you already have a checked CIV, start with scene 01 active and use a fresh output file.
+
+```sh
+blender -b --disable-autoexec Valadilene-CIV.blend --python-exit-code 1 -P studies/rebuild/climb_trial.py -- Valadilene-CV.blend
+blender -b --disable-autoexec Valadilene-CV.blend --python-exit-code 1 -P studies/rebuild/flanks.py -- Valadilene-CVI.blend
+blender -b --disable-autoexec Valadilene-CVI.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
+```
+
 ## Current town · CIV
 
 Use Blender 4.3.2 and Python 3.11 or later. Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to the repository root. Choose a fresh destination and allow about 2 GB of additional space.

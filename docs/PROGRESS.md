@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · Beyond the street bridge
+
+[Follow the bend up to the church](../studies/rebuild/CLIMB.md) in CV and CVI. We aligned the stones along both edges of the climb and moved the first pair of lamps outwards. The original 179 camera remains in scene 04 alongside the new lower view. The return view towards the bridge showed unfinished rock faces at the bend. CVI carries the bank materials across them. [Build from v84.2](BUILD.md#church-climb--cvi).
+
 ## 31 December 2026 · Rebuilding CIV from the release
 
 We verified the v84.2 checksum and rebuilt the street, bridge and bank from the GitHub release data. The public copy uses its original upper rock surface. Its [seven route lines](../studies/rebuild/WALKS.md) generated an identical SVG on the same plan. All three rail traces gave the same errors in both copies. Both [street views](../studies/rebuild/ARCH.md#civ--upstream-bank) were rendered from the workshop copy. Use [the CIV build command](BUILD.md#current-town--civ) to reproduce the public version.

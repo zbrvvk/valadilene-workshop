@@ -4,6 +4,12 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## CVI · From the street bridge to the church
+
+Start at the hotel in scene 08. Select **Street · Hotel corner** to look across the open bridge. At the foot of the hill, **Street · Back to the street bridge** looks the other way. In scene 04, **179 study · Church climb** looks uphill. Return to scene 08 for **Street · Church gate from the crest**. Numbered views 060 and 075 in scene 01 show the gate and steps.
+
+[See the climb and check the stone edges](CLIMB.md) · [Build CVI](../../docs/BUILD.md#church-climb--cvi)
+
 ## CIV · Along the water
 
 [Build CIV directly from v84.2](../../docs/BUILD.md#current-town--civ) · [See the street bridge from both banks](ARCH.md#civ--upstream-bank)

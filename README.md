@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Seven walks from the hotel](studies/rebuild/WALKS.md) · [Town plan](studies/rebuild/overview.webp) · [Build CIV in Blender](docs/BUILD.md#current-town--civ) · [Recent work](docs/PROGRESS.md)
+[Seven walks from the hotel](studies/rebuild/WALKS.md) · [Town plan](studies/rebuild/overview.webp) · [Build CVI in Blender](docs/BUILD.md#church-climb--cvi) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -14,7 +14,7 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [![The hotel and bakery face the estate across Grand-Rue. The factory gate opens onto the fountain.](studies/rebuild/road.webp)](studies/rebuild/overview.webp)
 
-Walk towards the church, from left to right on the [full town plan](studies/rebuild/overview.webp). The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/avenue.webp).
+Walk towards the church, from left to right on the [full town plan](studies/rebuild/overview.webp). The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/CLIMB.md).
 
 [![The view through the open gate and the same fountain seen from above](studies/rebuild/entry.webp)](studies/rebuild/README.md#inside-the-gate)
 

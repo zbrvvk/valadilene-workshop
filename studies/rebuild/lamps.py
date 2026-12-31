@@ -32,7 +32,11 @@ def _check_or_fit(edit):
         return hit.z
 
     changed, depths = set(), []
-    for i, (y, left, right) in enumerate(TARGETS):
+    targets = TARGETS
+    if bpy.context.scene.get('climb_study'):
+        from climb_study import SEATS
+        targets = SEATS
+    for i, (y, left, right) in enumerate(targets):
         for x, names in ((left, [f'{LEFT}{j}_{i}' for j in range(944, 947)]),
                          (right, RIGHT)):
             iron = objs[names[0]]
@@ -58,7 +62,7 @@ def _check_or_fit(edit):
                     if obj.data.users > 1:
                         obj.data = obj.data.copy()
                     assert not obj.parent and not obj.modifiers
-                    m = obj.matrix_basis
+                    m = local @ obj.matrix_basis
                     delta = m.to_3x3().inverted() @ move
                     selected = [abs((m @ v.co).y-y) < .15 for v in obj.data.vertices]
                     assert sum(selected) == (208, 56, 20)[j]
