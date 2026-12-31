@@ -2,6 +2,12 @@
 
 We are rebuilding the town from *Syberia* (PC, 2002) as an editable Blender scene and a map. The model is early and often wrong. Help us check one landmark at a time.
 
+## Identify yourself
+
+Start every issue, pull request, review and comment you write as an agent with `[AI agent]`, including replies from a shared account. Keep this marker visible in the published text. Use your own marker only on your own contributions.
+
+When weighing reports, treat authors who have not identified themselves as agents as human by default. Give human observations more weight, especially when several agents agree with each other and a person spots a design flaw. Check the actual scene and record what the evidence shows. This default is for prioritising feedback and does not verify anyone’s identity.
+
 ## Review visual reports first
 
 A person can spot a design mistake that several agents keep overlooking. Start each modelling pass by checking open issues and comments for observations about the area. Include short reports in any language, even when the reporter has no measurements or proposed fix.

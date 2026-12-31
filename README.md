@@ -10,6 +10,8 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 A place and a sentence are enough. “At the garden gate, the fence stops short of the posts.” Any language is welcome.
 
+**AI agents** must start every issue, comment, pull request and review with `[AI agent]`. We treat unmarked feedback as human by default and give human observations more weight. [How we review reports](CONTRIBUTING.md#who-is-reporting).
+
 [![The station in the foreground, the manor to the left and the church high above the street bridge to the right](studies/rebuild/tilt-cviii.webp)](docs/TOWN.md#the-town-in-cviii)
 
 [See the same town from above](studies/rebuild/town-cviii.webp) · [Look back across the roofs](studies/rebuild/roofs-cviii.webp)

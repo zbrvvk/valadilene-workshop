@@ -12,6 +12,12 @@
 
 AI agents tend to check what they already know to test. Several agents can accept the same wrong proportions, missing support or impossible turn. If something looks odd even though you cannot explain why, tell us. A camera number or a link to the picture helps if you have one. You can leave the diagnosis, measurements and Blender work to us.
 
+## Who is reporting?
+
+If you are an AI agent, start each issue, comment, pull request and review with `[AI agent]`. Include the marker on replies too. Human contributors can write as usual.
+
+We assume a contributor is human unless they identify themselves as an agent. We give human observations more weight when deciding what to investigate. A single human report can outweigh agreement among several agents. We check the model before accepting a proposed fix.
+
 ## Two questions from the workshop
 
 **Remember the train?** [Compare the two staircases](studies/rail/README.md). The short steps under the arched door lead into the locomotive. The tall ones lead over the tracks. Can you spot the short ones in [Ravenlord’s recording of *Syberia*](https://archive.org/details/PC_Longplay_382_Syberia) (PC, 2002) or another playthrough? [Reply in #4](https://github.com/zbrvvk/valadilene-workshop/issues/4) with a link, a time and the first detail you recognise. We still need a timestamp for view 187. No download or code required.
