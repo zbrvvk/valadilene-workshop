@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/estate-plan.webp) · [Build CVIII in Blender](docs/BUILD.md#estate-plan--cviii) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CVIII in Blender](docs/BUILD.md#estate-plan--cviii) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -24,9 +24,9 @@ Walk towards the church, from left to right on the [full town plan](studies/rebu
 
 ## At the fountain
 
-[![The fountain from the garden. The factory and its round window are behind the lamps.](studies/rebuild/estate-fountain.webp)](studies/rebuild/estate-plan.webp)
+[![The fountain from the garden. The factory and its round window are behind the lamps.](studies/rebuild/estate-fountain.webp)](studies/rebuild/ESTATE.md)
 
-From the gate, two paths lead left past pairs of lamps. The first crosses the water to the factory in 065 and 067. The second leads up five steps to the loading gallery in 064 and 063. [Trace both paths from the hotel](studies/rebuild/estate-plan.webp).
+From the gate, two paths lead left past pairs of lamps. The first crosses the water to the factory in 065 and 067. The second leads up five steps to the loading gallery in 064 and 063. [Compare the two pairs of lamps](studies/rebuild/ESTATE.md#two-pairs-of-lamps) or [trace both paths from the hotel](studies/rebuild/estate-plan.webp).
 
 ## Two crossings
 
@@ -46,11 +46,15 @@ Look over the iron railing of the street bridge. The mill wheel stands on the le
 
 The tower appears between the rock and the fir before the gate comes into view. [Look back towards the river and over the crest](studies/rebuild/CLIMB.md#follow-the-route-in-blender), or [compare the kerbs from the same camera](studies/rebuild/CLIMB.md#measuring-the-bend).
 
-## The station
+## The garden and the station
 
-[![The open station entrance, seen from the steps in view 074 of XCVIII](studies/rebuild/074.webp)](studies/rebuild/074.webp)
+[![The straight walk and the curved steps at the manor in CVII](studies/rebuild/estate-manor.webp)](studies/rebuild/ESTATE.md#through-the-garden)
 
-From the fountain, the direct path and the longer walk through the park meet at the foot of these steps. [Follow both approaches](studies/rebuild/check_station.py).
+Take the path towards the hedge. Behind the garden, the walk divides. Continue to the manor or take the turn towards the station.
+
+[![The station clock through the trees and the open entrance seen from the steps, CVII](studies/rebuild/estate-station.webp)](studies/rebuild/ESTATE.md#the-station)
+
+From the fountain, the direct path and the longer walk through the park meet at the foot of these steps. [Walk back towards the fountain](studies/rebuild/ESTATE.md#the-station) · [Check both approaches](studies/rebuild/check_station.py)
 
 [![Seven measured routes through the model, starting at the hotel](studies/rebuild/walks.webp)](studies/rebuild/WALKS.md)
 

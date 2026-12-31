@@ -10,7 +10,7 @@
 
 Compare [the town from above](town-cviii.webp) and [the view across the roofs](roofs-cviii.webp). The [estate plan](estate-plan.webp) shows how to reach the loading gallery from the fountain and where the two station walks rejoin. Use the [camera table](estate-cameras.csv) to find the scene for each viewpoint.
 
-[Build CVIII](../../docs/BUILD.md#estate-plan--cviii) · [Render the maps](../../docs/BUILD.md#render-the-maps)
+[Walk through the estate](ESTATE.md) · [Build CVIII](../../docs/BUILD.md#estate-plan--cviii) · [Render the maps](../../docs/BUILD.md#render-the-maps)
 
 ## CVI · From the street bridge to the church
 

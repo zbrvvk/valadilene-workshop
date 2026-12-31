@@ -16,7 +16,7 @@ Move straight down the page to compare the river, the two crossings and the chur
 
 From the gate, look past the fountain. The steps in **064** lead to the **063** loading gallery in the lower right of the courtyard. For the factory follow the blue line from **065** to the covered bridge at **067**. The two station routes meet below the steps in **074**. The plan shows distances along the model paths. The position of the hedge maze relative to the manor and the turn beyond the street bridge are provisional.
 
-[82 camera positions](../studies/rebuild/estate-cameras.csv) · [Build CVIII](BUILD.md#estate-plan--cviii) · [Render matching maps](BUILD.md#render-the-maps)
+[Estate gallery](../studies/rebuild/ESTATE.md) · [82 camera positions](../studies/rebuild/estate-cameras.csv) · [Build CVIII](BUILD.md#estate-plan--cviii) · [Render matching maps](BUILD.md#render-the-maps)
 
 ## Grand-Rue, the estate and the church in CII
 

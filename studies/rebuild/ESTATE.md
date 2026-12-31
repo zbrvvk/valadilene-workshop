@@ -1,0 +1,92 @@
+# The five paths at the fountain
+
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CVIII](../../docs/BUILD.md#estate-plan--cviii) · [Camera positions](estate-cameras.csv)
+
+[![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
+
+The fountain sits between the Voralberg gate and four paths. Stand on the garden path and look back. The mill wheel appears to the left of the statue. The factory rose window is on its right. Turn around and the path runs straight towards a gap in the hedge.
+
+## From the hotel
+
+[![Five walks from the hotel and thirteen camera positions in the estate, marked on the Blender plan](estate-plan.webp)](estate-plan.webp)
+
+The circles locate the cameras. Each arrow follows the centre of a shifted Blender frame, projected onto the ground. Numbers refer to the [camera index](../../docs/VIEWS.md). On shared stretches one line covers several routes. All five start at the hotel and pass through the same gate.
+
+| Destination | Distance on the plan | Look for |
+| --- | ---: | --- |
+| Loading gallery | 72.2 m | The turn onto the raised platform |
+| Factory | 92.9 m | The arched sign at the covered bridge |
+| Station | 104.5 m | The short diagonal past the trees |
+| Station via park | 125.1 m | The turn off the manor walk |
+| Manor court | 129.4 m | The long path between the low kerbs |
+
+These are horizontal lengths in the Blender model. The gate location, the relation between the hedge maze and the manor grounds, and the distance across the park are still estimates.
+
+## Two pairs of lamps
+
+**064 → 063.** The path past the bench ends at a short flight of steps. From the side, the platform has slender posts, hanging lamps and a loading mechanism under the curved roof.
+
+[![The steps seen from the fountain in 064 and the side of the loading platform in 063](estate-gallery.webp)](estate-gallery.webp)
+
+**065 → 067.** The factory approach leads over water. Look for the wheel, the iron lettering and the round window high on the brick wall. They distinguish this crossing from the loading platform.
+
+[![The mill seen through the lamps in 065 and from the entrance to the covered bridge in 067](estate-bridge.webp)](estate-bridge.webp)
+
+The new [walk check](check_walk.py) follows nine lines across a 64 cm strip. All nine cross five risers. The 3,996 vertical samples reach the gallery floor about 72 cm above the model datum. Vertical sampling can miss a thin upright surface between samples.
+
+### The wall behind the gallery
+
+Through the right-hand openings of **063**, the PC view shows railings with the far wall behind them. In this model a much nearer wall fills the gaps. A [visibility test](gallery_rays.py) identifies it as the boiler wing and its lower court. It samples the middle of each frame on a 32 × 24 grid. For 063 we keep the rightmost 12 columns, where the difference is visible.
+
+| Camera | Rays | Boiler wing and court | Gallery roof and supports | Bridge group |
+| --- | ---: | ---: | ---: | ---: |
+| 063 | 156 | 105 | 45 | 0 |
+| 064 | 416 | 95 | 41 | 0 |
+| 065 | 416 | 16 | 0 | 29 |
+| 067 | 416 | 0 | 0 | 114 |
+
+These are first intersections with selected mesh groups in CVII. The counts omit other objects, and glass counts as a surface. The boiler wing also appears in the view down the path. We left it in place pending a second constraint on its depth.
+
+Run the test on the saved model with scene 01 active.
+
+```sh
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/gallery_rays.py
+```
+
+## Through the garden
+
+[![The gap in the hedge in 070 and the side garden in 183](estate-hedge.webp)](estate-hedge.webp)
+
+The niche at the end of **070** makes it easy to find the axis of the little hedge walk. **183** shows the side wall of the manor. The iron leaves in 070 extend farther out of the hedge than expected. The camera cut leaves a gap between the two locations. The connecting lane on the map is a proposal. The side wall and lawn in 183 are still too bright.
+
+[![The central window of the manor in 068 and the curved parapet in 069](estate-manor.webp)](estate-manor.webp)
+
+Approach the house in **068**, then look at the same door in **069**. We reduced the local mist to see the edges of the porch. The density is a lighting choice. The door, lamps and steps stayed in place.
+
+## The station
+
+[![The clock above the station roof in 072 and the entrance between two lights in 074](estate-station.webp)](estate-station.webp)
+
+The clock sits to the right of the tree in **072**. The extra path crossing the bottom of our frame is still unexplained. It is part of the model’s approach through the park. In **074** the station sign appears too bright and the ironwork casts less of a shadow across the platform.
+
+[![The new view towards the station and the return view from the edge of the platform approach](estate-return.webp)](estate-return.webp)
+
+For the return walk, open scene **08**. **Street · From the park** faces the station. **Street · Station to the fountain** looks the other way. These are extra workshop cameras. Both paths use the same steps and the same 1.20 m opening into the station.
+
+## Check a camera
+
+Open the [camera table](estate-cameras.csv) for positions and directions. Use scene 08 for 186 and scene 01 for the other numbered pictures here. The links below lead to the PC recording index. A matching timestamp identifies a shot. It cannot establish the distance across a cut.
+
+| Section | Numbered views |
+| --- | --- |
+| Gate and fountain | [186](../../docs/VIEWS.md#cam-186) · [062](../../docs/VIEWS.md#cam-062) |
+| Loading gallery | [064](../../docs/VIEWS.md#cam-064) · [063](../../docs/VIEWS.md#cam-063) |
+| Factory bridge | [065](../../docs/VIEWS.md#cam-065) · [067](../../docs/VIEWS.md#cam-067) |
+| Garden and manor | [070](../../docs/VIEWS.md#cam-070) · [068](../../docs/VIEWS.md#cam-068) · [069](../../docs/VIEWS.md#cam-069) · [183](../../docs/VIEWS.md#cam-183) · [184](../../docs/VIEWS.md#cam-184) |
+| Station | [072](../../docs/VIEWS.md#cam-072) · [074](../../docs/VIEWS.md#cam-074) |
+
+For 067 the older index gives a nearby passage. The [mill study](README.md#cii--the-mill-wing) also checks the sign against the earlier view at 32:15.
+
+All the stills on this page are Blender renders. The numbered views retain their original shifts, clipping and 4:3 frame. They were rendered in CVII with Cycles. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
+
+[The street bridge and the church](CLIMB.md) · [Full plan and aligned view](../../docs/TOWN.md#the-town-in-cviii) · [Build and verify](../../docs/BUILD.md#estate-plan--cviii)

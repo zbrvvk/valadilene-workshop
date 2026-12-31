@@ -6,6 +6,8 @@
 
 The lamp pair in 064 frames the loading gallery in 063. The covered bridge is on the other path, visible in 065 and 067. We corrected the directions on the home page. The new [estate map](../studies/rebuild/estate-plan.webp) traces the loading path separately. Nine lines cross all five steps to the landing. The largest rise between consecutive samples is 15.1 cm.
 
+[Compare the two approaches in Blender](../studies/rebuild/ESTATE.md#two-pairs-of-lamps). In 063 the boiler wing blocks part of the background behind the loading gallery. We kept the wing in place because it also appears in 064.
+
 The first plan render revealed four white patches around the maze and west bank. Two meshes beside the manor had the same default display colour. [CVIII](BUILD.md#estate-plan--cviii) gives those six objects the Workbench colours of their neighbours. The street materials and the numbered views stay the same. The tilted overview keeps the horizontal scale and bearing of the town plan.
 
 ## 31 December 2026 · Through the garden to the station
