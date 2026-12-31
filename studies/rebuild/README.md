@@ -1,8 +1,16 @@
 # From Grand-Rue to the churchyard
 
-[Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Full town plan](overview.webp) · [Earlier map](../../docs/TOWN.md#earlier-model-layout)
+[Workshop](../../README.md) · [Why the street changed sides](../gate/README.md) · [Full town plan](town-cviii.webp) · [Earlier map](../../docs/TOWN.md#earlier-model-layout)
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
+
+## CVIII · The estate paths
+
+[![The manor, station, factory and church in the same order as on the town plan](tilt-cviii.webp)](town-cviii.webp)
+
+Compare [the town from above](town-cviii.webp) and [the view across the roofs](roofs-cviii.webp). The [estate plan](estate-plan.webp) shows how to reach the loading gallery from the fountain and where the two station walks rejoin. Use the [camera table](estate-cameras.csv) to find the scene for each viewpoint.
+
+[Build CVIII](../../docs/BUILD.md#estate-plan--cviii) · [Render the maps](../../docs/BUILD.md#render-the-maps)
 
 ## CVI · From the street bridge to the church
 

@@ -35,6 +35,9 @@ def check(town):
         import estate
         LOOKS += estate.VIEWS
         estate.check(town)
+    if town.get('estate_overviews'):
+        import estate_finish
+        estate_finish.verify(town)
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

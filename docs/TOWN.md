@@ -4,6 +4,20 @@
 
 [Walks from the hotel](../studies/rebuild/WALKS.md) traces both station approaches, both bridges, the church steps and the way to the crypt.
 
+## The town in CVIII
+
+[![Looking from the station towards Grand-Rue, with the manor on the left and the church on the right](../studies/rebuild/tilt-cviii.webp)](../studies/rebuild/tilt-cviii.webp)
+
+[![The same town from above, with fourteen named landmarks](../studies/rebuild/town-cviii.webp)](../studies/rebuild/town-cviii.webp)
+
+Move straight down the page to compare the river, the two crossings and the church. The plan and the tilted view have the same horizontal scale. Both use the same 4,511 objects. The tilt is a separate render of scene 05. The original [scene 06](../studies/rebuild/roofs-cviii.webp) looks across the estate from the other side.
+
+[![Routes through the courtyard to the station, manor, loading gallery and factory](../studies/rebuild/estate-plan.webp)](../studies/rebuild/estate-plan.webp)
+
+From the gate, look past the fountain. The steps in **064** lead to the **063** loading gallery in the lower right of the courtyard. For the factory follow the blue line from **065** to the covered bridge at **067**. The two station routes meet below the steps in **074**. The plan shows distances along the model paths. The position of the hedge maze relative to the manor and the turn beyond the street bridge are provisional.
+
+[82 camera positions](../studies/rebuild/estate-cameras.csv) · [Build CVIII](BUILD.md#estate-plan--cviii) · [Render matching maps](BUILD.md#render-the-maps)
+
 ## Grand-Rue, the estate and the church in CII
 
 [![Plan of Grand-Rue, the estate, the two bridges, station and churchyard](../studies/rebuild/overview.webp)](../studies/rebuild/overview.webp)

@@ -2,9 +2,13 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Seven walks from the hotel](studies/rebuild/WALKS.md) · [Town plan](studies/rebuild/overview.webp) · [Build CVI in Blender](docs/BUILD.md#church-climb--cvi) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/estate-plan.webp) · [Build CVIII in Blender](docs/BUILD.md#estate-plan--cviii) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
+
+[![The station in the foreground, the manor to the left and the church high above the street bridge to the right](studies/rebuild/tilt-cviii.webp)](docs/TOWN.md#the-town-in-cviii)
+
+[See the same town from above](studies/rebuild/town-cviii.webp) · [Look back across the roofs](studies/rebuild/roofs-cviii.webp)
 
 ## Grand-Rue
 
@@ -12,13 +16,17 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [Stand here in Blender](docs/TOWN.md#camera-positions-in-cii) · [Compare the hotel wing and striped wall at 17:33](https://archive.org/details/PC_Longplay_382_Syberia?t=1053)
 
-[![The hotel and bakery face the estate across Grand-Rue. The factory gate opens onto the fountain.](studies/rebuild/road.webp)](studies/rebuild/overview.webp)
+[![The hotel and bakery face the estate across Grand-Rue. The factory gate opens onto the fountain.](studies/rebuild/road.webp)](studies/rebuild/town-cviii.webp)
 
-Walk towards the church, from left to right on the [full town plan](studies/rebuild/overview.webp). The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/CLIMB.md).
+Walk towards the church, from left to right on the [full town plan](studies/rebuild/town-cviii.webp). The notary, bakery and hotel are on your left. The Voralberg gate is on your right. Through the gate, a straight path leads to the fountain. Stay on the street to cross the bridge and [climb to the church](studies/rebuild/CLIMB.md).
 
 [![The view through the open gate and the same fountain seen from above](studies/rebuild/entry.webp)](studies/rebuild/README.md#inside-the-gate)
 
-Take [the path between the two lamps](studies/rebuild/064.webp) on the left of the fountain. The covered bridge leads to the works.
+## At the fountain
+
+[![The fountain from the garden. The factory and its round window are behind the lamps.](studies/rebuild/estate-fountain.webp)](studies/rebuild/estate-plan.webp)
+
+From the gate, two paths lead left past pairs of lamps. The first crosses the water to the factory in 065 and 067. The second leads up five steps to the loading gallery in 064 and 063. [Trace both paths from the hotel](studies/rebuild/estate-plan.webp).
 
 ## Two crossings
 

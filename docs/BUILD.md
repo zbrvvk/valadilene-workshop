@@ -2,6 +2,35 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Estate plan · CVIII
+
+Build with Blender 4.3.2 and Python 3.11 or later. Run from the repository root, starting with an unedited [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend). Use an empty destination and allow about 4 GB of free space.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CVIII.blend --variant CVIII
+```
+
+If you already have [CVII](#estate-walks--cvii) in scene 01, you can apply the map colours directly. For either method the second command checks the saved town. It includes the new branch to the loading gallery.
+
+```sh
+blender -b --disable-autoexec Valadilene-CVII.blend --python-exit-code 1 -P studies/rebuild/estate_finish.py -- Valadilene-CVIII.blend
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
+```
+
+### Render the maps
+
+Use a fresh output directory with no existing files of these names. Each Blender command exits without saving the open scene. The [camera table](../studies/rebuild/estate-cameras.csv) is identical for CVII and CVIII.
+
+```sh
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/town_plate.py -- 05 plan.png
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/town_plate.py -- tilt aligned.png
+blender -b --disable-autoexec Valadilene-CVIII.blend --python-exit-code 1 -P studies/rebuild/town_plate.py -- 06 rooftops.png
+python3 studies/rebuild/plan.py plan.png town.svg
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P studies/rebuild/estate_map.py -- Valadilene-CVIII.blend plan.png studies/rebuild/estate-cameras.csv estate.svg
+```
+
+Both SVGs include the full PNG. Use a browser that accepts large embedded images. In the tilted view, compare the horizontal positions against the labelled town plan. The script checks all 14 columns twice, at ground level and 15 m higher. Camera 06 instead looks back across the roofs from the street side.
+
 ## Estate walks · CVII
 
 Use Blender 4.3.2 and Python 3.11 or later. Download the [v84.2 release file](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) and allow 4 GB of spare space. Run from the repository root with an unused output path.
