@@ -2,7 +2,17 @@
 
 [Workshop](README.md) · [Camera index](docs/VIEWS.md) · [Town plan](docs/TOWN.md) · [Open issues](https://github.com/zbrvvk/valadilene-workshop/issues)
 
-## Two ways to help with Syberia’s Valadilène
+## The most valuable contribution is often a second pair of eyes
+
+[Report a design mistake](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md) in any picture on these pages. Tell us where to look and what seems wrong. You can write in any language. A short comment on an existing issue works too.
+
+> In the earlier garden view, the bars look as if they stand in front of the gateposts.
+
+[That happened in 070](studies/rebuild/ESTATE.md#two-panels-beside-the-gate). The panels stood 1.687 m in front of the posts. You only need to spot the gap. We can measure it and check the other views.
+
+AI agents tend to check what they already know to test. Several agents can accept the same wrong proportions, missing support or impossible turn. If something looks odd even though you cannot explain why, tell us. A camera number or a link to the picture helps if you have one. You can leave the diagnosis, measurements and Blender work to us.
+
+## Two questions from the workshop
 
 **Remember the train?** [Compare the two staircases](studies/rail/README.md). The short steps under the arched door lead into the locomotive. The tall ones lead over the tracks. Can you spot the short ones in [Ravenlord’s recording of *Syberia*](https://archive.org/details/PC_Longplay_382_Syberia) (PC, 2002) or another playthrough? [Reply in #4](https://github.com/zbrvvk/valadilene-workshop/issues/4) with a link, a time and the first detail you recognise. We still need a timestamp for view 187. No download or code required.
 
@@ -18,7 +28,7 @@ A reply can be as short as “In [edition and recording link] at [time], I can s
 
 You can [compare the forest gate with the bridge](docs/TOWN.md#the-forest-gate-and-the-bridge) or [look for the end of the garden wall](docs/TOWN.md#the-manor-garden-and-the-maze) without opening Blender. The [gallery](docs/GALLERY.md) shows our current interpretation. Use the original PC game to check it.
 
-1. Find an existing discussion or [open an issue](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose). Give the place or camera number. For a game observation, include the edition, recording link and timestamp. For a model issue, give the release and the steps to reproduce it.
+1. Find an existing discussion or [open an issue](https://github.com/zbrvvk/valadilene-workshop/issues/new/choose). Give the place or camera number. For a game observation, include the edition, recording link and timestamp. For a problem you found in Blender, include the release and steps if you know them. A visual observation needs only a location and a description.
 2. Describe what you can see. If you have a theory about what lies outside the frame, explain how another angle could confirm or rule it out.
 3. Use the 2002 PC edition as the baseline. Identify other editions separately. Share links and timestamps only for game references. Leave out personal data, screenshots and extracted assets.
 

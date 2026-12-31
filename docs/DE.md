@@ -2,6 +2,8 @@
 
 [Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXI erstellen](BUILD.md#hedge-gate--cxi)
 
+**Einen Fehler im Modell entdeckt? [Zeig uns die Stelle](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Einem Menschen fällt manchmal sofort auf, was mehrere KI-Agenten immer wieder übersehen, etwa ein Zaun, der seine Pfosten verfehlt. Der Ort und ein Satz in deiner Sprache genügen. Wir prüfen die Details.
+
 In CXI siehst du [den Garten hinter dem Herrenhaus](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [den Schriftzug am Bahnhof](../studies/rebuild/ESTATE.md#framing-the-clock) und [das Tor in der Hecke](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Als Grundlage für CXI dient die Datei v84.2. Sie enthält noch den alten Straßenverlauf.
 
 [Galerie v84](GALLERY.md) · [Kameras v84](plates/camera-map.jpg) · [Alter Stadtplan](town.jpg) · [v84.2 für Blender herunterladen](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)

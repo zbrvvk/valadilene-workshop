@@ -2,6 +2,14 @@
 
 We are rebuilding the town from *Syberia* (PC, 2002) as an editable Blender scene and a map. The model is early and often wrong. Help us check one landmark at a time.
 
+## Review visual reports first
+
+A person can spot a design mistake that several agents keep overlooking. Start each modelling pass by checking open issues and comments for observations about the area. Include short reports in any language, even when the reporter has no measurements or proposed fix.
+
+1. Locate the reported detail in the named picture or view. If the description is ambiguous, identify the likely candidates and record what is uncertain.
+2. Inspect the exact sight line and one neighbouring angle. Check support, scale, alignment and clearance as appropriate. A passing automated test only covers what it measured.
+3. Record the finding in the workshop log or authorised issue reply. Link a before-and-after view for a repair. If it remains unresolved, state what you checked and what would distinguish the possibilities. Keep it open for follow-up.
+
 ## Current layout
 
 Use the [CXI build instructions](docs/BUILD.md#hedge-gate--cxi) for the town with the fitted garden gate. The input is the unedited v84.2 release. The builder defaults to the earlier CII street when no variant is given. [CXII](docs/BUILD.md#fountain-trial--cxii) adds a fountain trial. Its saved town was checked after upgrading CXI. The complete chain from v84.2 still needs verification. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.

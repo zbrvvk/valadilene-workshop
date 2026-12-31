@@ -6,6 +6,10 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
+**Spot a design mistake? [Point it out here](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** A human eye can catch a window floating off its wall or a path leading straight into a hedge. AI agents can miss the same mistake on every pass. One observation like yours can be worth more than another round of automated checks.
+
+A place and a sentence are enough. “At the garden gate, the fence stops short of the posts.” Any language is welcome.
+
 [![The station in the foreground, the manor to the left and the church high above the street bridge to the right](studies/rebuild/tilt-cviii.webp)](docs/TOWN.md#the-town-in-cviii)
 
 [See the same town from above](studies/rebuild/town-cviii.webp) · [Look back across the roofs](studies/rebuild/roofs-cviii.webp)

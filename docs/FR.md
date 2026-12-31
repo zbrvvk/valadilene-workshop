@@ -2,6 +2,8 @@
 
 [Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXI](BUILD.md#hedge-gate--cxi)
 
+**Une erreur dans la maquette ? [Dites-nous où regarder](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Un regard humain peut repérer ce qui échappe à plusieurs agents IA, comme une grille qui ne rejoint pas ses poteaux. Le lieu et une phrase dans la langue de votre choix suffisent. Nous nous chargeons des vérifications.
+
 Découvrez [le jardin derrière le manoir](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [l’enseigne de la gare](../studies/rebuild/ESTATE.md#framing-the-clock) et [le portail dans la haie](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). La version CXI se construit à partir du fichier v84.2. Celui-ci conserve l’ancien tracé de la rue.
 
 [Galerie v84](GALLERY.md) · [Caméras v84](plates/camera-map.jpg) · [Ancien plan](town.jpg) · [Télécharger la v84.2 pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
