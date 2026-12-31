@@ -44,6 +44,8 @@ blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studi
 
 In scene 01, compare 070 and 184. In scene 08, use **Street · Hedge opening** and **Street · Inside the hedge** to inspect the ironwork from both directions. The additional ivy mesh is linked to the same scenes as the source leaves.
 
+The [gate drawing](../studies/rebuild/gate-fit.svg) shows the front and plan at the same scale. Run `node studies/rebuild/gate-fit.mjs` to compare the SVG with the dimensions in the drawing script. The Blender check above uses the saved mesh, including the open leaves.
+
 ## Station entrance · CX
 
 Start with the [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. As with CIX, run from the repository root with a new output path.

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1100" width="1280" height="1100" role="img" aria-labelledby="title desc">
+<title id="title">Fixed panels at the garden gate in 070</title>
+<desc id="desc">The front elevation shows two panels with twelve bars each. The plan shows the old fence line in rust and the corrected line through the posts in dark green. Both views use the same scale.</desc>
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+    <rect width="10" height="10" fill="#e1ebe0"/>
+    <path d="M0 0V10" stroke="#a7c4b6" stroke-width="1.5"/>
+  </pattern>
+</defs>
+<rect width="1280" height="1100" fill="#f7f3e9"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#163539">
+  <text x="68" y="49" font-size="16" letter-spacing="2.6">VALADILÈNE   /   GARDEN GATE   ·   070</text>
+  <text x="68" y="110" font-size="46" font-family="Georgia,serif">The two panels in the hedge</text>
+  <text x="1212" y="50" font-size="18" text-anchor="end">CXI   /   Ironwork</text>
+  <path d="M68 137H1212" stroke="#b2ae9f"/>
+  <text x="68" y="174" font-size="18" font-weight="bold">01   /   From the path</text>
+  <text x="1212" y="174" font-size="17" text-anchor="end">24 finials   ·   6 rails</text>
+  <path d="M105 559H1175" stroke="#687d75" stroke-width="3"/>
+  <rect x="521" y="258" width="238" height="297.5" fill="url(#hatch)" stroke="#406c62" stroke-width="2" stroke-dasharray="7 4"/>
+  <path d="M478.02 538.42L137.4 538.42" stroke="#173c40" stroke-width="9.24"/>
+<path d="M478.02 317.5L137.4 317.5" stroke="#173c40" stroke-width="9.24"/>
+<path d="M478.02 248.06L137.4 248.06" stroke="#173c40" stroke-width="9.24"/>
+<path d="M459.4 559L459.4 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M430.64 559L430.64 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M401.87 559L401.87 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M373.11 559L373.11 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M344.35 559L344.35 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M315.58 559L315.58 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M286.82 559L286.82 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M258.05 559L258.05 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M229.29 559L229.29 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M200.53 559L200.53 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M171.76 559L171.76 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M143 559L143 221.46" stroke="#173c40" stroke-width="5.32"/>
+<circle cx="459.4" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="430.64" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="401.87" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="373.11" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="344.35" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="315.58" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="286.82" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="258.05" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="229.29" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="200.53" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="171.76" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="143" cy="217.82" r="5.46" fill="#997340"/>
+<path d="M487.12 559L487.12 181" stroke="#173c40" stroke-width="33.6"/>
+<path d="M487.12 559L487.12 545" stroke="#173c40" stroke-width="63.56"/>
+<path d="M487.12 542.9L487.12 181" stroke="#c4cfc4" stroke-width="1.2"/>
+<path d="M801.98 538.42L1142.6 538.42" stroke="#173c40" stroke-width="9.24"/>
+<path d="M801.98 317.5L1142.6 317.5" stroke="#173c40" stroke-width="9.24"/>
+<path d="M801.98 248.06L1142.6 248.06" stroke="#173c40" stroke-width="9.24"/>
+<path d="M820.6 559L820.6 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M849.36 559L849.36 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M878.13 559L878.13 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M906.89 559L906.89 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M935.65 559L935.65 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M964.42 559L964.42 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M993.18 559L993.18 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M1021.95 559L1021.95 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M1050.71 559L1050.71 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M1079.47 559L1079.47 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M1108.24 559L1108.24 221.46" stroke="#173c40" stroke-width="5.32"/>
+<path d="M1137 559L1137 221.46" stroke="#173c40" stroke-width="5.32"/>
+<circle cx="820.6" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="849.36" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="878.13" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="906.89" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="935.65" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="964.42" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="993.18" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="1021.95" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="1050.71" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="1079.47" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="1108.24" cy="217.82" r="5.46" fill="#997340"/>
+<circle cx="1137" cy="217.82" r="5.46" fill="#997340"/>
+<path d="M792.88 559L792.88 181" stroke="#173c40" stroke-width="33.6"/>
+<path d="M792.88 559L792.88 545" stroke="#173c40" stroke-width="63.56"/>
+<path d="M792.88 542.9L792.88 181" stroke="#c4cfc4" stroke-width="1.2"/>
+  <g text-anchor="middle" font-size="19">
+    <rect x="541" y="366" width="198" height="76" rx="4" fill="#f7f3e9"/>
+    <text x="640" y="396" font-weight="bold">Clear of iron</text>
+    <text x="640" y="424">to Z = 2.15 m</text>
+    <path d="M521 563V604M759 563V604M521 593H583M697 593H759M515 599l12 -12M753 599l12 -12" stroke="#173c40" stroke-width="2" fill="none"/>
+    <text x="640" y="600">1.70 m</text>
+  </g>
+  <path d="M68 620H1212" stroke="#b2ae9f"/>
+  <text x="68" y="660" font-size="18" font-weight="bold">02   /   Plan</text>
+  <text x="1212" y="660" font-size="17" text-anchor="end">Same scale as above</text>
+  <rect x="521" y="688" width="238" height="291" fill="url(#hatch)"/>
+  <path d="M640 952V725m-9 13 9 -13 9 13" fill="none" stroke="#406c62" stroke-width="2.5"/>
+  <path d="M478.02 713L137.4 713" stroke="#173c40" stroke-width="9.24"/>
+<circle cx="459.4" cy="713" r="5.46" fill="#997340"/>
+<circle cx="430.64" cy="713" r="5.46" fill="#997340"/>
+<circle cx="401.87" cy="713" r="5.46" fill="#997340"/>
+<circle cx="373.11" cy="713" r="5.46" fill="#997340"/>
+<circle cx="344.35" cy="713" r="5.46" fill="#997340"/>
+<circle cx="315.58" cy="713" r="5.46" fill="#997340"/>
+<circle cx="286.82" cy="713" r="5.46" fill="#997340"/>
+<circle cx="258.05" cy="713" r="5.46" fill="#997340"/>
+<circle cx="229.29" cy="713" r="5.46" fill="#997340"/>
+<circle cx="200.53" cy="713" r="5.46" fill="#997340"/>
+<circle cx="171.76" cy="713" r="5.46" fill="#997340"/>
+<circle cx="143" cy="713" r="5.46" fill="#997340"/>
+<circle cx="487.12" cy="713" r="31.78" fill="#cac4b2"/>
+<circle cx="487.12" cy="713" r="16.8" fill="#173c40"/>
+<circle cx="487.12" cy="713" r="3" fill="#f7f3e9"/>
+<path d="M509.52 949.18L138.52 949.18" stroke="#ae5832" stroke-width="9.24"/>
+<circle cx="508.54" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="475.5" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="442.46" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="409.42" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="376.38" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="343.34" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="310.3" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="277.26" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="244.22" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="211.18" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="178.14" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="145.1" cy="949.18" r="5.46" fill="#ae5832"/>
+<path d="M801.98 713L1142.6 713" stroke="#173c40" stroke-width="9.24"/>
+<circle cx="820.6" cy="713" r="5.46" fill="#997340"/>
+<circle cx="849.36" cy="713" r="5.46" fill="#997340"/>
+<circle cx="878.13" cy="713" r="5.46" fill="#997340"/>
+<circle cx="906.89" cy="713" r="5.46" fill="#997340"/>
+<circle cx="935.65" cy="713" r="5.46" fill="#997340"/>
+<circle cx="964.42" cy="713" r="5.46" fill="#997340"/>
+<circle cx="993.18" cy="713" r="5.46" fill="#997340"/>
+<circle cx="1021.95" cy="713" r="5.46" fill="#997340"/>
+<circle cx="1050.71" cy="713" r="5.46" fill="#997340"/>
+<circle cx="1079.47" cy="713" r="5.46" fill="#997340"/>
+<circle cx="1108.24" cy="713" r="5.46" fill="#997340"/>
+<circle cx="1137" cy="713" r="5.46" fill="#997340"/>
+<circle cx="792.88" cy="713" r="31.78" fill="#cac4b2"/>
+<circle cx="792.88" cy="713" r="16.8" fill="#173c40"/>
+<circle cx="792.88" cy="713" r="3" fill="#f7f3e9"/>
+<path d="M795.12 949.18L1166.12 949.18" stroke="#ae5832" stroke-width="9.24"/>
+<circle cx="796.1" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="829.14" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="862.18" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="895.22" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="928.26" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="961.3" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="994.34" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="1027.38" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="1060.42" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="1093.46" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="1126.5" cy="949.18" r="5.46" fill="#ae5832"/>
+<circle cx="1159.54" cy="949.18" r="5.46" fill="#ae5832"/>
+  <text x="138" y="766" font-size="20" font-weight="bold">CXI   /   At the posts</text>
+  <text x="138" y="923" font-size="20" fill="#96411c" font-weight="bold">CX   /   Earlier position</text>
+  <path d="M1147 713H1200M1170 949.18H1200M1188 713V949.18M1182 719l12 -12M1182 955.18l12 -12" stroke="#173c40" stroke-width="2" fill="none"/>
+  <text x="1164" y="837" text-anchor="end" font-size="24">1.687 m</text>
+  <text x="640" y="1000" font-size="16" text-anchor="middle">Towards the niche ↑</text>
+  <rect x="0" y="1020" width="1280" height="80" fill="#173c40"/>
+  <text x="68" y="1053" font-size="18" fill="#f7f3e9">Model dimensions   ·   The hatched strip was tested above 25 mm from the ground.</text>
+  <text x="68" y="1081" font-size="16" fill="#d5dfda">Posts cropped and feet simplified. The test includes the open gate leaves and fittings, omitted here for clarity.</text>
+</g>
+</svg>
