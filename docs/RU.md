@@ -1,8 +1,12 @@
 # Валадилена из «Сибири» (Syberia, 2002) · 3D-модель в Blender
 
-[Галерея](GALLERY.md) · [Положение камер](plates/camera-map.jpg) · [Карта города](town-ru.jpg) · [Модель для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
+[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXI](BUILD.md#hedge-gate--cxi)
 
-Мы собираем город из первой «Сибири» Бенуа Сокаля (2002) в Blender. **Пока это ранний, сырой макет.** На тропе за усадьбой мешают пройти кусты и две ели. Два поворота улицы мы до сих пор не смогли разместить на карте.
+В новой сборке можно рассмотреть [сад за усадьбой](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [вывеску вокзала](../studies/rebuild/ESTATE.md#framing-the-clock) и [калитку в живой изгороди](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Для сборки CXI нужен файл v84.2. В нём ещё сохранена прежняя планировка улицы.
+
+[Галерея v84](GALLERY.md) · [Камеры v84](plates/camera-map.jpg) · [Прежний план](town-ru.jpg) · [Скачать v84.2 для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
+
+Мы собираем город из первой «Сибири» Бенуа Сокаля (2002) в Blender. **Пока это ранний, сырой макет.** В старой версии v84 тропа за усадьбой упиралась в кусты и две ели. Два поворота улицы мы до сих пор не смогли разместить на карте.
 
 **Узнаёте дорогу к лесу?** Для начала хватит полуминуты записи игры. Blender устанавливать не нужно.
 

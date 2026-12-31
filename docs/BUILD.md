@@ -2,6 +2,26 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Continue from CIX
+
+If you already have the rebuilt rear garden, you can keep that file and add the station and gate in two stages. Use Blender 4.3.2 from the root of the same checkout. Start with a trusted CIX saved in scene 01. Keep both output names free and stop if a command fails.
+
+```sh
+blender -b --disable-autoexec Valadilene-CIX.blend --python-exit-code 1 -P studies/rebuild/station_name.py -- Valadilene-CX.blend
+blender -b --disable-autoexec Valadilene-CX.blend --python-exit-code 1 -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py
+blender -b --disable-autoexec Valadilene-CX.blend --python-exit-code 1 -P studies/rebuild/bower.py -- Valadilene-CXI.blend
+blender -b --disable-autoexec Valadilene-CXI.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
+```
+
+Compare 072 and 074 at the station, then 070 and 184 in the garden. Scene 08 contains the four extra cameras listed below. These are model studies. The reference numbers stay with the existing cameras.
+
+| Build | Scene 08 camera | What to inspect |
+| --- | --- | --- |
+| CX | Street · Maple and station | Foreground path at the lower edge |
+| CX | Street · Below the station clock | Lettering and the two rails behind it |
+| CXI | Street · Hedge opening | Bars beside the opening and the niche beyond |
+| CXI | Street · Inside the hedge | Same posts seen towards the courtyard |
+
 ## Factory lamps in 065
 
 [Three projections](../studies/rebuild/ESTATE.md#a-lamp-behind-the-fountain) use the same fixed lamp bases. Run the profile check and compare the drawing with Node 20 or later.

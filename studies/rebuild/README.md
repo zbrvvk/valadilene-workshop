@@ -4,6 +4,12 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## From the manor to the station
+
+Compare [the wall behind the manor in CIX](ESTATE.md#the-wall-behind-the-manor) and [the station entrance in CX](ESTATE.md#framing-the-clock). The next build brings [the two fence panels back to the posts in CXI](ESTATE.md#two-panels-beside-the-gate). [Build CXI](../../docs/BUILD.md#hedge-gate--cxi) or [continue from CIX](../../docs/BUILD.md#continue-from-cix).
+
+The [upper cup of the fountain](ESTATE.md#the-upper-bowl) is a separate CXII trial. Its profile has been checked in isolation.
+
 ## CVIII · The estate paths
 
 [![The manor, station, factory and church in the same order as on the town plan](tilt-cviii.webp)](town-cviii.webp)
@@ -193,13 +199,15 @@ After reopening XCV, [the surface check](check_bank.py) sampled 7,563 points on 
 
 ## Build from v84.2
 
+For the **current estate** follow [Build CXI](../../docs/BUILD.md#hedge-gate--cxi). The command below reproduces the earlier **CII** file used for the window and street tests on this page.
+
 Download [Valadilene-v84.2.blend](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend) to a trusted checkout. From the repository root, use Python 3.11 or newer and Blender 4.3.2.
 
 ```sh
 python3 studies/rebuild/build.py Valadilene-v84.2.blend crossing.blend
 ```
 
-[The builder](build.py) checks the input checksum, builds a temporary model, opens it again and runs the placement and surface checks. It writes the result to a new file. Allow about 1 GB of additional disk space. If Blender is outside your PATH, append `--blender "/path/to/blender"`.
+[The builder](build.py) checks the input checksum, builds a temporary model, opens it again and runs the placement and surface checks. It writes the result to a new file. Keep space for two additional Blender files, temporary reports and Blender’s own cache. If Blender is outside your PATH, append `--blender "/path/to/blender"`.
 
 ### Label the plan
 

@@ -1,8 +1,12 @@
 # Valadilène in Syberia (2002) · 3D-Modell in Blender
 
-[Galerie](GALLERY.md) · [Kamerapositionen](plates/camera-map.jpg) · [Stadtplan](town.jpg) · [Blender-Modell](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
+[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXI erstellen](BUILD.md#hedge-gate--cxi)
 
-Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. **Das Modell ist noch ein grober Entwurf.** Hinter dem Herrenhaus führt der Weg durch eine Hecke und zwei Tannen. Zwei Straßenansichten konnten wir bisher nicht auf dem Stadtplan einordnen.
+In CXI siehst du [den Garten hinter dem Herrenhaus](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [den Schriftzug am Bahnhof](../studies/rebuild/ESTATE.md#framing-the-clock) und [das Tor in der Hecke](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Als Grundlage für CXI dient die Datei v84.2. Sie enthält noch den alten Straßenverlauf.
+
+[Galerie v84](GALLERY.md) · [Kameras v84](plates/camera-map.jpg) · [Alter Stadtplan](town.jpg) · [v84.2 für Blender herunterladen](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
+
+Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. **Das Modell ist noch ein grober Entwurf.** In v84 führte der Weg hinter dem Herrenhaus durch eine Hecke und zwei Tannen. Zwei Straßenansichten konnten wir bisher nicht auf dem Stadtplan einordnen.
 
 **Erinnerst du dich an den Weg in den Wald?** Für den Einstieg reicht eine halbe Minute aus der Spielaufnahme. Du brauchst dafür kein Blender.
 

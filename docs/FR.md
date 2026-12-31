@@ -1,8 +1,12 @@
 # Valadilène dans Syberia (2002) · Maquette 3D sous Blender
 
-[Galerie](GALLERY.md) · [Emplacement des caméras](plates/camera-map.jpg) · [Plan de la ville](town.jpg) · [Maquette pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
+[Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXI](BUILD.md#hedge-gate--cxi)
 
-Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (2002). **La maquette est encore très sommaire.** Derrière le manoir, le sentier traverse une haie et deux sapins. Nous cherchons toujours où placer deux vues de la rue sur le plan.
+Découvrez [le jardin derrière le manoir](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [l’enseigne de la gare](../studies/rebuild/ESTATE.md#framing-the-clock) et [le portail dans la haie](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). La version CXI se construit à partir du fichier v84.2. Celui-ci conserve l’ancien tracé de la rue.
+
+[Galerie v84](GALLERY.md) · [Caméras v84](plates/camera-map.jpg) · [Ancien plan](town.jpg) · [Télécharger la v84.2 pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
+
+Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (2002). **La maquette est encore très sommaire.** Dans la v84, le sentier derrière le manoir traversait une haie et deux sapins. Nous cherchons toujours où placer deux vues de la rue sur le plan.
 
 **Vous souvenez-vous du chemin qui mène au bois ?** Trente secondes de jeu suffisent pour commencer, sans installer Blender.
 
