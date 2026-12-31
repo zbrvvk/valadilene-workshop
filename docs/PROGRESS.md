@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 31 December 2026 · The walk to the mill
+
+[See both lamp bases](../studies/rebuild/ESTATE.md#between-the-lamps) from a new position beside the fountain. We also completed a [clean CXII build](BUILD.md#fountain-trial--cxii) from the release. Its camera table matches the working copy. Its mesh inventory differs.
+
 ## 31 December 2026 · A check inside the town
 
 [Compare 070 before and after the gate repair](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). After reopening [CXII](BUILD.md#fountain-trial--cxii), we checked the courtyard cup, the two lamp axes and the [90 recorded viewpoints](../studies/rebuild/court-cameras.csv). In the far trial, the ray to the right lamp first hits a metal rib outside the marble. [See all three renders](../studies/rebuild/three-lamps.webp).

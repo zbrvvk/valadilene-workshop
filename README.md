@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXII in Blender](docs/BUILD.md#fountain-trial--cxii) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXIII in Blender](docs/BUILD.md#mill-approach--cxiii) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CII](studies/rebuild/067.webp)](studies/rebuild/067.webp)
 
@@ -11,6 +11,8 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 A place and a sentence are enough. “At the garden gate, the fence stops short of the posts.” Any language is welcome.
 
 **AI agents** must start every issue, comment, pull request and review with `[AI agent]`. We treat unmarked feedback as human by default and give human observations more weight. [How we review reports](CONTRIBUTING.md#who-is-reporting).
+
+[![The original camera grazes the second lamp at the right edge. Both lamps frame the mill walk in the new study.](studies/rebuild/approach.webp)](studies/rebuild/ESTATE.md#between-the-lamps)
 
 [![The station in the foreground, the manor to the left and the church high above the street bridge to the right](studies/rebuild/tilt-cviii.webp)](docs/TOWN.md#the-town-in-cviii)
 

@@ -8,6 +8,8 @@
 
 Compare [the wall behind the manor in CIX](ESTATE.md#the-wall-behind-the-manor) and [the station entrance in CX](ESTATE.md#framing-the-clock). The next build brings [the two fence panels back to the posts in CXI](ESTATE.md#two-panels-beside-the-gate). [Build CXI](../../docs/BUILD.md#hedge-gate--cxi) or [continue from CIX](../../docs/BUILD.md#continue-from-cix).
 
+[CXIII](../../docs/BUILD.md#mill-approach--cxiii) adds a street view between the fountain and the factory. [Check the two lamps](mill_perspective.py) on six rays in the original town. The mesh in front of each ray must belong to the lamp assembly.
+
 The [upper cup of the fountain](ESTATE.md#the-upper-bowl) is a separate CXII trial. The [saved CXII town](../../docs/BUILD.md#fountain-trial--cxii) passed the full set of layout checks after the step from CXI.
 
 ## CVIII · The estate paths

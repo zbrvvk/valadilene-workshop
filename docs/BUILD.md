@@ -2,6 +2,20 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Mill approach · CXIII
+
+Use the original v84.2 download with the builder, or start with a trusted CXII file saved in scene 01. Choose **one** command and a fresh destination.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXIII.blend --variant CXIII
+```
+
+```sh
+blender -b --disable-autoexec Valadilene-CXII.blend --python-exit-code 1 -P studies/rebuild/mill_perspective.py -- Valadilene-CXIII.blend
+```
+
+Open scene 08 and select **Street · Between the lamps**. The [camera table](../studies/rebuild/mill-cameras.csv) retains the previous 90 views and adds this one. In scene 01, 065 and 067 keep their original cameras. The saved upgrade passed the bank, layout, walk, plan and street checks after reopening in Blender 4.3.2. The layout check also casts rays to each lamp at 0.28, 1.20 and 1.95 m.
+
 ## Continue from CIX
 
 If you already have the rebuilt rear garden, you can keep that file and add the station and gate in two stages. Use Blender 4.3.2 from the root of the same checkout. Start with a trusted CIX saved in scene 01. Keep both output names free and stop if a command fails.
@@ -40,7 +54,7 @@ The script casts rays against the actual stone mesh. It also reports the first s
 
 ## Fountain trial · CXII
 
-We built CXII from a saved CXI and reopened it in Blender 4.3.2. All 82 positions in the CVIII camera table remain, with eight new inspection views in the [CXII table](../studies/rebuild/court-cameras.csv). The saved scene passed the walk, street, layout, bank and plan checks. All 320 waterline tests passed again. A clean build through every stage from v84.2 still needs a run. [Compare the sections](../studies/rebuild/ESTATE.md#the-upper-bowl) to see what changed.
+We built CXII from a saved CXI and reopened it in Blender 4.3.2. All 82 positions in the CVIII camera table remain, with eight new inspection views in the [CXII table](../studies/rebuild/court-cameras.csv). The saved scene passed the walk, street, layout, bank and plan checks. All 320 waterline tests passed again. We also ran the full builder from v84.2 through CXII. It passed the checks and produced the same 90 camera rows. The two files have different histories. The full build has 7,704 objects and the working copy has 7,712. Some meshes, reserve objects and lights differ, so matching views do not establish identical geometry or lighting. [Compare the sections](../studies/rebuild/ESTATE.md#the-upper-bowl) to see what changed.
 
 Use an unmodified [v84.2 model](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend), Blender 4.3.2 and Python 3.11 or later. Start at the project root with an unused output path.
 

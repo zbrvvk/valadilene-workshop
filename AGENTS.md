@@ -18,7 +18,7 @@ A person can spot a design mistake that several agents keep overlooking. Start e
 
 ## Current layout
 
-Use the [CXI build instructions](docs/BUILD.md#hedge-gate--cxi) for the town with the fitted garden gate. The input is the unedited v84.2 release. The builder defaults to the earlier CII street when no variant is given. [CXII](docs/BUILD.md#fountain-trial--cxii) adds a fountain trial. Its saved town was checked after upgrading CXI. The complete chain from v84.2 still needs verification. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.
+Use the [CXIII build instructions](docs/BUILD.md#mill-approach--cxiii) for the factory approach. The unedited v84.2 release is the input. Specify a variant explicitly because the default is CII. The clean CXII build and the saved upgrade agree on the 90 camera rows but differ in some geometry and lighting. State which route you checked. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.
 
 For a street placement check, record the build as well as the camera number. In the rebuild, 101 is isolated in scene 07. Scene 08 shares the town and shows the open leaf from 186. Its **Street** cameras are inspection angles, separate from the numbered PC references. Scene 01 keeps the gate closed. For the factory wing, [compare both views](studies/rebuild/README.md#cii--the-mill-wing) before changing the tower or the bank.
 

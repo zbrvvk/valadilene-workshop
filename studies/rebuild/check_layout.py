@@ -54,6 +54,10 @@ def check(town):
         import basin_profile
         basin_profile.verify(town)
         LOOKS += basin_profile.VIEWS
+    if town.get('mill_perspective'):
+        import mill_perspective
+        mill_perspective.verify(town)
+        LOOKS += mill_perspective.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
@@ -198,4 +202,3 @@ if __name__ == '__main__':
     if bpy.context.scene.get('road_flanks'):
         import flanks
         flanks.check(bpy.context.scene)
-

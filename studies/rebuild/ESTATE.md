@@ -1,6 +1,6 @@
 # The five paths at the fountain
 
-[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXI](../../docs/BUILD.md#hedge-gate--cxi) · [CVIII camera positions](estate-cameras.csv)
+[Workshop](../../README.md) · [Town plan](town-cviii.webp) · [Build CXIII](../../docs/BUILD.md#mill-approach--cxiii) · [CVIII camera positions](estate-cameras.csv)
 
 [![Looking back at the fountain from the garden with the rose window of the factory behind the iron lamps](estate-fountain.webp)](estate-fountain.webp)
 
@@ -189,3 +189,11 @@ For 067 the older index gives a nearby passage. The [mill study](README.md#cii--
 The town views are Blender renders. The two isolated 3D details, sections and sight lines use model dimensions and illustrative colours. The numbered views retain their original shifts, clipping and 4:3 frame. The main pairs use CVII with Cycles. The lighting comparison uses CVI and CVIII. The [map](estate_map.py) uses the CVIII Workbench colours. Both files have the same camera table.
 
 [The street bridge and the church](CLIMB.md) · [Full plan and aligned view](../../docs/TOWN.md#the-town-in-cviii) · [Build and verify](../../docs/BUILD.md#estate-plan--cviii)
+
+## Between the lamps
+
+[![065 with the right lamp at the edge, then the wider walk in CXIII with both plinths visible](approach.webp)](approach.webp)
+
+**Left · CXII, camera 065. Right · CXIII, scene 08.** Follow the two stone plinths at the entrance to the factory walk. We kept the lamps, fountain and path in place. A 26 mm lens just off the basin gives a clear view of both posts. The new view also uses darker planting and less light in the river mist. The renders use different sample counts.
+
+On an 800 × 600 frame the two posts at 1.20 m project to columns 415 and 661, compared with 517 and 793 in 065. The [Blender check](mill_perspective.py) hits the base, stem and upper ironwork of each lamp before reaching any other solid object on those six rays. The rose window is still too far left relative to the lamps. The new view is a proposal for inspection, and 065 is still available in scene 01.
