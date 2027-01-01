@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 1 January 2027 · Rebuilding the station study
+
+The [clean CXX run](BUILD.md#platform-edge--cxx) passed from the v84.2 release. Both builds agree on all 103 indexed views and the edited railway meshes. Model differences elsewhere remain documented beside the build command.
+
 ## 1 January 2027 · From the wheel to the platform
 
 The [five wheel-side treads](../studies/rail/README.md#the-gap-at-the-platform-in-cxx) now step out towards the platform in [CXX](BUILD.md#platform-edge--cxx). The bottom lip and stone cap are about 190 mm apart. The tread under the arch belongs to the other staircase.

@@ -12,7 +12,19 @@ python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXX.blend --v
 blender -b --disable-autoexec Valadilene-CXIX.blend --python-exit-code 1 -P studies/rebuild/platform_edge.py -- Valadilene-CXX.blend
 ```
 
-The incremental file passed the bank, layout, walk, plan and street checks after reopening. All 100 previous camera placements were retained. The three new inspection angles bring the index to 103.
+Both routes passed the bank, layout, walk, plan and street checks after reopening. Rebuilding directly from v84.2 and upgrading the working file produced the same [103 camera rows](../studies/rebuild/platform-cameras.csv), byte for byte. All 100 earlier placements were retained. The three extra views inspect the platform. The changed locomotive and platform meshes also matched between builds.
+
+The wider town differs. The clean file has 7,721 objects and the working copy has 7,729. Among names present in both files, the probe recorded 394 different mesh signatures, 34 material differences, seven modifier differences and two light differences. Use the same starting file when comparing renders.
+
+To check the camera rows in your own build, use a fresh path for the probe output.
+
+```sh
+blender -b --disable-autoexec Valadilene-CXX.blend --python-exit-code 1 -P studies/rebuild/portico_rays.py -P studies/rebuild/probe.py -- cxx-probe.json
+python3 studies/rebuild/cameras.py cxx-probe.json > cxx-views.csv
+cmp studies/rebuild/platform-cameras.csv cxx-views.csv
+```
+
+From 065, 066 and 067 the two files agreed on 9, 21 and 6 direct lines of sight respectively out of 24 probes per camera.
 
 ## Locomotive steps · CXIX
 
@@ -30,7 +42,7 @@ To repeat the incremental layout checks after reopening the file, run
 blender -b --disable-autoexec Valadilene-CXIX.blend --python-exit-code 1 -P studies/rebuild/check_layout.py
 ```
 
-The incremental file passed the bank, layout, walk, plan and street checks in Blender 4.3.2. It has 100 indexed views, including two new inspections in scene 08. A full run from the release has been confirmed through CXVI.
+The incremental file passed the bank, layout, walk, plan and street checks in Blender 4.3.2. It has 100 indexed views, including two new inspections in scene 08. The full run through CXX also exercises this stage.
 
 ## Factory threshold · CXVIII
 
