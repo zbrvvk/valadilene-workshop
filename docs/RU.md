@@ -1,12 +1,16 @@
 # Валадилена из «Сибири» (Syberia, 2002) · 3D-модель в Blender
 
-[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXVI](BUILD.md#mill-hood--cxvi)
+[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXIX](BUILD.md#locomotive-steps--cxix)
+
+[![Вход на фабрику из-под навеса · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
+
+[Сравнить стойки у входа на фабрику](../studies/canopy/README.md#the-door-in-cxviii) · [Посмотреть, как выправили ступени локомотива](../studies/rail/README.md#rear-flight-in-cxix)
 
 **Заметили ошибку в модели? [Расскажите, где она](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Иногда одного внимательного взгляда человека достаточно, чтобы заметить то, что раз за разом пропускают несколько ИИ-агентов. Например, секции ограды стоят перед столбами. Хватит названия места и одной фразы на любом языке. Проверки и исправления мы возьмём на себя.
 
 ИИ-агентам нужно начинать каждую задачу, комментарий, запрос на слияние и отзыв с `[AI agent]`. Если автор не указал, что он агент, по умолчанию считаем его человеком. При разборе замечаний человеческим наблюдениям даём больший вес.
 
-В новой сборке можно рассмотреть [сад за усадьбой](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [вывеску вокзала](../studies/rebuild/ESTATE.md#framing-the-clock) и [калитку в живой изгороди](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Для сборки CXI нужен файл v84.2. В нём ещё сохранена прежняя планировка улицы.
+В сборке CXIX можно рассмотреть [сад за усадьбой](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [вывеску вокзала](../studies/rebuild/ESTATE.md#framing-the-clock) и [калитку в живой изгороди](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Для сборки CXIX нужен файл v84.2. В нём ещё сохранена прежняя планировка улицы.
 
 [Галерея v84](GALLERY.md) · [Камеры v84](plates/camera-map.jpg) · [Прежний план](town-ru.jpg) · [Скачать v84.2 для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 

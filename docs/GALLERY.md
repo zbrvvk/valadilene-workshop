@@ -1,6 +1,23 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/overview.webp) · [Build in Blender](BUILD.md#current-town--cii)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#locomotive-steps--cxix)
+
+## From the bridge to the factory door
+
+[![From the Voralberg sign on the bridge to the rose window above the mill door](../studies/canopy/bridge.webp)](../studies/canopy/bridge.webp)
+
+**067 · CXVII.** Follow the edge of the covered bridge to the door. The long row of posts hides most of the supports beneath the short canopy.
+
+<p>
+<a href="../studies/canopy/threshold.webp"><img src="../studies/canopy/threshold.webp" width="49%" alt="066. The door beyond two rows of four posts"></a>
+<a href="../studies/canopy/inner.webp"><img src="../studies/canopy/inner.webp" width="49%" alt="Looking past the right-hand posts from under the canopy"></a>
+</p>
+
+**066 and Between the pillars · CXVIII.** [Check the spacing](../studies/canopy/README.md#eight-posts-in-cxvii) from the front and the side. [Which two posts look too close together?](https://github.com/zbrvvk/valadilene-workshop/issues/2)
+
+At the station, [compare the old and new tread shapes](../studies/rail/README.md#rear-flight-in-cxix) beneath the cab arch in 187.
+
+## The courtyard
 
 [![The factory gate and fountain](../studies/rebuild/entry.webp)](../studies/rebuild/README.md#inside-the-gate)
 

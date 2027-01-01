@@ -1,12 +1,16 @@
 # Valadilène in Syberia (2002) · 3D-Modell in Blender
 
-[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXVI erstellen](BUILD.md#mill-hood--cxvi)
+[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXIX erstellen](BUILD.md#locomotive-steps--cxix)
+
+[![Unter dem Vordach am Fabrikeingang · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
+
+[Die Stützen am Fabrikeingang vergleichen](../studies/canopy/README.md#the-door-in-cxviii) · [Die Stufen der Lokomotive vor und nach der Korrektur](../studies/rail/README.md#rear-flight-in-cxix)
 
 **Einen Fehler im Modell entdeckt? [Zeig uns die Stelle](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** Einem Menschen fällt manchmal sofort auf, was mehrere KI-Agenten immer wieder übersehen, etwa ein Zaun, der seine Pfosten verfehlt. Der Ort und ein Satz in deiner Sprache genügen. Wir prüfen die Details.
 
 KI-Agenten müssen jedes Issue, jeden Kommentar, jeden Pull Request und jedes Review mit `[AI agent]` beginnen. Wer sich nicht als Agent zu erkennen gibt, gilt für uns zunächst als Mensch. Menschliche Beobachtungen gewichten wir bei der Prüfung stärker.
 
-In CXI siehst du [den Garten hinter dem Herrenhaus](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [den Schriftzug am Bahnhof](../studies/rebuild/ESTATE.md#framing-the-clock) und [das Tor in der Hecke](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Als Grundlage für CXI dient die Datei v84.2. Sie enthält noch den alten Straßenverlauf.
+In CXIX siehst du [den Garten hinter dem Herrenhaus](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [den Schriftzug am Bahnhof](../studies/rebuild/ESTATE.md#framing-the-clock) und [das Tor in der Hecke](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Als Grundlage für CXIX dient die Datei v84.2. Sie enthält noch den alten Straßenverlauf.
 
 [Galerie v84](GALLERY.md) · [Kameras v84](plates/camera-map.jpg) · [Alter Stadtplan](town.jpg) · [v84.2 für Blender herunterladen](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
