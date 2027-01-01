@@ -34,6 +34,7 @@ STAGES = (
     ('CXXI', 'landing_rail'),
     ('CXXIV', 'street_scale'),
     ('CXXV', 'far_bank'),
+    ('CXXVI', 'roof_profile'),
 )
 VARIANTS = ('CII', *(name for name, _ in STAGES))
 
@@ -44,7 +45,7 @@ def main():
     parser.add_argument('output', type=Path, help='new .blend path, must not exist')
     parser.add_argument('--blender', default='blender', help='path to Blender 4.3.2')
     parser.add_argument('--variant', choices=VARIANTS, default='CII',
-                        help='CII street, CIII lower arch, CIV bank cover, CV climb, CVI roadside finish, CVII estate walks, CVIII estate plan, CIX rear garden, CX station entrance, CXI hedge gate, CXII bowl study, CXIII mill approach, CXIV dormer ladder, CXV copper dormer, CXVI mill hood, CXVII factory entrance posts, CXVIII factory threshold, CXIX cab footboard, CXX platform edge, CXXI workshop stair, CXXIV street scale or CXXV East bank')
+                        help='CII street, CIII lower arch, CIV bank cover, CV climb, CVI roadside finish, CVII estate walks, CVIII estate plan, CIX rear garden, CX station entrance, CXI hedge gate, CXII bowl study, CXIII mill approach, CXIV dormer ladder, CXV copper dormer, CXVI mill hood, CXVII factory entrance posts, CXVIII factory threshold, CXIX cab footboard, CXX platform edge, CXXI workshop stair, CXXIV street scale, CXXV East bank or CXXVI Street roofs')
     parser.add_argument('--rebuilt', action='store_true',
                         help='accept a trusted local rebuild after geometry verification')
     args = parser.parse_args()

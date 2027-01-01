@@ -97,6 +97,9 @@ def check(town):
     if town.get('far_bank_profile'):
         import far_bank
         new -= far_bank.verify(town)
+    if town.get('roof_profile'):
+        import roof_profile
+        new -= roof_profile.verify(town)
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

@@ -2,10 +2,13 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 2 January 2027 · North frontage
+
+The roof edges now project over both upper bays. Use **Street · Bakery from opposite pavement** to inspect the roof depth. [CXXVI](BUILD.md#north-frontage--cxxvi)
+
 ## 2 January 2027 · Across the canal
 
 The rock face now rises above the old bridge abutment. You can see the mountains beyond the treeline. The comparison uses the same lens and viewpoint. [CXXV](BUILD.md#across-the-canal--cxxv) · [View](../studies/rebuild/far-bank.webp)
-
 
 ## 2 January 2027 · Street width
 

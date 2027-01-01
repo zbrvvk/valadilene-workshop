@@ -1,13 +1,12 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#across-the-canal--cxxv)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#north-frontage--cxxvi)
 
 ## Across the canal
 
 [![Street bridge and distant hillside before and after the terrain pass](../studies/rebuild/far-bank.webp)](../studies/rebuild/far-bank.webp)
 
 The rock face now rises above the old bridge abutment. You can see the mountains beyond the treeline. The comparison uses the same lens and viewpoint. [Build CXXV](BUILD.md#across-the-canal--cxxv).
-
 
 ## The width of Grand-Rue
 

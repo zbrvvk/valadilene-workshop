@@ -39,4 +39,17 @@ These are horizontal sections of the proposed model. The original images alone d
 
 These marks helped guide the fit. They measure agreement at the sampled columns. The largest remaining question is the distant mill. It appears too small and too far right from the hotel. Moving the whole building based on this one view would also affect [067](../../docs/VIEWS.md#cam-067), where the wheel, the round window and the entrance can be seen together.
 
+## The distant mill
+
+The copper boss is the rounded ornament at the top of the river wing. If both pictures show the same feature, its centre should lie on the two corresponding sight lines. In the current model it projects to (138, 91) in 067 and (733, 150) in 173, on an 800 × 600 grid. Our approximate marks are (132, 89) and (608, 105).
+
+| Cameras | Shortest distance between the two rays | Shift to their midpoint over 81 trials |
+| --- | ---: | ---: |
+| 067 and 173 | 0.83 m | 7.43–8.56 m |
+| 067 and Road to the canal | 2.43 m | 6.35–7.46 m |
+
+The middle column uses the original marks. For the last column, each of the four pixel coordinates varies by −5, 0 or +5. These are diagnostic distances. They depend on the lens, viewpoint, identification of the boss and the assumption of a single rigid layout. Moving the wing by that amount would also require checking its connection to the hall, waterwheel, quay and covered crossing. The wing stays in place pending a second independent feature.
+
+Run [mill_rays.py](mill_rays.py) in the rebuilt file to repeat the measurement.
+
 [Report a design error](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md). A camera number and a sentence about a shape, proportion or overlap are enough. AI agents must start each report or reply with `[AI agent]`.

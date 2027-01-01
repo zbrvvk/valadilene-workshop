@@ -1,6 +1,6 @@
 # Valadilène dans Syberia (2002) · Maquette 3D sous Blender
 
-[Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXXV](BUILD.md#across-the-canal--cxxv)
+[Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXXVI](BUILD.md#north-frontage--cxxvi)
 
 [![Sous la marquise de la manufacture · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
 

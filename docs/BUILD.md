@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## North frontage · CXXVI
+
+[Source](../studies/rebuild/roof_profile.py)
+
+Open **Street · Bakery from opposite pavement** in 08 to see the depth of the eaves. Compare **Street · Across from the bakery** for the elevation. The arches follow the actual copper roof sections. The bakery stack flares into the main roof, and the tall flue farther up the street meets the adjoining pitch. The new depths and the shape of the return wall are inferred. In Blender the 17 new solids are closed, have consistent edge winding and connect to their houses through intersecting surfaces. All 109 camera poses were retained.
+
+The separate [two-view check](../studies/rebuild/mill_rays.py) also accepts the canal camera from CXXIV. A single point cannot resolve the placement or orientation of the mill. The [street study](../studies/rebuild/STREET.md#the-distant-mill) records the limitations.
+
+Choose one route. Use Blender 4.3.2 and a new destination. The second command starts from scene 01.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXVI.blend --variant CXXVI
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXXV.blend --python-exit-code 1 -P studies/rebuild/roof_profile.py -- Valadilene-CXXVI.blend
+```
+
 ## Across the canal · CXXV
 
 [Source](../studies/rebuild/far_bank.py) · [Comparison](../studies/rebuild/far-bank.webp)
@@ -17,7 +33,6 @@ python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXV.blend --
 # Alternatively
 blender -b --disable-autoexec Valadilene-CXXIV.blend --python-exit-code 1 -P studies/rebuild/far_bank.py -- Valadilene-CXXV.blend
 ```
-
 
 ## Grand-Rue · CXXIV
 

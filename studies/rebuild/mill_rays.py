@@ -1,6 +1,6 @@
 """Check a proposed identification of the mill roof boss from two angles.
 
-Run in Blender with CII or CIII open. Inputs are estimates on an 800x600
+Run in Blender with CII or later open. Inputs are estimates on an 800x600
 raster. The closest points on the two rays generally do not coincide.
 The midpoint is a diagnostic for a translation, not a recovered position.
 """
@@ -47,17 +47,28 @@ def report():
     boss = s.objects['Manufacture • tour des eaux | cuivreV']
     point = np.mean([boss.matrix_basis@v.co for v in boss.data.vertices],axis=0)
     pc = np.array([[132,89],[608,105]])
-    for cam,pixel in zip(cameras,pc):
-        print(cam.name,'model',np.round(project(cam,s,point),1),'PC estimate',pixel)
+    compare(s,cameras,s,pc,point)
+    if s.get('street_scale'):
+        street = next(k for k in bpy.data.scenes if k.name.startswith('08 '))
+        road = street.objects['Street · Road to the canal']
+        compare(s,[cameras[0],road],street,pc,point)
+
+
+def compare(s,cameras,second,pc,point):
+    views = [s,second]
+    for cam,pixel,view in zip(cameras,pc,views):
+        print(cam.name,'model',np.round(project(cam,view,point),1),'PC estimate',pixel)
     offsets = []
-    for perturb in [(0,0,0,0),*product([-5,5],repeat=4)]:
+    for perturb in product([0,-5,5],repeat=4):
         pixels = pc+np.array(perturb).reshape(2,2)
-        q,gap = meet(*(ray(cam,s,xy) for cam,xy in zip(cameras,pixels)))
+        q,gap = meet(*(ray(cam,view,xy) for cam,xy,view in zip(cameras,pixels,views)))
         offsets.append(q-point)
         if len(offsets)==1:
             print('Gap (m)', round(gap,3), 'midpoint minus model (m)', np.round(q-point,3))
-    print('Range over 16 corner cases plus centre (m)',
+    print('Range over 81 samples (m)',
           np.min(offsets,axis=0).round(3),np.max(offsets,axis=0).round(3))
+    distances = np.linalg.norm(offsets,axis=1)
+    print('Distances to midpoint (m)',round(min(distances),2),round(max(distances),2))
 
 
 if __name__ == '__main__':
