@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXXI in Blender](docs/BUILD.md#workshop-stair--cxxi) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXXIV in Blender](docs/BUILD.md#grand-rue--cxxiv) · [Recent work](docs/PROGRESS.md)
 
 [![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CXVII](studies/canopy/bridge.webp)](studies/canopy/bridge.webp)
 
@@ -10,9 +10,9 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [Step under the canopy](docs/GALLERY.md#from-the-bridge-to-the-factory-door) · [Check the locomotive steps](studies/rail/README.md#the-gap-at-the-platform-in-cxx)
 
-[![The return at the top of the workshop stairs before and after the repair](studies/rebuild/turn.webp)](studies/rebuild/WORKSHOP.md)
+[![Looking across Grand-Rue at the roof of the bakery and the house with three bays](studies/rebuild/bakery.webp)](studies/rebuild/STREET.md)
 
-[Check the last step from above](studies/rebuild/WORKSHOP.md) · A corner of the gallery covered more than half the tread.
+[Where should the street start to narrow?](studies/rebuild/STREET.md) · [Compare the approach to the canal](studies/rebuild/STREET.md#the-approach-to-the-canal) · [Inside the mill](studies/rebuild/WORKSHOP.md)
 
 **Spot a design mistake? [Point it out here](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** A human eye can catch a window floating off its wall or a path leading straight into a hedge. AI agents can miss the same mistake on every pass. One observation like yours can be worth more than another round of automated checks.
 

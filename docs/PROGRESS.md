@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 2 January 2027 · Street width
+
+[Grand-Rue](../studies/rebuild/STREET.md) retains the long straight past the bakery. The road now narrows closer to the canal. The mill wing in the distance still looks too small. [CXXIV](BUILD.md#grand-rue--cxxiv) keeps the 107 older views and adds two comparisons in scene 08.
+
 ## 1 January 2027 · The gallery stairs
 
 The [last tread](../studies/rebuild/WORKSHOP.md) had only 102 mm exposed. Moving the edge of the landing reveals 220 mm. The two flights now share a handrail at the lower turn, and the upper rail meets the gallery. [CXXI](BUILD.md#workshop-stair--cxxi) adds four inspection views.

@@ -145,7 +145,13 @@ def build(reserve):
 
 def _supports(objects):
     from approach import _sample_meshes
-    obj = objects[FLAGS]
+    key,expected = FLAGS,46
+    if bpy.context.scene.get('street_scale'):
+        # Four west slabs gave way to the wider road. The east end
+        # still needs its original support and alignment tests.
+        from street_scale import LIVE
+        key,expected = LIVE,42
+    obj = objects[key]
     p = _coords(obj)
     foundation = _sample_meshes([objects[BASE],objects['Sol.004']])
     count = aligned = 0
@@ -159,8 +165,8 @@ def _supports(objects):
                 hit = foundation.ray_cast((u,v,.2),(0,0,-1),.4)[0]
                 assert hit and .002 < hit.z-z.min() < .031, (u,v,z.min(),hit)
                 count += 1
-    assert count==46*25 and aligned==28
-    print('Bridge approaches:',count,'support samples under 46 flags')
+    assert count==expected*25 and aligned==28
+    print('Bridge approaches:',count,'support samples under',expected,'flags')
 
 
 def _sweep(tree, names, floor):
@@ -217,4 +223,3 @@ def check():
     b = _lane(tree,names,profile,(-6.,Y),(46.45,Y),1.93,25)
     print('Hotel to east bend:',a[0]+b[0],'floor and headroom samples,',
           '3 swept levels, peak changes (m)',round(a[1],4),round(b[1],4))
-

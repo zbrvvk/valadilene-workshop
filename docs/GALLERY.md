@@ -1,6 +1,12 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#workshop-stair--cxxi)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#grand-rue--cxxiv)
+
+## The width of Grand-Rue
+
+[![Two views from the same camera looking towards the street bridge](../studies/rebuild/approach24.webp)](../studies/rebuild/STREET.md)
+
+**CXXI and CXXIV.** The pavement on the right used to take up too much of the foreground. [Follow the edges from the bakery to the canal](../studies/rebuild/STREET.md).
 
 ## Inside the workshop
 

@@ -1,0 +1,42 @@
+# How wide is Grand-Rue?
+
+[Home](../../README.md) · [Build CXXIV](../../docs/BUILD.md#grand-rue--cxxiv) · [Reproduce the measurements](street_sections.py) · [Street geometry](street_scale.py)
+
+## Across from the bakery
+
+[![Bakery, house with three bays and the recessed row in the model](bakery.webp)](bakery.webp)
+
+The roadway in front of the bakery looked narrow in 058. The stone edges in the model are approximately 9.64 m apart. Moving the camera about 2.8 m closer, raising it by 0.43 m and changing the focal length from 69.93 to 64.78 mm explained most of the apparent difference. We kept the physical width here. The new camera also adjusts the viewing angle. Thinner foreground fog makes it easier to compare the rooflines.
+
+In scene 08 use **Street · Across from the bakery**. Like 058, it uses a near plane to look past the opposite frontage. The new view clips at 21.5 m. The numbered camera retains its original settings.
+
+## The approach to the canal
+
+[![The same camera in CXXI and CXXIV. Follow the curb below the bench on the right and the curved pavement on the left.](approach24.webp)](approach24.webp)
+
+*CXXI on the left, CXXIV on the right. Both use the pose of Street · Road to the canal. It was placed temporarily in the earlier model.*
+
+The old approach squeezed into a narrow lane long before it reached the bridge. Two overlapping pavements also ran along the hotel side. The new road widens the foreground and meets the existing curved walk. The bridge deck, the lamps at its entrance and the hotel walls stay in place.
+
+| Section in town coordinates | CXXI | CXXIV |
+|---|---:|---:|
+| Bakery, x = −30 m | 9.64 m | 9.64 m |
+| Start of the bend, x = −7.73 m | 8.80 m | 8.80 m |
+| Hotel, x = 0 m | 5.20 m | 8.40 m |
+| Approaching the bridge, x = 2.5 m | 5.24 m | 7.93 m |
+| Before the bridge lamps, x = 9.3 m | about 5 m | about 5 m |
+
+These are horizontal sections of the proposed model. The original images alone do not determine absolute distances. The old double pavement makes the effective edge ambiguous. We measured the roadway at its lower curb.
+
+## What the pictures constrain
+
+[058](../../docs/VIEWS.md#cam-058) and [173](../../docs/VIEWS.md#cam-173) are compared at 800 × 600. The [calculation](street_sections.py) uses approximate curb lines at six columns across 058 and five across 173. Run it with standard Python 3.
+
+| Mean absolute vertical discrepancy | Before | After |
+|---|---:|---:|
+| Gap between the two curbs in 058, camera fit only | 18.0 px | 3.6 px |
+| Right curb in 173, same comparison camera for both profiles | 16.5 px | 2.9 px |
+
+These marks helped guide the fit. They measure agreement at the sampled columns. The largest remaining question is the distant mill. It appears too small and too far right from the hotel. Moving the whole building based on this one view would also affect [067](../../docs/VIEWS.md#cam-067), where the wheel, the round window and the entrance can be seen together.
+
+[Report a design error](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md). A camera number and a sentence about a shape, proportion or overlap are enough. AI agents must start each report or reply with `[AI agent]`.

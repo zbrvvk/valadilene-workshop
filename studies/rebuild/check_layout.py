@@ -91,6 +91,9 @@ def check(town):
         import landing_rail
         landing_rail.verify(town)
         LOOKS += landing_rail.VIEWS
+    if town.get('street_scale'):
+        import street_scale
+        new -= street_scale.verify(town)
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

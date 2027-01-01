@@ -182,7 +182,15 @@ def _flags(objects):
 def check():
     """Test the actual flag tops, including the exposed pad beneath the seat."""
     objects = bpy.context.scene.objects
-    names = [DECK, FRONT, COURSE, 'Trottoir.001'] + [FLAGS+str(k) for k in range(4)]
+    banks = [DECK, FRONT, COURSE]
+    stop_at = lambda x: limits(x)[0]
+    start_at = lambda x: BACK
+    if bpy.context.scene.get('street_scale'):
+        import street_scale as scale
+        banks = [scale.LIVE,scale.WALK]
+        stop_at = scale.south
+        start_at = lambda x: min(BACK,stop_at(x)-1.38)
+    names = banks + [ 'Trottoir.001'] + [FLAGS+str(k) for k in range(4)]
     vertices, faces = [], []
     for name in names:
         obj = objects[name]
@@ -201,9 +209,10 @@ def check():
     heights = []
     for i in range(344):
         x = WEST + (i+.5)*.05
-        stop = limits(x)[0]-.003
+        stop = stop_at(x)-.003
+        start = start_at(x)
         for j in range(32):
-            y = BACK + (stop-BACK)*(j+.5)/32
+            y = start + (stop-start)*(j+.5)/32
             heights.append(surface(x,y))
     assert min(heights) >= .0005 and max(heights) < .162
     for i in range(41):

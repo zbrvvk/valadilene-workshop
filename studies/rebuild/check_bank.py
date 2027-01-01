@@ -44,7 +44,12 @@ def surface(objects, names):
 def check(objects):
     ground = surface(objects, SOIL + [RELIEF])
     water = surface(objects, WATER)
-    road = surface(objects, ROAD)
+    lanes = ROAD
+    if bpy.context.scene.get('street_scale'):
+        import street_scale as street
+        lanes = [street.LIVE if name==street.BLOCK else name for name in ROAD]
+        lanes += [street.ROAD, street.WALK]
+    road = surface(objects, lanes)
     kerb = surface(objects, KERBS)
     entrance = surface(objects, APRON)
     # The downstream channel curves beyond y=14. End the six straight

@@ -2,6 +2,25 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Grand-Rue · CXXIV
+
+[Street sections and sight lines](../studies/rebuild/STREET.md). CXXIV starts directly from CXXI. The intermediate labels refer to separate workshop experiments. Choose one route in Blender 4.3.2, using a fresh destination. For the second command start in scene 01.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXIV.blend --variant CXXIV
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXXI.blend --python-exit-code 1 -P studies/rebuild/street_scale.py -- Valadilene-CXXIV.blend
+```
+
+The saved upgrade retained all 107 older views and passed the checks below in Blender 4.3.2. Compare the [109 camera rows](../studies/rebuild/street-cameras.csv) with your results.
+
+Recheck the live road, bank and pavements after reopening.
+
+```sh
+blender -b --disable-autoexec Valadilene-CXXIV.blend --python-exit-code 1 -P studies/rebuild/check_bank.py -P studies/rebuild/check_layout.py -P studies/rebuild/check_walk.py -P studies/rebuild/check_plan.py -P studies/rebuild/check_street.py
+python3 studies/rebuild/street_sections.py
+```
+
 ## Workshop stair · CXXI
 
 [Inspect both turns](../studies/rebuild/WORKSHOP.md). Choose one route in Blender 4.3.2. For the incremental route start in scene 01 with a trusted CXX file. Give each run a new output path.

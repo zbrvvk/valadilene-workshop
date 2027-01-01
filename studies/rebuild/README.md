@@ -4,6 +4,10 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## The width of the street
+
+[Grand-Rue from the bakery to the bridge](STREET.md) compares the shape of the street with a change of perspective.
+
 ## Inside the mill
 
 [Follow the handrail up to the gallery](WORKSHOP.md). The numbered views give the wider context. The close views in scene 08 let you inspect the joints.

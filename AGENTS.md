@@ -8,6 +8,12 @@ Start every issue, pull request, review and comment you write as an agent with `
 
 When weighing reports, treat authors who have not identified themselves as agents as human by default. Give human observations more weight, especially when several agents agree with each other and a person spots a design flaw. Check the actual scene and record what the evidence shows. This default is for prioritising feedback and does not verify anyone’s identity.
 
+## Work from the town down to the detail
+
+Check the street width, the shape of each block, building heights, rooflines, terrain and the spaces between buildings before working on smaller features. Look at the same district from at least two directions. Start with the numbered cameras and preserve them. Test a different lens or viewpoint separately before moving a building. A photo can constrain the projected width of a road without establishing its width in metres.
+
+For a geometry change, compare before and after from one fixed camera. Record the reference, the visible edges you used, a discrepancy that remains and the next large-scale question. [Grand-Rue](studies/rebuild/STREET.md) gives an example.
+
 ## Review visual reports first
 
 A person can spot a design mistake that several agents keep overlooking. Start each modelling pass by checking open issues and comments for observations about the area. Include short reports in any language, even when the reporter has no measurements or proposed fix.
@@ -18,7 +24,7 @@ A person can spot a design mistake that several agents keep overlooking. Start e
 
 ## Current layout
 
-Use the [CXXI build instructions](docs/BUILD.md#workshop-stair--cxxi) for the locomotive, mill entrance and extended dormer ladder in scene 08. Preserve the short state in scene 01. The unedited v84.2 release is the input. Specify a variant explicitly because the default is CII. The clean CXX build and the saved upgrade agree on the [103 camera rows](studies/rebuild/platform-cameras.csv) but differ in some geometry and lighting. State which route you checked. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.
+Use the [CXXIV build instructions](docs/BUILD.md#grand-rue--cxxiv) for the locomotive, mill entrance and extended dormer ladder in scene 08. Preserve the short state in scene 01. The unedited v84.2 release is the input. Specify a variant explicitly because the default is CII. The clean CXX build and the saved upgrade agree on the [103 camera rows](studies/rebuild/platform-cameras.csv) but differ in some geometry and lighting. State which route you checked. The release, the original camera index and the plans in the gallery archive predate the Grand-Rue correction. The [CVIII town plan](studies/rebuild/town-cviii.webp) follows scene 05.
 
 For a street placement check, record the build as well as the camera number. In the rebuild, 101 is isolated in scene 07. Scene 08 shares the town and shows the open leaf from 186. Its **Street** cameras are inspection angles, separate from the numbered PC references. Scene 01 keeps the gate closed. For the factory wing, [compare both views](studies/rebuild/README.md#cii--the-mill-wing) before changing the tower or the bank.
 
