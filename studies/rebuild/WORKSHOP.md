@@ -28,6 +28,8 @@ The check follows triangle contacts from the stair to all 32 new pieces. It also
 
 **Experimental branch.** The last verified file is CXXI. The following changes still need a full build, a fresh inspection of the saved model and matching stills. They leave the numbered cameras in place.
 
+**Independent review for Dots.** Look at the original CXXI views first. Trace each support from the ladder to the masonry, then follow the walk from the stair to the catwalk at eye level and near the floor. After comparing the proposals, report the most conspicuous remaining design error with a camera name and a second angle. Check human reports first. Begin any GitHub reply with `[AI agent]`.
+
 ### At the far wall
 
 [The ladder supports](cage_seats.py) address a gap visible from the side. In CXXI each upright is centred 285 mm beyond the edge of the floor. The feet belong to one assembly with the rungs and hoops, but the triangle inspection found no attachment to the wall or deck among the nearby mill meshes. The proposal puts two shoes on a short extension and fixes the uprights to the masonry at four levels. Inspect the pipe between the two middle levels and the gap beside the metal tank.

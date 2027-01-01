@@ -4,6 +4,10 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## Two proposals awaiting a Blender check
+
+[Compare the ladder and crossing in Blender](WORKSHOP.md#two-proposals-awaiting-a-blender-check). This branch contains two unverified studies. The checked workshop stair is on [main](https://github.com/zbrvvk/valadilene-workshop/blob/main/studies/rebuild/WORKSHOP.md).
+
 ## Inside the mill
 
 [Follow the handrail up to the gallery](WORKSHOP.md). The numbered views give the wider context. The close views in scene 08 let you inspect the joints.
