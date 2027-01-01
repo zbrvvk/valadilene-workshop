@@ -65,6 +65,10 @@ The reopened layout check tests all seven tread shapes, fourteen side contacts, 
 
 ## The gap at the platform in CXX
 
+[![Looking along the station platform before and after inclining the steps](lip.webp)](lip.webp)
+
+*Street · Along the footboards. CXIX on the left, CXX on the right. Look at the gap above the ballast.*
+
 The **five steps beside the wheel** had their leading edges directly above one another. Looking along the train revealed a second problem. The nearest lip was about 760 mm from the platform cap.
 
 In [CXX](../../docs/BUILD.md#platform-edge--cxx) the top tread stays put. Each successive tread reaches 100 mm farther towards the platform. The lower one gains 400 mm, and the platform edge extends 170 mm towards the train. This leaves about **190 mm** in plan. The other flight under the arch keeps its CXIX geometry.
@@ -74,6 +78,8 @@ In [CXX](../../docs/BUILD.md#platform-edge--cxx) the top tread stays put. Each s
 | Bottom tread lip, X | −30.067 m | −29.667 m |
 | Outer edge of stone cap, X | −29.308 m | −29.478 m |
 | Vertical rise between treads | 244 mm | 244 mm |
+
+[![Both flights in CXX from the same 187 camera as the CXIX image above](wheel.webp)](wheel.webp)
 
 The [layout check](../rebuild/platform_edge.py) measures the horizontal gap in 24 places, checks the five treads against both sides and their trim, and checks all 88 stud seats along the cap. The studs previously began half a millimetre above the stone. Their bases now extend about one millimetre into it.
 

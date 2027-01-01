@@ -19,6 +19,10 @@
 
 **187 · CXIX.** At the station, [compare the old and new tread shapes](../studies/rail/README.md#rear-flight-in-cxix) beneath the cab arch in 187.
 
+[![Light through the trusses and the two flights seen along the platform](../studies/rail/along.webp)](../studies/rail/along.webp)
+
+**Along the footboards · CXX.** [Compare the gap from the same spot](../studies/rail/README.md#the-gap-at-the-platform-in-cxx) and look back from 187.
+
 ## The courtyard
 
 [![The factory gate and fountain](../studies/rebuild/entry.webp)](../studies/rebuild/README.md#inside-the-gate)

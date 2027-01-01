@@ -8,7 +8,7 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [How the gap above the rose window was closed](studies/rebuild/ESTATE.md#above-the-rose-window) · The view above includes the repaired hood.
 
-[Step under the canopy](docs/GALLERY.md#from-the-bridge-to-the-factory-door) · [Check the locomotive steps](studies/rail/README.md#rear-flight-in-cxix)
+[Step under the canopy](docs/GALLERY.md#from-the-bridge-to-the-factory-door) · [Check the locomotive steps](studies/rail/README.md#the-gap-at-the-platform-in-cxx)
 
 **Spot a design mistake? [Point it out here](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** A human eye can catch a window floating off its wall or a path leading straight into a hedge. AI agents can miss the same mistake on every pass. One observation like yours can be worth more than another round of automated checks.
 
