@@ -28,6 +28,16 @@ The old approach squeezed into a narrow lane long before it reached the bridge. 
 
 These are horizontal sections of the proposed model. The original images alone do not determine absolute distances. The old double pavement makes the effective edge ambiguous. We measured the roadway at its lower curb.
 
+### The second narrowing
+
+[![Plan of the lower approach with six measured widths, the previous two sections and a dashed alternative](hotel-plan.svg)](hotel-plan.svg)
+
+There is still a kink on the hotel side. From west to east the model narrows from 8.80 to 7.61 m at x = −4, opens back out to 8.42 m near x = 0.41, then narrows again towards the bridge. The straight part of the old apron meets the new curve at x = −4. Its slope changes abruptly. A smooth approach would be plausible here, but the existing sidewalk also needs room.
+
+The dashed line tests a single smooth transition from (−7.73, −4.18) to (1.17832, −4.3995), leaving the bank opposite unchanged. At x = −4 it would widen the road to 8.72 m and take **1.11 m** out of the paved apron. This alternative exists only on the drawing. It has no effect on the saved model.
+
+From **Street · Road to the canal** the existing edge at x = −4 and z = 0.16 projects to (1123, 1152), well outside the 800 × 600 frame. Even perfect agreement with the five curb marks farther east cannot settle the question. Look back from 102 or east from **Street · Approach to the bridge**. Can you identify the hotel-side edge just before the bend?
+
 ## What the pictures constrain
 
 [058](../../docs/VIEWS.md#cam-058) and [173](../../docs/VIEWS.md#cam-173) are compared at 800 × 600. The [calculation](street_sections.py) uses approximate curb lines at six columns across 058 and five across 173. Run it with standard Python 3.

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="814" viewBox="0 0 1120 814">
+<title>Grand-Rue | Road width at the hotel</title>
+<desc>Plan of the CXXIV road in model metres. The road pinches to 7.61 m at x = -4, briefly widens again, then meets the bridge at about 5 m. Short copper marks record two earlier cross sections.</desc>
+<defs>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="52" height="52" x="496" y="44"><path d="M52 0H0V52" fill="none" stroke="#d8e8e5" stroke-opacity=".13" stroke-width="2"/></pattern>
+  <clipPath id="extent"><rect x="94.04" y="120" width="898.5600000000001" height="520"/></clipPath>
+</defs>
+<rect width="1120" height="814" fill="#15272c"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f2ebdd">
+<text x="48" y="47" font-size="17" letter-spacing="3" fill="#e8b17f">VALADILÈNE   /   GRAND-RUE</text>
+<text x="46" y="96" font-family="Georgia, serif" font-size="42">A second narrowing by the hotel</text>
+<text x="1066" y="48" text-anchor="end" font-size="18" fill="#c2d2d3">CXXIV   /   PLAN</text>
+<text x="1066" y="89" text-anchor="end" font-size="18">1 square = 1 m</text>
+<path d="M48 118 H1072" stroke="#486266"/>
+<g clip-path="url(#extent)">
+<path d="M 94.04 157.36 L 288 219.24 C 377.758 219.24 467.515 168.774 557.273 168.774 C 703.162 168.774 849.051 247.71 994.94 247.71 L 994.94 509.4 L 973.36 509.4 C 796.907 509.4 620.453 614.96 444 614.96 L 94.04 614.96 Z" fill="#39555a"/>
+<rect x="75" y="120" width="960" height="515" fill="url(#grid)"/>
+<path d="M 94.04 157.36 L 288 219.24 C 377.758 219.24 467.515 168.774 557.273 168.774 C 703.162 168.774 849.051 247.71 994.94 247.71 M 994.94 509.4 L 973.36 509.4 C 796.907 509.4 620.453 614.96 444 614.96 L 94.04 614.96" stroke="#cfddd9" stroke-width="4" fill="none"/>
+</g>
+<path d="M 94.04 157.36 C 248.451 157.36 402.862 168.774 557.273 168.774" stroke="#8eead7" stroke-width="3" stroke-dasharray="8 7" fill="none"/>
+<text x="740" y="161" font-size="18" fill="#d1e3df" letter-spacing="2">HOTEL SIDE</text>
+<text x="1028" y="377" font-size="19" text-anchor="middle" transform="rotate(90 1028 377)" letter-spacing="3" fill="#e9d8bd">BRIDGE</text>
+<g text-anchor="middle" font-size="20">
+<g transform="translate(94.04 0)">
+<path d="M0 157.36 V614.96" stroke="#eff4e8" stroke-width="1.75"/>
+<path d="M-6 170.36 L0 157.36 l6 13 M-6 601.96 L0 614.96 l6 -13" fill="none" stroke="#eff4e8" stroke-width="2.5"/>
+<rect x="-42" y="367.16" width="84" height="38" rx="6" fill="#172d31"/>
+<text y="393.16" font-weight="bold">8.80</text>
+<text y="660" font-size="17" fill="#bbd2d3">−7.73</text>
+</g>
+<g transform="translate(288 0)">
+<path d="M0 219.24 V614.96" stroke="#eff4e8" stroke-width="1.75"/>
+<path d="M-6 232.24 L0 219.24 l6 13 M-6 601.96 L0 614.96 l6 -13" fill="none" stroke="#eff4e8" stroke-width="2.5"/>
+<rect x="-42" y="398.1" width="84" height="38" rx="6" fill="#172d31"/>
+<text y="424.1" font-weight="bold">7.61</text>
+<text y="660" font-size="17" fill="#bbd2d3">−4.00</text>
+</g>
+<g transform="translate(496 0)">
+<path d="M0 175.424 V612.104" stroke="#eff4e8" stroke-width="1.75"/>
+<path d="M-6 188.424 L0 175.424 l6 13 M-6 599.104 L0 612.104 l6 -13" fill="none" stroke="#eff4e8" stroke-width="2.5"/>
+<rect x="-42" y="374.76" width="84" height="38" rx="6" fill="#172d31"/>
+<text y="400.76" font-weight="bold">8.40</text>
+<text y="660" font-size="17" fill="#bbd2d3">0.00</text>
+</g>
+<g transform="translate(527 0)" stroke="#ffbd83" stroke-width="3"><path d="M-9 239 h18 m-9 0 V509.4 m-9 0 h18" fill="none"/></g>
+<g transform="translate(626 0)">
+<path d="M0 174.002 V586.106" stroke="#eff4e8" stroke-width="1.75"/>
+<path d="M-6 187.002 L0 174.002 l6 13 M-6 573.106 L0 586.106 l6 -13" fill="none" stroke="#eff4e8" stroke-width="2.5"/>
+<rect x="-42" y="361.05" width="84" height="38" rx="6" fill="#172d31"/>
+<text y="387.05" font-weight="bold">7.93</text>
+<text y="660" font-size="17" fill="#bbd2d3">2.50</text>
+</g>
+<g transform="translate(657 0)" stroke="#ffbd83" stroke-width="3"><path d="M-9 236.92 h18 m-9 0 V509.4 m-9 0 h18" fill="none"/></g>
+<g transform="translate(808 0)">
+<path d="M0 216.809 V533.866" stroke="#eff4e8" stroke-width="1.75"/>
+<path d="M-6 229.809 L0 216.809 l6 13 M-6 520.866 L0 533.866 l6 -13" fill="none" stroke="#eff4e8" stroke-width="2.5"/>
+<rect x="-42" y="356.34" width="84" height="38" rx="6" fill="#172d31"/>
+<text y="382.34" font-weight="bold">6.10</text>
+<text y="660" font-size="17" fill="#bbd2d3">6.00</text>
+</g>
+<g transform="translate(979.6 0)">
+<path d="M0 247.426 V509.4" stroke="#eff4e8" stroke-width="1.75"/>
+<path d="M-6 260.426 L0 247.426 l6 13 M-6 496.4 L0 509.4 l6 -13" fill="none" stroke="#eff4e8" stroke-width="2.5"/>
+<rect x="-42" y="359.41" width="84" height="38" rx="6" fill="#172d31"/>
+<text y="385.41" font-weight="bold">5.04</text>
+<text y="660" font-size="17" fill="#bbd2d3">9.30</text>
+</g>
+</g>
+<path d="M48 687 H1072" stroke="#486266"/>
+<text x="48" y="725" font-size="19">Widths in metres   /   Bottom axis shows x in the town model</text>
+<text x="48" y="762" font-size="18" fill="#ffbd83">CXXI widths   •   5.20 m at x = 0   •   5.24 m at x = 2.50</text>
+<text x="48" y="792" font-size="16" fill="#8eead7">Dashed line   /   Smoother alternative for review only. Absolute scale remains an estimate.</text>
+</g>
+</svg>
