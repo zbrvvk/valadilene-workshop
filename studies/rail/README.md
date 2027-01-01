@@ -35,9 +35,15 @@ blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-
 
 ## Rear flight in CXIX
 
+[![Both flights beside the wheel in camera 187, rendered from CXIX](cab187.webp)](cab187.webp)
+
 Look to the **left** of the large column in 187. There are two flights on this side of the engine. The one under the arch has seven treads. The five beside the wheel belong to a different opening. The tall stairs in 155 and 176 are on the platform.
 
 [![The upper tread and a section through the riser foot before and after the repair](tread.svg)](tread.svg)
+
+[![Close detail under the arch in the same camera, before on the left and after on the right](incline.webp)](incline.webp)
+
+*The same crop from 187. CXVIII on the left and CXIX on the right.*
 
 The plan above rotates each tread until its front edge is horizontal. The old back edge was displaced about 78 mm along that line. The enlarged section shows the joint at the bottom of a riser.
 
@@ -52,5 +58,7 @@ The dimensions and 43° plan angle are modelling choices. The reference does not
 | 01 | 187 | Which tread edges can you see under the arch? |
 | 08 | Street · Foot of the cab stairs | Do the cheek and the two rails clear the steps? |
 | 08 | Street · Engine and carriage | Where does the cab end in relation to the first carriage? |
+
+[![From between the engine and the carriage in scene 08, the cab wall and the edge of the platform](engine.webp)](engine.webp)
 
 The reopened layout check tests all seven tread shapes, fourteen side contacts, six risers, the landing and both ends of both rails. The clearance to the platform is a separate question. [Issue #4](https://github.com/zbrvvk/valadilene-workshop/issues/4) still needs an identifiable frame.

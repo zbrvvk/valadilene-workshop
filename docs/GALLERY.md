@@ -15,7 +15,9 @@
 
 **066 and Between the pillars · CXVIII.** [Check the spacing](../studies/canopy/README.md#eight-posts-in-cxvii) from the front and the side. [Which two posts look too close together?](https://github.com/zbrvvk/valadilene-workshop/issues/2)
 
-At the station, [compare the old and new tread shapes](../studies/rail/README.md#rear-flight-in-cxix) beneath the cab arch in 187.
+[![The two entrances and the driving wheel at the station, view 187 in CXIX](../studies/rail/cab187.webp)](../studies/rail/README.md#rear-flight-in-cxix)
+
+**187 · CXIX.** At the station, [compare the old and new tread shapes](../studies/rail/README.md#rear-flight-in-cxix) beneath the cab arch in 187.
 
 ## The courtyard
 
