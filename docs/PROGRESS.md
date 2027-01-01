@@ -2,6 +2,11 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 2 January 2027 · Across the canal
+
+The rock face now rises above the old bridge abutment. You can see the mountains beyond the treeline. The comparison uses the same lens and viewpoint. [CXXV](BUILD.md#across-the-canal--cxxv) · [View](../studies/rebuild/far-bank.webp)
+
+
 ## 2 January 2027 · Street width
 
 [Grand-Rue](../studies/rebuild/STREET.md) retains the long straight past the bakery. The road now narrows closer to the canal. The mill wing in the distance still looks too small. [CXXIV](BUILD.md#grand-rue--cxxiv) keeps the 107 older views and adds two comparisons in scene 08.

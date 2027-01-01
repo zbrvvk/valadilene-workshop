@@ -2,6 +2,23 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Across the canal · CXXV
+
+[Source](../studies/rebuild/far_bank.py) · [Comparison](../studies/rebuild/far-bank.webp)
+
+Compare **Street · Road to the canal** in scene 08 with the same camera in CXXIV. Six interlocking rock forms rise to 7.34 m. The tallest trunk on the main slope ends at 14.39 m instead of 20.27 m. Six more trees break up the gap towards the mill. These are working heights in model units. Every rock intersects the old terrain. The two existing east bend groups keep their heights and bark checks.
+
+The three distant mountain meshes were still present but their entire colour was replaced by mist beyond 136 m. In scenes 01 and 08, each range now retains some contrast. Keep compositing enabled to see this. Scene 04 still uses its own church horizon. The upgrade passed the reopened geometry checks with all 109 existing cameras. The mill wing remains too small from here. Its position is constrained by 067, where the front arch already sits close to the measured outline.
+
+Choose one route. Use Blender 4.3.2 and a new destination. The second command starts from scene 01.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXV.blend --variant CXXV
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXXIV.blend --python-exit-code 1 -P studies/rebuild/far_bank.py -- Valadilene-CXXV.blend
+```
+
+
 ## Grand-Rue · CXXIV
 
 [Street sections and sight lines](../studies/rebuild/STREET.md). CXXIV starts directly from CXXI. The intermediate labels refer to separate workshop experiments. Choose one route in Blender 4.3.2, using a fresh destination. For the second command start in scene 01.

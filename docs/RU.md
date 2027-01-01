@@ -1,6 +1,6 @@
 # Валадилена из «Сибири» (Syberia, 2002) · 3D-модель в Blender
 
-[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXXIV](BUILD.md#grand-rue--cxxiv)
+[План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXXV](BUILD.md#across-the-canal--cxxv)
 
 [![Вход на фабрику из-под навеса · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
 
