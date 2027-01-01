@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 1 January 2027 · The gallery stairs
+
+The [last tread](../studies/rebuild/WORKSHOP.md) had only 102 mm exposed. Moving the edge of the landing reveals 220 mm. The two flights now share a handrail at the lower turn, and the upper rail meets the gallery. [CXXI](BUILD.md#workshop-stair--cxxi) adds four inspection views.
+
 ## 1 January 2027 · Rebuilding the station study
 
 The [clean CXX run](BUILD.md#platform-edge--cxx) passed from the v84.2 release. Both builds agree on all 103 indexed views and the edited railway meshes. Model differences elsewhere remain documented beside the build command.

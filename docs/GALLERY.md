@@ -1,6 +1,12 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#platform-edge--cxx)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#workshop-stair--cxxi)
+
+## Inside the workshop
+
+[![The last step and the handrail at the edge of the gallery](../studies/rebuild/heads.webp)](../studies/rebuild/WORKSHOP.md)
+
+**Head of the stairs · CXXI.** [Compare the rail from the landing](../studies/rebuild/WORKSHOP.md). The inspection views use the same stairs as camera 079.
 
 ## From the bridge to the factory door
 

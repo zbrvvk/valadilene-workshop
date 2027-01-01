@@ -87,6 +87,10 @@ def check(town):
         import platform_edge
         platform_edge.verify(town)
         LOOKS += platform_edge.VIEWS
+    if town.get('shop_return'):
+        import landing_rail
+        landing_rail.verify(town)
+        LOOKS += landing_rail.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

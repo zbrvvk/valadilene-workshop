@@ -4,6 +4,10 @@
 
 [![Blender plan of the road, gateway, courtyard, the two crossings and the climb to the church](avenue.webp)](overview.webp)
 
+## Inside the mill
+
+[Follow the handrail up to the gallery](WORKSHOP.md). The numbered views give the wider context. The close views in scene 08 let you inspect the joints.
+
 ## From the manor to the station
 
 Compare [the wall behind the manor in CIX](ESTATE.md#the-wall-behind-the-manor) and [the station entrance in CX](ESTATE.md#framing-the-clock). The next build brings [the two fence panels back to the posts in CXI](ESTATE.md#two-panels-beside-the-gate). [Build CXI](../../docs/BUILD.md#hedge-gate--cxi) or [continue from CIX](../../docs/BUILD.md#continue-from-cix).

@@ -1,6 +1,6 @@
 # Is the crane floating?
 
-[Workshop](../../README.md) · [Issue #3](https://github.com/zbrvvk/valadilene-workshop/issues/3) · [Reproduce the measurement](contact.py)
+[Workshop](../../README.md) · [Issue #3](https://github.com/zbrvvk/valadilene-workshop/issues/3) · [Reproduce the measurement](contact.py) · [Inspect the gallery stairs](../rebuild/WORKSHOP.md)
 
 **The front shoe meets the floor in v84.** We measured a 2.3 mm overlap. The question still open is whether its position matches the PC game.
 

@@ -2,6 +2,18 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Workshop stair · CXXI
+
+[Inspect both turns](../studies/rebuild/WORKSHOP.md). Choose one route in Blender 4.3.2. For the incremental route start in scene 01 with a trusted CXX file. Give each run a new output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXI.blend --variant CXXI
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXX.blend --python-exit-code 1 -P studies/rebuild/landing_rail.py -- Valadilene-CXXI.blend
+```
+
+The incremental file passed the bank, layout, walk, plan and street checks after reopening. All 103 camera rows from CXX were preserved. Four close views bring the total to 107.
+
 ## Platform edge · CXX
 
 [Inspect the gap at the wheel-side entrance](../studies/rail/README.md#the-gap-at-the-platform-in-cxx). Use Blender 4.3.2 with a fresh destination. Choose the first command for the v84.2 release or the second for an existing trusted CXIX file saved in scene 01.
