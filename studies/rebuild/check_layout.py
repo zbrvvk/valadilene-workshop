@@ -71,6 +71,10 @@ def check(town):
         import hood
         hood.verify(town)
         LOOKS += hood.VIEWS
+    if town.get('factory_portico'):
+        import portico
+        portico.verify(town)
+        LOOKS += portico.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

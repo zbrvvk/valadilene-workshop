@@ -39,3 +39,21 @@ blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-
 ```
 
 </details>
+
+## Eight posts in CXVII
+
+[![The same door in 066, with four posts on the left image and eight on the right](posts.webp)](posts.webp)
+
+In 066 I read four uprights along each side of the short porch. The earlier model had only the front and wall pairs. The [new mesh](../rebuild/portico.py) repeats the front casting twice under each side beam. Equal spacing (646 mm) is a working assumption. The deck, roof, bridge and all three cameras stayed in place.
+
+Open scene 08 at **Street · Between the pillars** to see the spacing from underneath. **Street · Factory threshold** looks across the feet. The inner pair of rows leaves 3.396 m clear. A reopened scene check tests five seats and five head contacts on each new upright.
+
+[First-hit test](../rebuild/portico_rays.py) in scene 01, three rays per post at heights 0.40, 1.50 and 3.50 m. Each cell lists hits per post from the outer end back to the door. A nearer post in the same mesh can hide the intended one.
+
+| Camera | First row | Second row | Hits |
+|---|---|---|---:|
+| 065 | 3 1 1 1 | 1 0 1 1 | 9/24 |
+| 066 | 3 2 2 2 | 3 3 3 3 | 21/24 |
+| 067 | 3 0 0 0 | 0 1 2 0 | 6/24 |
+
+Only three posts return a hit from 067. From the door all eight do. The right row still looks crowded in 066. Which two posts should separate more? A marked crop would help settle [#2](https://github.com/zbrvvk/valadilene-workshop/issues/2).

@@ -2,6 +2,17 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Factory entrance · CXVII
+
+[Inspect the posts](../studies/canopy/README.md#eight-posts-in-cxvii) in views 065–067. Start with the v84.2 release and a new output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXVII.blend --variant CXVII
+blender -b --disable-autoexec Valadilene-CXVII.blend --python-exit-code 1 -P studies/rebuild/portico_rays.py
+```
+
+For an incremental build from CXVI use [portico.py](../studies/rebuild/portico.py) with the same Blender arguments as hood.py below and a fresh destination.
+
 ## Mill hood · CXVI
 
 The [hood above the rose window](../studies/rebuild/ESTATE.md#above-the-rose-window) is a separate piece fitted to the existing cast iron. Rebuild from the v84.2 release with Blender 4.3.2 and a fresh destination
