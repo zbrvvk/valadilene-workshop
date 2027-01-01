@@ -65,8 +65,41 @@ def approach(camera,after):
     return [ordinate(camera,curb,u,1.2,9.17)-v for u,v in CANAL]
 
 
+def street_point(camera,u,v,z):
+    """Intersect an image ray with a horizontal curb plane."""
+    eye,axes,f,cx,cy,clip = camera
+    ray = [a*(u-cx)/f+b*(v-cy)/f+c for a,b,c in axes]
+    if abs(ray[2])<1e-9:
+        raise ValueError('Ray parallel to curb plane')
+    depth = (z-eye[2])/ray[2]
+    if depth<clip:
+        raise ValueError('Curb behind near plane')
+    xyz = tuple(a+depth*b for a,b in zip(eye,ray))
+    uu,vv = project(camera,xyz)
+    assert abs(uu-u)<.001 and abs(vv-v)<.001
+    return xyz
+
+
+def inferred_widths(camera,z,trim=0):
+    """Compare both curbs at the same world x, not the same pixel column."""
+    far = [street_point(camera,u,v+trim,z) for u,v,_ in BAKERY]
+    near = [street_point(camera,u,v-trim,z) for u,_,v in BAKERY]
+
+    def at(line,x):
+        for (a,b,_),(c,d,_) in zip(line,line[1:]):
+            if a<=x<=c and c>a:
+                return b+(d-b)*(x-a)/(c-a)
+        raise ValueError('Outside common measured interval')
+
+    return [at(far,x)-at(near,x) for x in (-35,-32,-30,-28,-26,-25)]
+
+
 def main():
     bakery,canal = studies()
+    print("Bakery, inferred widths at x = -35, -32, -30, -28, -26, -25 m")
+    for z,trim in ((0,0),(.15,0),(.15,3),(.15,-3)):
+        print("plane",z,"m, trim per edge",trim,"px",
+              *[round(value,2) for value in inferred_widths(bakery,z,trim)])
     for label,before,after in (('058 gap',across(OLD),across(bakery)),
                                ('173 curb',approach(canal,False),approach(canal,True))):
         print(label,'at 800 x 600')

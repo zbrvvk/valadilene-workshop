@@ -10,6 +10,21 @@ The roadway in front of the bakery looked narrow in 058. The stone edges in the 
 
 In scene 08 use **Street · Across from the bakery**. Like 058, it uses a near plane to look past the opposite frontage. The new view clips at 21.5 m. The numbered camera retains its original settings.
 
+### Does 058 determine the width?
+
+The difference between two pixel rows is a useful framing check. It can still hide a disagreement in metres. The two ends of a vertical line in the image land at **different street positions**. To compare like with like, cast the twelve marked points onto one plane, interpolate each curb separately, then measure across the street at a common x.
+
+| Model x | Edges at road level | Edges 15 cm higher | Higher plane with ±3 px per edge |
+|---:|---:|---:|---:|
+| −35 m | 9.84 m | 9.49 m | 8.74–10.25 m |
+| −32 m | 9.97 m | 9.64 m | 8.89–10.40 m |
+| −30 m | 10.16 m | 9.83 m | 9.06–10.60 m |
+| −28 m | 10.30 m | 9.96 m | 9.19–10.74 m |
+| −26 m | 10.42 m | 10.09 m | 9.31–10.88 m |
+| −25 m | 10.50 m | 10.17 m | 9.39–10.96 m |
+
+The last column moves the two marked edges towards or away from each other by three pixels each. These are sensitivity tests with the new camera held fixed. The range is not a statistical confidence interval. The central estimates widen eastward, but the existing 9.64 m fits inside all six ranges. An independent reverse view would help distinguish a widening street from an error in perspective or curb selection.
+
 ## The approach to the canal
 
 [![The same camera in CXXI and CXXIV. Follow the curb below the bench on the right and the curved pavement on the left.](approach24.webp)](approach24.webp)
