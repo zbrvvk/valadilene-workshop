@@ -38,6 +38,20 @@ The [v84 test line](../../routes/forest.json) starts at **(53, −7)**. Its smal
 
 These are world-axis bounds of specific Blender objects. We have not located the gate in the game. The red line shows the start of the proposed route only.
 
+### How much is missing?
+
+The 1.2 m test corridor stays about **4.44 m** from the box enclosing the stairs. The deck lies more than eleven metres from the start of the corridor.
+
+| v84 outline | Closest point to the start (m) | To centreline (m) | To corridor (m) |
+|---|---|---:|---:|
+| Near deck | (40.780, −7.000) | 12.22 | 11.62 |
+| Stair stonework | (49.783, −10.874) | 5.04 | 4.44 |
+| Far ironwork | (40.868, −24.900) | 21.62 | 21.02 |
+
+The first segment heads north at X = 53. The deck spans the starting Y and the other boxes lie south. Later segments all stay at Y ≥ 19. For each box the shortest distance to the line therefore occurs at its start, (53, −7). Subtract 0.60 m for a corridor with a round end. For example, the stair gap is √(3.217² + 3.874²) − 0.60 m.
+
+These plan distances are lower bounds on separation from the actual surfaces. The selected deck and stair boxes are themselves about 3.08 m apart. Other paving could fill that interval. The measurements do not establish a missing stretch of pavement or a walkable connection. In the later rebuild, 101 is a separate study in scene 07. Keep its coordinates separate from 102 in the town.
+
 ### Reproduce the test
 
 From a trusted checkout, with the [release asset](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84/Valadilene-LXXXIV-Community.blend) in the root, run

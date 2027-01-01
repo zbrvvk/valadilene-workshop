@@ -112,7 +112,7 @@ The game’s camera cuts leave the distances between these scenes uncertain. Com
 
 ### The forest gate and the bridge
 
-**Line A misses both bridges and the stairs.** [The question from vespry](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) led us to measure the three objects against the test route. The route starts beyond them. [Read the measurements and run the test](../studies/forest/CROSSING.md).
+**Line A misses both bridges and the stairs.** [The question from vespry](https://github.com/zbrvvk/valadilene-workshop/issues/5#issuecomment-8190515594) led us to measure the three objects against the test route. In v84 the 1.2 m corridor misses the stair outline by 4.44 m and the near deck outline by 11.62 m. [Read the measurements and run the test](../studies/forest/CROSSING.md).
 
 [![The route in red clears the three hatched bounds in the model](../studies/forest/crossing.svg)](../studies/forest/CROSSING.md)
 
