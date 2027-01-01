@@ -91,6 +91,14 @@ def check(town):
         import landing_rail
         landing_rail.verify(town)
         LOOKS += landing_rail.VIEWS
+    if town.get('ladder_seats'):
+        import cage_seats
+        cage_seats.verify(town)
+        LOOKS += cage_seats.VIEWS
+    if town.get('gallery_crossing'):
+        import gallery_crossing
+        gallery_crossing.verify(town)
+        LOOKS += gallery_crossing.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]
