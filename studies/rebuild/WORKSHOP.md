@@ -14,6 +14,10 @@ Follow the outer rail up the second flight. It ended beside a gap before the gal
 
 The last tread is 228 mm deep. Only 102 mm was visible because the gallery extended too far over it. Moving the leading edge of the landing back by 119 mm exposes 220 mm. No tread moved. The guard profile and the position of the joint are interpretations of the existing model. The wide view from 079 cannot establish those dimensions.
 
+[![Top view of the same 228 mm tread under the old and new landing edges](last-tread.svg)](last-tread.svg)
+
+**Does the turn still look awkward?** [Tell us where](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md). A detail as small as the way the rail meets a post can be easier to spot in a picture than in a list of measurements.
+
 ## Inspect the model
 
 In scene 08 look for the cameras starting with `Street ·`. In addition to the two views above, use **Above the landing** to see the turn in plan and **From the first landing** to look up the flight. For these stills we raised exposure by 1.5 stops during rendering only.

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 466" width="880" height="466" role="img" aria-labelledby="title desc">
+<title id="title">How much of the last stair tread is visible?</title>
+<desc id="desc">The 228 mm tread stays fixed. Moving the landing back about 119 mm exposes 220 mm instead of roughly 102 mm. Both plans use the same scale.</desc>
+<defs>
+  <pattern id="deck" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+    <rect width="10" height="10" fill="#374b50"/>
+    <path d="M 0 0 V 10" stroke="#61777c" stroke-width="3"/>
+  </pattern>
+  <style>
+    text {font-family:Arial,sans-serif;fill:#f3f0e5;font-size:21px}
+    .muted {fill:#b9cdcc;font-size:18px}
+    .size {fill:#f3c97c;font-size:24px;font-weight:bold}
+  </style>
+</defs>
+<rect width="880" height="466" fill="#16272c"/>
+<text x="30" y="43" style="font-size:27px">Last tread seen from above</text>
+<text x="850" y="42" text-anchor="end" class="muted">Mill gallery   /   mm</text>
+<rect x="30" y="73" width="26" height="18" fill="#d2a35b"/>
+<text x="68" y="89" class="muted">Exposed tread</text>
+<rect x="265" y="73" width="26" height="18" fill="url(#deck)" stroke="#96acab"/>
+<text x="303" y="89" class="muted">Landing</text>
+<path d="M 470 82 H 506" stroke="#f3f0e5" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="519" y="89" class="muted">Back edge of the tread</text>
+<g transform="translate(0 127)">
+  <text x="30" y="46">CXX</text>
+  <rect x="170" width="570" height="74" fill="#d2a35b"/>
+  <rect x="423.75" width="426.25" height="74" fill="url(#deck)"/>
+  <path d="M170 0 H850 V74 H170Z" fill="none" stroke="#b9cdcc"/>
+  <path d="M740 -8 V82" stroke="#f3f0e5" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M423.75 0 V74" stroke="#f3f0e5" stroke-width="2"/>
+  <path d="M170 82 V111 M423.75 82 V111 M170 102 H423.75" fill="none" stroke="#d2a35b" stroke-width="2"/>
+  <rect x="246.875" y="86" width="100" height="32" fill="#16272c"/>
+  <text x="296.875" y="110" text-anchor="middle" class="size">≈ 102</text>
+</g>
+<g transform="translate(0 275)">
+  <text x="30" y="46">CXXI</text>
+  <rect x="170" width="570" height="74" fill="#d2a35b"/>
+  <rect x="720.5" width="129.5" height="74" fill="url(#deck)"/>
+  <path d="M170 0 H850 V74 H170Z" fill="none" stroke="#b9cdcc"/>
+  <path d="M740 -8 V82" stroke="#f3f0e5" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M720.5 0 V74" stroke="#f3f0e5" stroke-width="2"/>
+  <path d="M170 82 V111 M720.5 82 V111 M170 102 H720.5" fill="none" stroke="#d2a35b" stroke-width="2"/>
+  <rect x="395.25" y="86" width="100" height="32" fill="#16272c"/>
+  <text x="445.25" y="110" text-anchor="middle" class="size">≈ 220</text>
+</g>
+<text x="30" y="435" class="muted">Full tread depth 228 mm. The landing moved back 119 mm. Both plans use the same scale.</text>
+</svg>
