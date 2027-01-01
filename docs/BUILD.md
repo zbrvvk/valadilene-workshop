@@ -2,6 +2,24 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Locomotive steps · CXIX
+
+[Find both stairs in 187](../studies/rail/README.md#rear-flight-in-cxix). Use the first command for a fresh rebuild from the release, or the second for a trusted CXVIII saved in scene 01. Each requires a new output path.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXIX.blend --variant CXIX
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXVIII.blend --python-exit-code 1 -P studies/rebuild/footboard.py -- Valadilene-CXIX.blend
+```
+
+To repeat the incremental layout checks after reopening the file, run
+
+```sh
+blender -b --disable-autoexec Valadilene-CXIX.blend --python-exit-code 1 -P studies/rebuild/check_layout.py
+```
+
+The incremental file passed the bank, layout, walk, plan and street checks in Blender 4.3.2. It has 100 indexed views, including two new inspections in scene 08. A full run from the release has been confirmed through CXVI.
+
 ## Factory threshold · CXVIII
 
 [Inspect the doorway](../studies/canopy/README.md#the-door-in-cxviii) in 066 and scene 08. Start from the v84.2 release or use the second command on a trusted CXVII copy saved in scene 01. Choose a fresh output name.

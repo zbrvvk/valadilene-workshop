@@ -79,6 +79,10 @@ def check(town):
         import threshold
         threshold.verify(town)
         LOOKS += threshold.VIEWS
+    if town.get('cab_footboard'):
+        import footboard
+        footboard.verify(town)
+        LOOKS += footboard.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

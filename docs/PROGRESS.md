@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 1 January 2027 · A second look at the cab
+
+[CXIX](BUILD.md#locomotive-steps--cxix) squares the seven steps under the arch. The six risers now meet the treads below. [Where to stand](../studies/rail/README.md#rear-flight-in-cxix) gives two additional sight lines. The wall visible on the left of 187 is still under review.
+
 ## 1 January 2027 · Light on the paving
 
 [CXVIII](BUILD.md#factory-threshold--cxviii) changes the shape of the keystone and fixes shading across the paving at the mill. [View 066 and a close side angle](../studies/canopy/README.md#the-door-in-cxviii) show how the posts meet the doorway. The home page now shows [067 after the hood repair](../studies/canopy/bridge.webp).
