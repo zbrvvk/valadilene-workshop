@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="718" viewBox="0 0 1200 718" role="img" aria-labelledby="title desc">
+<title id="title">The upper locomotive tread before and after CXIX</title>
+<desc id="desc">Plan views at equal scale with the front edges horizontal. The earlier tread had a 64 degree corner. The new tread is rectangular. Below, an enlarged section details the change at the riser foot.</desc>
+<defs>
+<pattern id="metal" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V11" stroke="#5e807e" stroke-width="2"/></pattern>
+<pattern id="joint" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M0 0V7" stroke="#f6c482" stroke-width="4"/></pattern>
+</defs>
+<rect width="1200" height="718" fill="#142529"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="20" fill="#eee8d9">
+<text x="52" y="47" fill="#ddb982" font-size="16" letter-spacing="3">VALADILÈNE   /   187   ·   LOCOMOTIVE</text>
+<text x="52" y="95" font-family="Georgia,serif" font-size="40">The top tread beneath the arch</text>
+<text x="1148" y="91" text-anchor="end" font-size="17" fill="#b2c8c5">Plan   ·   same scale   ·   mm</text>
+<path d="M52 116H1148M600 136V682M52 472H1148" stroke="#446065"/>
+<text x="52" y="157">CXVIII</text><text x="652" y="157" fill="#f4c78b">CXIX</text>
+<g stroke="#95b5b3" stroke-width="2" fill="url(#metal)">
+<path d="M92 400h349.26l78.09 -156.79h-349.26Z"/>
+<path d="M664 400H1104V192H664Z" stroke="#e5c28d"/>
+</g>
+<path d="M92 400H441.26M664 400H1104" stroke="#f8d79d" stroke-width="5"/>
+<path d="M143 400A51 51 0 0 0 114.7 354.4M697 400V367H664" stroke="#ebc38a" stroke-width="2" fill="none"/>
+<g fill="#f9d497" font-weight="bold"><text x="149" y="364">63.5°</text><text x="713" y="367">90°</text></g>
+<g text-anchor="middle"><text x="267" y="434">349.3</text><text x="884" y="434">440</text></g>
+<g fill="#bed0cc" font-size="17"><text x="1120" y="303">208</text><text x="92" y="210">Offset  78.1</text></g>
+<path d="M92 375V224H170.1V244" stroke="#b2c8c5" stroke-dasharray="4 4" fill="none"/>
+<text x="52" y="511">Riser foot   ·   enlarged section</text><text x="652" y="511">Lower lip extended by 6 mm</text>
+<path d="M76 536h74v46H76ZM676 536h74v106H676Z" fill="#d2aa75"/>
+<path d="M52 607H230V658H52ZM652 607H830V658H652Z" fill="#668986"/>
+<path d="M676 607H750V642H676Z" fill="url(#joint)"/>
+<g stroke="#e2c18d" stroke-width="1.5" fill="none"><path d="M151 582H196V607M751 642H794V607"/></g>
+<text x="260" y="600">2.5 mm gap</text><text x="860" y="600">3.5 mm overlap</text>
+<g font-size="16" fill="#b2c8c5"><text x="52" y="691">Front edges aligned for comparison</text><text x="652" y="691">Dimensions from the Blender study</text></g>
+</g>
+</svg>

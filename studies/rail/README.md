@@ -37,6 +37,10 @@ blender -b --factory-startup --disable-autoexec Valadilene-v84.2.blend --python-
 
 Look to the **left** of the large column in 187. There are two flights on this side of the engine. The one under the arch has seven treads. The five beside the wheel belong to a different opening. The tall stairs in 155 and 176 are on the platform.
 
+[![The upper tread and a section through the riser foot before and after the repair](tread.svg)](tread.svg)
+
+The plan above rotates each tread until its front edge is horizontal. The old back edge was displaced about 78 mm along that line. The enlarged section shows the joint at the bottom of a riser.
+
 The seven old tread tops were parallelograms. The [new flight](../rebuild/footboard.py) has rectangular treads 440 mm across, 208 mm deep and 42 mm thick. Consecutive tops rise by 161 mm. Each riser used to end about 2.5 mm above the tread below. Its lower edge now sits 3.5 mm inside that tread. Both upper handrail sockets keep their positions in the arch.
 
 The dimensions and 43° plan angle are modelling choices. The reference does not establish them. The cab wall still covers more of the station on the left of 187 than expected. We kept that wall, the adjacent carriage and the numbered camera.
