@@ -2,6 +2,18 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Factory threshold · CXVIII
+
+[Inspect the doorway](../studies/canopy/README.md#the-door-in-cxviii) in 066 and scene 08. Start from the v84.2 release or use the second command on a trusted CXVII copy saved in scene 01. Choose a fresh output name.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXVIII.blend --variant CXVIII
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXVII.blend --python-exit-code 1 -P studies/rebuild/threshold.py -- Valadilene-CXVIII.blend
+```
+
+The reopened layout check covers the keystone, all 72 slabs and the original material of every sampled quay face sharing the same meshes as the door hardware.
+
 ## Factory entrance · CXVII
 
 [Inspect the posts](../studies/canopy/README.md#eight-posts-in-cxvii) in views 065–067. Start with the v84.2 release and a new output path.

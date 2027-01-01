@@ -62,7 +62,12 @@ def _template(objects):
     points, faces, style = [], [], []
     for slot, key in enumerate(SOURCES):
         obj = objects[key]
-        assert len(obj.data.materials) == 1 and not obj.modifiers and not obj.parent
+        # Two meshes also contain collars at the mill door. CXVIII
+        # gives those a second finish. Every quay face must keep slot zero.
+        assert not obj.modifiers and not obj.parent
+        if len(obj.data.materials) != 1:
+            assert slot in (2, 3) and len(obj.data.materials) == 2
+            assert obj.data.materials[1].name.startswith('CXVIII · Portail / ')
         if key == IRON:
             indices = list(range(BAY, BAY+STRIDE))
         else:
@@ -76,6 +81,7 @@ def _template(objects):
         for poly in obj.data.polygons:
             ring = tuple(poly.vertices)
             if any(i in remap for i in ring):
+                assert poly.material_index == 0, key
                 assert all(i in remap for i in ring), key
                 faces.append(tuple(remap[i] for i in ring))
                 style.append((slot, poly.use_smooth))

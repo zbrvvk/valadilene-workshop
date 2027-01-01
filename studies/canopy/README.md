@@ -57,3 +57,13 @@ Open scene 08 at **Street · Between the pillars** to see the spacing from under
 | 067 | 3 0 0 0 | 0 1 2 0 | 6/24 |
 
 Only three posts return a hit from 067. From the door all eight do. The right row still looks crowded in 066. Which two posts should separate more? A marked crop would help settle [#2](https://github.com/zbrvvk/valadilene-workshop/issues/2).
+
+## The door in CXVIII
+
+[![The eight posts and tapered keystone in 066](threshold.webp)](threshold.webp)
+
+The pale and dark squares in the [earlier view](posts.webp) came partly from smooth shading across the sides and tops of the paving blocks. The 72 slab tops now stay flat. A continuous stone finish crosses the joints, with darker edges following each individual block. The porch still has its 77 mm step down to the approach.
+
+[![The right row seen from under the short canopy in scene 08](inner.webp)](inner.webp)
+
+The keystone widens from 412 mm to 630 mm towards the top. Its size is an estimate. The iron rings lost some of their shine. None of the post centres moved. Compare this side angle with [the full view from 067 in CXVII](bridge.webp) before judging the distance between them.

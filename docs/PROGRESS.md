@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 1 January 2027 · Light on the paving
+
+[CXVIII](BUILD.md#factory-threshold--cxviii) changes the shape of the keystone and fixes shading across the paving at the mill. [View 066 and a close side angle](../studies/canopy/README.md#the-door-in-cxviii) show how the posts meet the doorway. The home page now shows [067 after the hood repair](../studies/canopy/bridge.webp).
+
 ## 1 January 2027 · Under the factory porch
 
 [CXVII](BUILD.md#factory-entrance--cxvii) adds the two missing intermediate pairs of uprights. [Compare the door and the three sight lines](../studies/canopy/README.md#eight-posts-in-cxvii). The 96 earlier camera placements are unchanged. Two new views let you look along the rows in scene 08.

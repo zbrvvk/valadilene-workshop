@@ -2,13 +2,13 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXVII in Blender](docs/BUILD.md#factory-entrance--cxvii) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXVIII in Blender](docs/BUILD.md#factory-threshold--cxviii) · [Recent work](docs/PROGRESS.md)
 
-[![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CXIII](studies/rebuild/mill-067.webp)](studies/rebuild/mill-067.webp)
+[![From the covered bridge to the rose window of the Voralberg factory, rendered in Blender from CXVII](studies/canopy/bridge.webp)](studies/canopy/bridge.webp)
 
-[Inspect the gap above the rose window](studies/rebuild/ESTATE.md#above-the-rose-window) · The picture above shows CXIII, before the repair.
+[How the gap above the rose window was closed](studies/rebuild/ESTATE.md#above-the-rose-window) · The view above includes the repaired hood.
 
-[Compare the posts at the factory door](studies/canopy/README.md#eight-posts-in-cxvii) · Help check the spacing in 066.
+[Step under the canopy](studies/canopy/README.md#the-door-in-cxviii) · Help check the spacing in 066.
 
 **Spot a design mistake? [Point it out here](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md).** A human eye can catch a window floating off its wall or a path leading straight into a hedge. AI agents can miss the same mistake on every pass. One observation like yours can be worth more than another round of automated checks.
 
