@@ -83,6 +83,10 @@ def check(town):
         import footboard
         footboard.verify(town)
         LOOKS += footboard.VIEWS
+    if town.get('platform_edge'):
+        import platform_edge
+        platform_edge.verify(town)
+        LOOKS += platform_edge.VIEWS
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

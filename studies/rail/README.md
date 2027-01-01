@@ -62,3 +62,19 @@ The dimensions and 43° plan angle are modelling choices. The reference does not
 [![From between the engine and the carriage in scene 08, the cab wall and the edge of the platform](engine.webp)](engine.webp)
 
 The reopened layout check tests all seven tread shapes, fourteen side contacts, six risers, the landing and both ends of both rails. The clearance to the platform is a separate question. [Issue #4](https://github.com/zbrvvk/valadilene-workshop/issues/4) still needs an identifiable frame.
+
+## The gap at the platform in CXX
+
+The **five steps beside the wheel** had their leading edges directly above one another. Looking along the train revealed a second problem. The nearest lip was about 760 mm from the platform cap.
+
+In [CXX](../../docs/BUILD.md#platform-edge--cxx) the top tread stays put. Each successive tread reaches 100 mm farther towards the platform. The lower one gains 400 mm, and the platform edge extends 170 mm towards the train. This leaves about **190 mm** in plan. The other flight under the arch keeps its CXIX geometry.
+
+| Measurement in Blender | CXIX | CXX |
+|---|---:|---:|
+| Bottom tread lip, X | −30.067 m | −29.667 m |
+| Outer edge of stone cap, X | −29.308 m | −29.478 m |
+| Vertical rise between treads | 244 mm | 244 mm |
+
+The [layout check](../rebuild/platform_edge.py) measures the horizontal gap in 24 places, checks the five treads against both sides and their trim, and checks all 88 stud seats along the cap. The studs previously began half a millimetre above the stone. Their bases now extend about one millimetre into it.
+
+In scene 08 look down from **Street · Platform edge**, then face both doors in **Street · Boarding the train**. **Street · Along the footboards** looks back towards the carriage from the wheel side. These dimensions describe our stationary model. The exact spacing in the original remains uncertain.

@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 1 January 2027 · From the wheel to the platform
+
+The [five wheel-side treads](../studies/rail/README.md#the-gap-at-the-platform-in-cxx) now step out towards the platform in [CXX](BUILD.md#platform-edge--cxx). The bottom lip and stone cap are about 190 mm apart. The tread under the arch belongs to the other staircase.
+
 ## 1 January 2027 · A second look at the cab
 
 [CXIX](BUILD.md#locomotive-steps--cxix) squares the seven steps under the arch. The six risers now meet the treads below. [Where to stand](../studies/rail/README.md#rear-flight-in-cxix) gives two additional sight lines. The wall visible on the left of 187 is still under review.

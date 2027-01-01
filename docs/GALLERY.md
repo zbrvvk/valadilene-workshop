@@ -1,6 +1,6 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#locomotive-steps--cxix)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#platform-edge--cxx)
 
 ## From the bridge to the factory door
 

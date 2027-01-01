@@ -2,6 +2,18 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Platform edge · CXX
+
+[Inspect the gap at the wheel-side entrance](../studies/rail/README.md#the-gap-at-the-platform-in-cxx). Use Blender 4.3.2 with a fresh destination. Choose the first command for the v84.2 release or the second for an existing trusted CXIX file saved in scene 01.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXX.blend --variant CXX
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXIX.blend --python-exit-code 1 -P studies/rebuild/platform_edge.py -- Valadilene-CXX.blend
+```
+
+The incremental file passed the bank, layout, walk, plan and street checks after reopening. All 100 previous camera placements were retained. The three new inspection angles bring the index to 103.
+
 ## Locomotive steps · CXIX
 
 [Find both stairs in 187](../studies/rail/README.md#rear-flight-in-cxix). Use the first command for a fresh rebuild from the release, or the second for a trusted CXVIII saved in scene 01. Each requires a new output path.
