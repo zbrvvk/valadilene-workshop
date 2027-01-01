@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 1 January 2027 · From the release to the mill
+
+We rebuilt [CXVI](BUILD.md#mill-hood--cxvi) from v84.2 in one run. After reopening, the ramp, cart, dormer and mill checks passed. The camera tables agree across both routes. The object inventories still differ.
+
 ## 31 December 2026 · Above the factory window
 
 [The narrow gap in 067](../studies/rebuild/ESTATE.md#above-the-rose-window) led to a fitted closure under the arched hood. Rebuilding from the release also exposed a 12.583 mm gap below the garden cart. The ladder stage now checks and seats the cart before adding the upper sections.

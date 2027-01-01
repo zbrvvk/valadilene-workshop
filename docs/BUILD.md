@@ -16,7 +16,7 @@ Or upgrade a trusted CXV file saved in scene 01
 blender -b --disable-autoexec Valadilene-CXV.blend --python-exit-code 1 -P studies/rebuild/hood.py -- Valadilene-CXVI.blend
 ```
 
-The reopened incremental build passed the bank, layout, walk, plan and street checks. In scene 08 select **Street · Rose window hood**. The numbered cameras stay in place. The release route has been verified through CXV. Its final CXVI check still needs confirmation.
+The reopened incremental build passed the bank, layout, walk, plan and street checks. In scene 08 select **Street · Rose window hood**. The numbered cameras stay in place. We ran the complete CXVI builder from the published v84.2 file with Blender 4.3.2 on 1 January 2027. The builder corrected the 12.583 mm wheel gap and all five checks passed after reopening. The [96 camera rows](../studies/rebuild/hood-cameras.csv) match the working copy byte for byte. The release build contains 7,713 objects and the working copy 7,721. There are differences in geometry, reserve objects, materials and lighting. Use the release build when comparing two independent runs.
 
 ## Dormer copper · CXV
 
