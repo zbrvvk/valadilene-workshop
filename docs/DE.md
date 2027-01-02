@@ -1,6 +1,6 @@
 # Valadilène in Syberia (2002) · 3D-Modell in Blender
 
-[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXXVII erstellen](BUILD.md#hotel-bend--cxxvii)
+[Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXXVIII erstellen](BUILD.md#canal-and-church-climb--cxxviii)
 
 [![Unter dem Vordach am Fabrikeingang · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
 

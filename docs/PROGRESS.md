@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 2 January 2027 · Canal and church climb
+
+The near bank no longer hides the bridge in view 102. The climb towards the church has a broken rock face beside the bend. [CXXVIII](BUILD.md#canal-and-church-climb--cxxviii)
+
 ## 2 January 2027 · Hotel bend
 
 The two successive pinch points in front of the hotel have been replaced by a single taper towards the canal. [CXXVII](BUILD.md#hotel-bend--cxxvii)

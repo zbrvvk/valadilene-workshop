@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Canal and church climb · CXXVIII
+
+[Source](../studies/rebuild/scree.py) · [View](../studies/rebuild/canal-return.webp)
+
+In scene 01 look back from **102**. In CXXVII all 825 test rays from that camera struck the east bank first. After cutting back the spur, all 825 clear it for the first seven metres. Separate geometric tests hit the bridge deck 192 times and the river surface 395 times. A line can intersect both. All six rock masses still meet the terrain. The summit is unchanged.
+
+In scene 04 select the numbered **179** for the original view. The near slope now has 32 connected or grounded outcrops and 24,511 grass blades with tested roots. The wide church body is still conspicuous behind the tower. The rock shapes are estimates.
+
+Use Blender 4.3.2 and a fresh output path. Choose one command. For the incremental build start in scene 01.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXVIII.blend --variant CXXVIII
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXXVII.blend --python-exit-code 1 -P studies/rebuild/scree.py -- Valadilene-CXXVIII.blend
+```
+
 ## Hotel bend · CXXVII
 
 [Source](../studies/rebuild/hotel_bend.py) · [View](../studies/rebuild/hotel-bend.webp)

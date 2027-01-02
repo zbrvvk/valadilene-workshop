@@ -1,6 +1,12 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#hotel-bend--cxxvii)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#canal-and-church-climb--cxxviii)
+
+## Canal and church climb
+
+[![The bridge and the hotel seen from the east bank in 102](../studies/rebuild/canal-return.webp)](../studies/rebuild/canal-return.webp)
+
+The near bank no longer hides the bridge in view 102. The climb towards the church has a broken rock face beside the bend. [CXXVIII](BUILD.md#canal-and-church-climb--cxxviii)
 
 ## Hotel bend
 

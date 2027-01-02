@@ -103,6 +103,9 @@ def check(town):
     if town.get('hotel_bend'):
         import hotel_bend
         new -= hotel_bend.verify(town)
+    if town.get('broken_slope'):
+        import scree
+        new -= scree.verify(town)
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

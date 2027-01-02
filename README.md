@@ -2,7 +2,7 @@
 
 An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 2002).
 
-[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXXVII in Blender](docs/BUILD.md#hotel-bend--cxxvii) · [Recent work](docs/PROGRESS.md)
+[Town plan](docs/TOWN.md#the-town-in-cviii) · [Paths from the fountain](studies/rebuild/ESTATE.md) · [Build CXXVIII in Blender](docs/BUILD.md#canal-and-church-climb--cxxviii) · [Recent work](docs/PROGRESS.md)
 
 ## Valadilène after the rain
 
