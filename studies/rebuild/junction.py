@@ -125,10 +125,17 @@ def check():
     count = len(mesh.vertices)//12
     assert 900 < count < 1450 and len(mesh.polygons) == count*10
     assert all(f.normal.z > .98 for f in list(mesh.polygons)[9::10])
+    revised = bpy.context.scene.get('hotel_bend')
+    if revised:
+        import hotel_bend
     for v in mesh.vertices:
         x,y,z = v.co
         a,b = limits(x)
-        assert a-.002 < y < b+.002 and -.046 <= z <= .012, v.co
+        cap = .012
+        if revised:
+            a,b = hotel_bend.road.south(x),hotel_bend.north(x)
+            cap = .056
+        assert a-.002 < y < b+.002 and -.046 <= z <= cap, v.co
     print('Bridge approach, new sandstone setts', count)
 
 

@@ -330,11 +330,13 @@ def haze(town):
         mat.node_tree.links.new(mix.outputs[0],density)
 
 
-def check_lane(town):
+def check_lane(town, edge=north):
     # Sample the complete visible mesh set across the approach. Stop
     # before the bridge lamps and stone sockets start to frame the deck.
     vertices,faces,owners = [],[],[]
     left,right = (-7.75,-13.31,-.2),(9.15,-3.5,2.1)
+    if town.get('hotel_bend'):
+        right = (9.15,-2.82,2.1)
     for obj in town.objects:
         if (obj.type!='MESH' or not obj.visible_get() or obj.hide_render
                 or not obj.visible_camera or not len(obj.data.polygons)
@@ -354,11 +356,14 @@ def check_lane(town):
     tree = BVHTree.FromPolygons(vertices,faces,all_triangles=True)
     samples = 0
     for x in np.linspace(-7.70,9.14,222):
-        for y in np.linspace(south(x)+.10,north(x)-.10,153):
+        for y in np.linspace(south(x)+.10,edge(x)-.10,153):
             hit,_,index,_ = tree.ray_cast((x,y,2),(0,0,-1),2.3)
             assert hit is not None,(x,y)
             assert -.04<hit.z<.10,(x,y,hit.z,owners[index])
             samples += 1
+    if town.get('hotel_bend'):
+        import hotel_bend
+        hotel_bend.footway(tree,owners)
     print('Road surface samples, including planting and street furniture:',samples)
 
 
@@ -372,17 +377,20 @@ def verify(town):
         assert obj.visible_get() and not obj.hide_render
     def heightmap(obj):
         return BVHTree.FromPolygons(_coords(obj),_faces(obj),all_triangles=True)
+    edge = north
+    if town.get('hotel_bend'):
+        from hotel_bend import north as edge
     asphalt = heightmap(frames[ROAD])
     count = 0
     for x in np.linspace(-7.70,9.46,173):
-        lo,hi = south(x),north(x)
+        lo,hi = south(x),edge(x)
         for y in np.linspace(lo+.09,hi-.09,41):
             hit = asphalt.ray_cast((x,y,.5),(0,0,-1),.65)[0]
             assert hit and -.04<hit.z<.055,(x,y,hit)
             count += 1
     print('Grand-Rue: deck samples',count,'widths',
-          [round(north(x)-south(x),3) for x in (-7.73,0.,2.5,6.,9.3)],flush=True)
-    check_lane(town)
+          [round(edge(x)-south(x),3) for x in (-7.73,0.,2.5,6.,9.3)],flush=True)
+    check_lane(town,edge)
     return cameras
 
 

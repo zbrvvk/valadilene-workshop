@@ -100,6 +100,9 @@ def check(town):
     if town.get('roof_profile'):
         import roof_profile
         new -= roof_profile.verify(town)
+    if town.get('hotel_bend'):
+        import hotel_bend
+        new -= hotel_bend.verify(town)
     assert len(new) == len(LOOKS) and street.camera in new
     for label, eye, target, lens in LOOKS:
         view = street.objects['Street · ' + label]

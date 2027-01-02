@@ -61,7 +61,20 @@ def check():
 
     x,y,z,who = _surface(HOTEL_FLOOR, -7.25,-4.75,-6.26,-.24)
     # Separate the sloping kerb and the level forecourt from the traffic lane.
-    lane = y[:,None] < np.array([limits(a)[1] for a in x])[None,:]
+    def hotel_edge(a):
+        return limits(a)[1]
+    if bpy.context.scene.get('hotel_bend'):
+        from hotel_bend import north as hotel_edge
+    inset = np.array([hotel_edge(a) for a in x])[None,:]-y[:,None]
+    lane = inset>0
+    if bpy.context.scene.get('hotel_bend'):
+        # Each straight curb stone is a chord of the smooth boundary.
+        # Check the overlap separately at the actual face, including the
+        # two points within 0.4 mm of the mathematical edge.
+        rim = lane & (who==HOTEL_FLOOR.index('Pont • terre humide | bordPont'))
+        assert inset[rim].max(initial=0)<.0006
+        assert (z[rim]<.113).all()
+        lane &= ~rim
     walk = np.broadcast_to(y[:,None] >= -3.75, z.shape)
     assert -.025 < z.min() and z.max() < .113
     assert z[lane].max() < .012 and np.mean(who[lane]==0) > .80

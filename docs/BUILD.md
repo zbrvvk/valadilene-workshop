@@ -2,6 +2,22 @@
 
 [Workshop](../README.md) · [Camera index](VIEWS.md) · [Gallery](GALLERY.md) · [Render a still](ANGLES.md)
 
+## Hotel bend · CXXVII
+
+[Source](../studies/rebuild/hotel_bend.py) · [View](../studies/rebuild/hotel-bend.webp)
+
+Compare **Street · Approach to the bridge** in scene 08. From the previous kink to the hotel the carriageway now tapers from 8.72 to 8.54 m. Sandstone courses rise into the bend and break through the wet surface at different depths. The [cross-sections](../studies/rebuild/STREET.md#hotel-bend-in-cxxvii) explain the assumptions.
+
+Checks cover 33,966 road samples and 18,361 points at the hotel edge. All 109 camera transforms were preserved. The reverse view 102 renders nearly black in this build. Camera positions alone do not establish visibility.
+
+Use Blender 4.3.2 and a fresh output path. Choose one command. For the incremental build start in scene 01.
+
+```sh
+python3 studies/rebuild/build.py Valadilene-v84.2.blend Valadilene-CXXVII.blend --variant CXXVII
+# Alternatively
+blender -b --disable-autoexec Valadilene-CXXVI.blend --python-exit-code 1 -P studies/rebuild/hotel_bend.py -- Valadilene-CXXVII.blend
+```
+
 ## North frontage · CXXVI
 
 [Source](../studies/rebuild/roof_profile.py) · [Front elevation](../studies/rebuild/north-frontage.webp)

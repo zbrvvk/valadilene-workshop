@@ -2,6 +2,18 @@
 
 [Home](../../README.md) · [Build CXXIV](../../docs/BUILD.md#grand-rue--cxxiv) · [Reproduce the measurements](street_sections.py) · [Street geometry](street_scale.py)
 
+## Hotel bend in CXXVII
+
+[![Street · Approach to the bridge before and after the apron change](hotel-bend.webp)](hotel-bend.webp)
+
+*CXXVI on the left, CXXVII on the right. Look at the line where the pale pavement joins the hotel corner.*
+
+The lower curb now follows one continuous bend. At x = −4 m, the available width rises from 7.61 to 8.72 m. At x = 0 m it measures 8.54 m. Both ends of the bend, the opposite curb and the bridge stay in place. This is a modelling choice. Neither 173 nor its neighbouring inspection view establishes the exact edge behind the camera.
+
+The first marker on the narrower riverside walk moved 67 mm along the path. A 1.20 m strip on the hotel apron now passes the obstruction test up to the transition. The test samples heights, including curb stones. It does not establish level access along the entire canal.
+
+[Inspect the mesh change](hotel_bend.py) · [Build CXXVII](../../docs/BUILD.md#hotel-bend--cxxvii)
+
 ## Across from the bakery
 
 [![Bakery, house with three bays and the recessed row in the model](bakery.webp)](bakery.webp)
@@ -47,9 +59,9 @@ These are horizontal sections of the proposed model. The original images alone d
 
 [![Plan of the lower approach with six measured widths, the previous two sections and a dashed alternative](hotel-plan.svg)](hotel-plan.svg)
 
-There is still a kink on the hotel side. From west to east the model narrows from 8.80 to 7.61 m at x = −4, opens back out to 8.42 m near x = 0.41, then narrows again towards the bridge. The straight part of the old apron meets the new curve at x = −4. Its slope changes abruptly. A smooth approach would be plausible here, but the existing sidewalk also needs room.
+CXXIV still had a kink on the hotel side. From west to east the model narrows from 8.80 to 7.61 m at x = −4, opens back out to 8.42 m near x = 0.41, then narrows again towards the bridge. The straight part of the old apron meets the new curve at x = −4. Its slope changes abruptly. A smooth approach would be plausible here, but the existing sidewalk also needs room.
 
-The dashed line tests a single smooth transition from (−7.73, −4.18) to (1.17832, −4.3995), leaving the bank opposite unchanged. At x = −4 it would widen the road to 8.72 m and take **1.11 m** out of the paved apron. This alternative exists only on the drawing. It has no effect on the saved model.
+The dashed line tests a single smooth transition from (−7.73, −4.18) to (1.17832, −4.3995), leaving the bank opposite unchanged. At x = −4 it would widen the road to 8.72 m and take **1.11 m** out of the paved apron. CXXVII implements this alternative.
 
 From **Street · Road to the canal** the existing edge at x = −4 and z = 0.16 projects to (1123, 1152), well outside the 800 × 600 frame. Even perfect agreement with the five curb marks farther east cannot settle the question. Look back from 102 or east from **Street · Approach to the bridge**. Can you identify the hotel-side edge just before the bend?
 

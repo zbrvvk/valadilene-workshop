@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Gallery](GALLERY.md) · [Camera index](VIEWS.md) · [Released model](BUILD.md)
 
+## 2 January 2027 · Hotel bend
+
+The two successive pinch points in front of the hotel have been replaced by a single taper towards the canal. [CXXVII](BUILD.md#hotel-bend--cxxvii)
+
 ## 2 January 2027 · North frontage
 
 The roof edges now project over both upper bays. Use **Street · Bakery from opposite pavement** to inspect the roof depth. [CXXVI](BUILD.md#north-frontage--cxxvi)

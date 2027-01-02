@@ -1,6 +1,12 @@
 # Inside Valadilène
 
-[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#north-frontage--cxxvi)
+[Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#hotel-bend--cxxvii)
+
+## Hotel bend
+
+[![Before and after the change to the hotel pavement](../studies/rebuild/hotel-bend.webp)](../studies/rebuild/hotel-bend.webp)
+
+The two successive pinch points in front of the hotel have been replaced by a single taper towards the canal. [CXXVII](BUILD.md#hotel-bend--cxxvii)
 
 ## The roofline from the opposite pavement
 
