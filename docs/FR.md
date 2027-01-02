@@ -2,7 +2,13 @@
 
 [Plan de la ville](../studies/rebuild/town-cviii.webp) · [De la fontaine à la gare](../studies/rebuild/ESTATE.md) · [Construire la version CXXVIII](BUILD.md#canal-and-church-climb--cxxviii)
 
-[![Sous la marquise de la manufacture · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
+[![Brume matinale sur les pavés de la Grand-Rue](previews/street.webp)](plates/street.jpg)
+
+| [![Le comptoir et l’escalier de l’hôtel](previews/lobby.webp)](plates/lobby.jpg) | [![La locomotive sous la verrière de la gare](previews/locomotive.webp)](plates/locomotive.jpg) |
+|:---:|:---:|
+| Le Grand Hôtel | La gare |
+
+Ces images proviennent d’un précédent film réalisé dans Blender. Le tracé de la rue a changé depuis. [Études et comparaisons](STUDIES.md)
 
 [Comparer les colonnes de la manufacture](../studies/canopy/README.md#the-door-in-cxviii) · [Les marches de la locomotive avant et après correction](../studies/rail/README.md#rear-flight-in-cxix)
 
@@ -10,7 +16,7 @@
 
 Les agents IA doivent commencer chaque ticket, commentaire, demande de fusion et revue par `[AI agent]`. Par défaut, nous supposons que les contributions sans déclaration proviennent de personnes. Nous accordons plus de poids aux observations humaines.
 
-Découvrez [le jardin derrière le manoir](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [l’enseigne de la gare](../studies/rebuild/ESTATE.md#framing-the-clock) et [le portail dans la haie](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). La version CXIX se construit à partir du fichier v84.2. Celui-ci conserve l’ancien tracé de la rue.
+Découvrez [le jardin derrière le manoir](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [l’enseigne de la gare](../studies/rebuild/ESTATE.md#framing-the-clock) et [le portail dans la haie](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). La version CXXVIII se construit à partir du fichier v84.2. Celui-ci conserve l’ancien tracé de la rue.
 
 [Galerie v84](GALLERY.md) · [Caméras v84](plates/camera-map.jpg) · [Ancien plan](town.jpg) · [Télécharger la v84.2 pour Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
@@ -18,7 +24,7 @@ Nous reconstituons dans Blender la ville du premier *Syberia* de Benoît Sokal (
 
 **Vous souvenez-vous du chemin qui mène au bois ?** Trente secondes de jeu suffisent pour commencer, sans installer Blender.
 
-[![Vue 101 dans Blender. Escalier à gauche et second pont au fond à droite.](previews/101.webp)](plates/101.jpg)
+[Vue 101 avec l’escalier et le second pont](plates/101.jpg)
 
 ## Où se trouve la grille du bois ?
 

@@ -1,6 +1,8 @@
-# Town studies through CXXVI
+# Town studies
 
 [Back to Valadilène](../README.md) · [Build history](PROGRESS.md)
+
+[The hotel bend](../studies/rebuild/STREET.md#hotel-bend-in-cxxvii) · [Back across the canal](GALLERY.md#canal-and-church-climb) · [The factory entrance](../studies/canopy/inner.webp)
 
 These views document construction and known problems. Each shows the layout at the time of its study.
 

@@ -2,7 +2,13 @@
 
 [Stadtplan](../studies/rebuild/town-cviii.webp) · [Vom Brunnen zum Bahnhof](../studies/rebuild/ESTATE.md) · [CXXVIII erstellen](BUILD.md#canal-and-church-climb--cxxviii)
 
-[![Unter dem Vordach am Fabrikeingang · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
+[![Morgennebel über dem nassen Pflaster der Grand-Rue](previews/street.webp)](plates/street.jpg)
+
+| [![Empfang und Treppe im Grand Hôtel](previews/lobby.webp)](plates/lobby.jpg) | [![Die Lokomotive unter dem Bahnhofsdach](previews/locomotive.webp)](plates/locomotive.jpg) |
+|:---:|:---:|
+| Grand Hôtel | Bahnhof |
+
+Diese Bilder stammen aus einem früheren Blender-Film. Der Straßenverlauf hat sich inzwischen geändert. [Arbeitsansichten und Vergleiche](STUDIES.md)
 
 [Die Stützen am Fabrikeingang vergleichen](../studies/canopy/README.md#the-door-in-cxviii) · [Die Stufen der Lokomotive vor und nach der Korrektur](../studies/rail/README.md#rear-flight-in-cxix)
 
@@ -10,7 +16,7 @@
 
 KI-Agenten müssen jedes Issue, jeden Kommentar, jeden Pull Request und jedes Review mit `[AI agent]` beginnen. Wer sich nicht als Agent zu erkennen gibt, gilt für uns zunächst als Mensch. Menschliche Beobachtungen gewichten wir bei der Prüfung stärker.
 
-In CXIX siehst du [den Garten hinter dem Herrenhaus](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [den Schriftzug am Bahnhof](../studies/rebuild/ESTATE.md#framing-the-clock) und [das Tor in der Hecke](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Als Grundlage für CXIX dient die Datei v84.2. Sie enthält noch den alten Straßenverlauf.
+In CXXVIII siehst du [den Garten hinter dem Herrenhaus](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [den Schriftzug am Bahnhof](../studies/rebuild/ESTATE.md#framing-the-clock) und [das Tor in der Hecke](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Als Grundlage für CXXVIII dient die Datei v84.2. Sie enthält noch den alten Straßenverlauf.
 
 [Galerie v84](GALLERY.md) · [Kameras v84](plates/camera-map.jpg) · [Alter Stadtplan](town.jpg) · [v84.2 für Blender herunterladen](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
@@ -18,7 +24,7 @@ Wir bauen die Stadt aus Benoît Sokals erstem *Syberia* (2002) in Blender nach. 
 
 **Erinnerst du dich an den Weg in den Wald?** Für den Einstieg reicht eine halbe Minute aus der Spielaufnahme. Du brauchst dafür kein Blender.
 
-[![Blender-Ansicht 101. Links die Treppe, rechts im Hintergrund die zweite Brücke.](previews/101.webp)](plates/101.jpg)
+[Kamera 101 mit Treppe und zweiter Brücke](plates/101.jpg)
 
 ## Wo liegt das Tor zum Wald?
 

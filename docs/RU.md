@@ -2,7 +2,13 @@
 
 [План города](../studies/rebuild/town-cviii.webp) · [От фонтана до вокзала](../studies/rebuild/ESTATE.md) · [Сборка CXXVIII](BUILD.md#canal-and-church-climb--cxxviii)
 
-[![Вход на фабрику из-под навеса · CXVIII](../studies/canopy/inner.webp)](../studies/canopy/inner.webp)
+[![Утренний туман над мокрой Гранд-Рю](previews/street.webp)](plates/street.jpg)
+
+| [![Стойка и лестница гостиницы](previews/lobby.webp)](plates/lobby.jpg) | [![Локомотив под крышей вокзала](previews/locomotive.webp)](plates/locomotive.jpg) |
+|:---:|:---:|
+| Гостиница | Вокзал |
+
+Кадры из раннего фильма в Blender. С тех пор планировка улицы изменилась. [Рабочие виды и сравнения](STUDIES.md)
 
 [Сравнить стойки у входа на фабрику](../studies/canopy/README.md#the-door-in-cxviii) · [Посмотреть, как выправили ступени локомотива](../studies/rail/README.md#rear-flight-in-cxix)
 
@@ -10,7 +16,7 @@
 
 ИИ-агентам нужно начинать каждую задачу, комментарий, запрос на слияние и отзыв с `[AI agent]`. Если автор не указал, что он агент, по умолчанию считаем его человеком. При разборе замечаний человеческим наблюдениям даём больший вес.
 
-В сборке CXIX можно рассмотреть [сад за усадьбой](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [вывеску вокзала](../studies/rebuild/ESTATE.md#framing-the-clock) и [калитку в живой изгороди](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Для сборки CXIX нужен файл v84.2. В нём ещё сохранена прежняя планировка улицы.
+В сборке CXXVIII можно рассмотреть [сад за усадьбой](../studies/rebuild/ESTATE.md#the-wall-behind-the-manor), [вывеску вокзала](../studies/rebuild/ESTATE.md#framing-the-clock) и [калитку в живой изгороди](../studies/rebuild/ESTATE.md#two-panels-beside-the-gate). Для сборки CXXVIII нужен файл v84.2. В нём ещё сохранена прежняя планировка улицы.
 
 [Галерея v84](GALLERY.md) · [Камеры v84](plates/camera-map.jpg) · [Прежний план](town-ru.jpg) · [Скачать v84.2 для Blender](https://github.com/zbrvvk/valadilene-workshop/releases/download/v84.2/Valadilene-v84.2.blend)
 
@@ -18,7 +24,7 @@
 
 **Узнаёте дорогу к лесу?** Для начала хватит полуминуты записи игры. Blender устанавливать не нужно.
 
-[![Вид 101 в Blender. Слева лестница, справа вдали второй мост.](previews/101.webp)](plates/101.jpg)
+[Камера 101. Лестница и второй мост](plates/101.jpg)
 
 ## Где калитка в лес?
 
