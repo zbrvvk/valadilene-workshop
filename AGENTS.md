@@ -59,3 +59,5 @@ Respect [the rights notes](RIGHTS.md). Keep game frames, extracted assets, priva
 ## Front page
 
 Keep drafts, diagrams and comparisons in the linked studies. Before featuring a location, check street width, building proportions, rooflines and ground contact against the references from at least two angles. Fix visible gaps in the model first. Inspect the full render and the thumbnail. Label older film stills so readers can distinguish them from the current layout.
+
+The root page and the three translated introductions share one selection. Keep previews in `docs/previews/` and the matching full-size JPEGs in `docs/plates/` under the same base name. After inspecting both sizes, record each Git blob ID in [front-page.json](docs/front-page.json) in display order. Run `git hash-object docs/previews/NAME.webp docs/plates/NAME.jpg` for the two IDs. Update all four introductions together and run `python3 -I tools/check.py`. This catches file replacements under an existing name. The visual review still matters.

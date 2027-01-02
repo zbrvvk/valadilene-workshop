@@ -1,4 +1,5 @@
 """Validate proposal data without opening a model, evaluating code or fetching URLs."""
+import hashlib
 import json
 import math
 import re
@@ -31,7 +32,36 @@ def load_proposal(path):
     require(type(v) is list and len(v)==3 and all(type(x) in (int,float) and abs(x)<=500 and math.isfinite(x) for x in v) and any(v), 'Use a nonzero XYZ displacement up to 500 mm per axis')
     return p
 
+def check_front_pages():
+    """Catch accidental changes to the images selected for the four introductions."""
+    approved = json.loads((ROOT / 'docs/front-page.json').read_text(encoding='utf8'),
+                          object_pairs_hook=unique)
+    require(approved, 'The front page has no selected stills')
+    for rel, expected in approved.items():
+        path = (ROOT / 'docs' / rel).resolve()
+        require(path.is_relative_to(ROOT / 'docs') and path.is_file()
+                and path.stat().st_size < 8_000_000, f'Check gallery file {rel}')
+        data = path.read_bytes()
+        # Git blob identity, also available from git hash-object in a checkout.
+        header = b'blob %d\0' % len(data)
+        actual = hashlib.sha1(header+data, usedforsecurity=False).hexdigest()
+        require(actual == expected, f'Review replacement still {rel} in both sizes')
+
+    for page in ('README.md', 'docs/DE.md', 'docs/FR.md', 'docs/RU.md'):
+        source = (ROOT / page).read_text(encoding='utf8')
+        pairs = re.findall(r'\[!\[[^\]\n]+\]\(([^)\s]+)\)\]\(([^)\s]+)\)', source)
+        require(len(pairs) == source.count('![') and not re.search(r'<(?:img|picture)\b', source, re.I),
+                f'Use a linked preview with alt text on {page}')
+        prefix = 'docs/' if page == 'README.md' else ''
+        selected = [(prefix+rel, prefix+'plates/'+Path(rel).stem+'.jpg')
+                    for rel in approved if rel.startswith('previews/')]
+        require(pairs == selected and len(selected)*2 == len(approved)
+                and all(b[len(prefix):] in approved for a,b in selected),
+                f'Check the gallery order and review new stills for {page} against docs/front-page.json')
+
+
 if __name__=='__main__':
+    check_front_pages()
     for tag, name in [('v84', 'SHA256SUMS'), ('v84.1', 'v84.1.sha256'), ('v84.2', 'v84.2.sha256')]:
         require((ROOT / name).read_text(encoding='ascii').split()[0] == RELEASES[tag],
                 'Model checksum mismatch for ' + tag)
@@ -96,7 +126,7 @@ if __name__=='__main__':
 
     # Local links only. Never request a remote resource from a contribution.
     for page in ('README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'docs/DE.md', 'docs/RU.md', 'docs/FR.md', 'docs/GALLERY.md',
-                 'docs/TOWN.md', 'docs/VIEWS.md',
+                 'docs/TOWN.md', 'docs/VIEWS.md', 'docs/STUDIES.md',
                  'studies/forest/README.md', 'studies/forest/CROSSING.md', 'studies/crane/README.md',
                  'studies/fountain/README.md', 'studies/rail/README.md',
                  'docs/BUILD.md', 'docs/ANGLES.md', 'docs/RELEASE.md', 'RIGHTS.md',
