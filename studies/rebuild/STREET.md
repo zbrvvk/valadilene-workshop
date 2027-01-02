@@ -89,4 +89,24 @@ The middle column uses the original marks. For the last column, each of the four
 
 Run [mill_rays.py](mill_rays.py) in the rebuilt file to repeat the measurement.
 
+## Is the mill too small, or too far across?
+
+Stand by the hotel and look towards the bridge. The mill above the striped wall still looks too small in the model. One way to separate framing from the relative positions is to align the **two lamps at the near end of the bridge**. Use the centre of each cluster of lights, above the upright.
+
+[![Positions of the front wall and roof ornament after lining up both near lamps](mill-and-lamps.svg)](mill-and-lamps.svg)
+
+| View | Left lamp | Right lamp | Roof ornament | Wall edges | Ornament after alignment | Wall width after alignment |
+|---|---:|---:|---:|---:|---:|---:|
+| [PC 173](../../docs/VIEWS.md#cam-173) | 157 | 428 | 608 | 532–681 | 608 | 149 |
+| Blender 173 | 152 | 389 | 732 | 682–775 | 820 | 106 |
+| Street · Road to the canal | 156 | 412 | 709 | 661–748 | 742 | 92 |
+
+All entries are horizontal pixels on an 800 × 600 grid. The PC marks are approximate. Model marks use the projected centres of the three lights on each post, the mean of the copper ornament vertices and the two top corners of the front brick wall. The model coordinates were rounded to whole pixels before alignment. This explains the one-pixel difference from the roof measurement above.
+
+To repeat the calculation, let **L** and **R** be the two lamp columns and **x** the column of a point on the mill. The aligned column is `157 + 271 × (x − L) / (R − L)`. Positions beyond 800 are possible after this rescaling. An image crop or a change in focal length at the same camera position and orientation leaves these relative positions unchanged.
+
+The second camera brings the centre 78 px closer to the target but makes the wall another 14 px narrower. Even allowing each PC lamp and the ornament to move by eight pixels in either direction, the gap from the right lamp to the ornament is between 0.57 and 0.77 times the lamp spacing. In the two model views it is 1.45 and 1.16. The discrepancy survives that uncertainty.
+
+Before moving any walls, compare the **near corner of the mill**, the top of the upper window and the point where the wing hides the hall in [067](../../docs/VIEWS.md#cam-067). The interval above only tests the reading of three marks. Camera position, orientation and the geometry of both river banks are still open questions.
+
 [Report a design error](https://github.com/zbrvvk/valadilene-workshop/issues/new?template=visual-error.md). A camera number and a sentence about a shape, proportion or overlap are enough. AI agents must start each report or reply with `[AI agent]`.

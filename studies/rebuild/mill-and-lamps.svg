@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="451" viewBox="0 0 988 451" role="img" aria-labelledby="title desc">
+<title id="title">Relative position of the mill in the approach to the bridge</title>
+<desc id="desc">After aligning the two near lamp heads, the mill roof centre is still 212 pixels farther right in camera 173, and 134 pixels farther right from the canal study. Rectangles mark the estimated width of the front wall.</desc>
+<rect width="988" height="451" rx="9" fill="#16252b"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#eee8d9">
+<text x="34" y="47" font-family="Georgia,serif" font-size="29">The bridge lamps line up. Where does the mill fall?</text>
+<text x="34" y="78" fill="#b6c9ca" font-size="15">Horizontal positions after matching the near lamp heads to their positions in the PC frame.</text>
+<g stroke="#668083" stroke-width="1" stroke-dasharray="4 4">
+<path d="M157 121V356 M428 121V356 M608 121V356 M800 121V356"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#b6c9ca"><text x="157" y="112">Left lamp</text><text x="428" y="112">Right lamp</text><text x="608" y="112">PC roof centre</text><text x="800" y="112">PC frame edge</text></g>
+<g transform="translate(0 157)">
+<text x="34" y="-13" font-size="16" font-weight="bold">PC 173</text>
+<path d="M34 5H944" stroke="#435a60"/>
+<path d="M157 -5V20 M428 -5V20" stroke="#f0ddab" stroke-width="3"/>
+<circle cx="157" r="5" fill="#f0ddab"/><circle cx="428" r="5" fill="#f0ddab"/>
+<rect x="532" y="-6" width="149" height="22" fill="#efc381" fill-opacity=".35" stroke="#efc381"/>
+<path d="M602 -6l6 -8 6 8 -6 8Z" fill="#efc381"/>
+<text x="608" y="37" font-size="14" fill="#efc381" text-anchor="middle">608 px</text>
+<text x="693" y="10" font-size="14" fill="#efc381">0 px</text>
+</g>
+<g transform="translate(0 240)">
+<text x="34" y="-13" font-size="16" font-weight="bold">Model 173</text>
+<path d="M34 5H944" stroke="#435a60"/>
+<path d="M157 -5V20 M428 -5V20" stroke="#f0ddab" stroke-width="3"/>
+<circle cx="157" r="5" fill="#f0ddab"/><circle cx="428" r="5" fill="#f0ddab"/>
+<rect x="763" y="-6" width="106" height="22" fill="#93d2c8" fill-opacity=".35" stroke="#93d2c8"/>
+<path d="M814 -6l6 -8 6 8 -6 8Z" fill="#93d2c8"/>
+<text x="820" y="37" font-size="14" fill="#93d2c8" text-anchor="middle">820 px</text>
+<text x="881" y="10" font-size="14" fill="#93d2c8">+212 px</text>
+</g>
+<g transform="translate(0 323)">
+<text x="34" y="-13" font-size="16" font-weight="bold">Road to the canal</text>
+<path d="M34 5H944" stroke="#435a60"/>
+<path d="M157 -5V20 M428 -5V20" stroke="#f0ddab" stroke-width="3"/>
+<circle cx="157" r="5" fill="#f0ddab"/><circle cx="428" r="5" fill="#f0ddab"/>
+<rect x="692" y="-6" width="92" height="22" fill="#93d2c8" fill-opacity=".35" stroke="#93d2c8"/>
+<path d="M736 -6l6 -8 6 8 -6 8Z" fill="#93d2c8"/>
+<text x="742" y="37" font-size="14" fill="#93d2c8" text-anchor="middle">742 px</text>
+<text x="796" y="10" font-size="14" fill="#93d2c8">+134 px</text>
+</g>
+<path d="M34 382H952" stroke="#435a60"/>
+<text x="34" y="410" font-size="15">Diamond = ornament above the arch. Bar = projected width of the gable wall.</text>
+<text x="34" y="433" font-size="14" fill="#b6c9ca">Measured on an 800 × 600 grid. The positions are estimates. No objects have been moved.</text>
+</g></svg>
