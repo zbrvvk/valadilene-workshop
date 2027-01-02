@@ -4,7 +4,7 @@
 
 ## North frontage · CXXVI
 
-[Source](../studies/rebuild/roof_profile.py)
+[Source](../studies/rebuild/roof_profile.py) · [Front elevation](../studies/rebuild/north-frontage.webp)
 
 Open **Street · Bakery from opposite pavement** in 08 to see the depth of the eaves. Compare **Street · Across from the bakery** for the elevation. The arches follow the actual copper roof sections. The bakery stack flares into the main roof, and the tall flue farther up the street meets the adjoining pitch. The new depths and the shape of the return wall are inferred. In Blender the 17 new solids are closed, have consistent edge winding and connect to their houses through intersecting surfaces. All 109 camera poses were retained.
 

@@ -10,7 +10,7 @@ An independent 3D study of the first town in Benoît Sokal’s *Syberia* (PC, 20
 
 [Step under the canopy](docs/GALLERY.md#from-the-bridge-to-the-factory-door) · [Check the locomotive steps](studies/rail/README.md#the-gap-at-the-platform-in-cxx)
 
-[![Looking across Grand-Rue at the roof of the bakery and the house with three bays](studies/rebuild/bakery.webp)](studies/rebuild/STREET.md)
+[![CXXVI from across Grand-Rue, showing the rooflines of the bakery and the house with three bays](studies/rebuild/north-frontage.webp)](studies/rebuild/STREET.md)
 
 [Where should the street start to narrow?](studies/rebuild/STREET.md) · [Compare the approach to the canal](studies/rebuild/STREET.md#the-approach-to-the-canal) · [Inside the mill](studies/rebuild/WORKSHOP.md)
 

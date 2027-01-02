@@ -2,6 +2,12 @@
 
 [Current town](../studies/rebuild/README.md) · [Plan](../studies/rebuild/town-cviii.webp) · [Build in Blender](BUILD.md#north-frontage--cxxvi)
 
+## The roofline from the opposite pavement
+
+[![Looking up towards the roof of the bakery and the arched upper windows](../studies/rebuild/bakery-pavement.webp)](../studies/rebuild/bakery-pavement.webp)
+
+[Look straight across the street](../studies/rebuild/north-frontage.webp) to compare the three roof heights. [Check the street widths](../studies/rebuild/STREET.md) · [Build CXXVI](BUILD.md#north-frontage--cxxvi)
+
 ## Across the canal
 
 [![Street bridge and distant hillside before and after the terrain pass](../studies/rebuild/far-bank.webp)](../studies/rebuild/far-bank.webp)
